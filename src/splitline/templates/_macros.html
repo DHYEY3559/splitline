@@ -1,0 +1,62 @@
+{% macro splitbar(articles) %}
+<div class="splitbar" role="img" aria-label="Outlets in this comparison: {{ articles|map(attribute='source_name')|join(', ') }}">
+  {% for a in articles %}
+  <span class="splitbar__seg {{ a.mark_class }}{% if a.wire_copy %} splitbar__seg--wire{% endif %}"></span>
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro panel_card(panel, now, index) %}
+<article class="panel {{ panel.source.mark_class }}">
+  <header class="panel__top">
+    <span class="mark {{ panel.source.mark_class }}">{{ panel.source.short }}</span>
+    <span class="panel__outlet">{{ panel.source.name }}</span>
+    <span class="panel__num" aria-hidden="true">{{ "%02d"|format(index) }}</span>
+  </header>
+  <p class="panel__kicker">Framing</p>
+  <h3 class="panel__label">{{ panel.label }}</h3>
+  <p class="panel__gist">{{ panel.gist }}</p>
+  <blockquote class="panel__quote">
+    <p>{{ panel.quote }}</p>
+    <footer>From the {{ "headline" if panel.quote_from == "headline" else "excerpt" }}{% if panel.article and panel.article.wire_copy %} · syndicated copy{% endif %}</footer>
+  </blockquote>
+  {% if panel.article %}
+  <div class="panel__source">
+    <p class="panel__origin-label">Their headline</p>
+    <a class="panel__origin" href="{{ panel.article.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ panel.article.title }} <span class="ext" aria-hidden="true">↗</span></a>
+    <p class="panel__byline">{{ panel.article.domain }} · {{ panel.article.published_at|ago(now) }}{% if panel.article.wire_copy %} · <span class="tag">Wire copy</span>{% endif %}</p>
+  </div>
+  {% endif %}
+</article>
+{% endmacro %}
+
+{% macro headline_card(article, now) %}
+<article class="headline-card {{ article.mark_class }}">
+  <header class="panel__top">
+    <span class="mark {{ article.mark_class }}">{{ article.source.short }}</span>
+    <span class="panel__outlet">{{ article.source_name }}</span>
+    <span class="panel__num panel__num--time" aria-hidden="true">{{ article.published_at|ago(now) }}</span>
+  </header>
+  <h3 class="headline-card__title">
+    <a href="{{ article.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ article.title }} <span class="ext" aria-hidden="true">↗</span></a>
+  </h3>
+  {% if article.excerpt %}
+  <p class="headline-card__excerpt">{{ article.excerpt|truncate(300, true, "…") }}</p>
+  {% endif %}
+  <p class="headline-card__meta">{{ article.domain }}{% if article.wire_copy %} · <span class="tag">Wire copy</span>{% endif %}</p>
+</article>
+{% endmacro %}
+
+{% macro split_card(item, root) %}
+<a class="split-card" href="{{ root }}/stories/{{ item.story.slug }}/">
+  <span class="split-card__top">
+    <span class="mark-row" aria-hidden="true">
+      {% for s in item.outlets[:6] %}<span class="mark mark--sm {{ s.mark_class }}">{{ s.short }}</span>{% endfor %}
+    </span>
+    <span class="split-card__meta">{{ item.story.source_count }} outlets · {{ "AI analysis" if item.is_ai else "headlines only" }}</span>
+  </span>
+  <span class="split-card__headline">{{ item.story.headline }}</span>
+  <span class="split-card__split">{{ item.analysis.split }}</span>
+  <span class="split-card__more">Compare their framing <span aria-hidden="true">→</span></span>
+</a>
+{% endmacro %}

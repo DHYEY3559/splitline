@@ -1,0 +1,207 @@
+# Edit this file to add or remove outlets. Run `python -m splitline check-sources`
+# after changing it. Only feeds that are allowed to be consumed as RSS are listed.
+#
+# short = compact label for source marks (max 3 characters looks best)
+# tone  = colour slot 0-5 for source marks
+
+[site]
+name = "Splitline"
+tagline = "The same story, as India's newsrooms tell it."
+description = "Splitline compares how Indian news outlets frame the same story: shared ground, different angles, and a link to every original report."
+contact_email = ""
+repository_url = ""
+
+# ---------------------------------------------------------------------------
+# National dailies
+# ---------------------------------------------------------------------------
+
+[[sources]]
+id = "the-hindu"
+name = "The Hindu"
+short = "TH"
+tone = 0
+homepage = "https://www.thehindu.com/"
+feed = "https://www.thehindu.com/news/national/feeder/default.rss"
+category = "National"
+language = "en"
+
+[[sources]]
+id = "indian-express"
+name = "Indian Express"
+short = "IE"
+tone = 1
+homepage = "https://indianexpress.com/"
+feed = "https://indianexpress.com/section/india/feed/"
+category = "National"
+language = "en"
+
+[[sources]]
+id = "times-of-india"
+name = "Times of India"
+short = "TOI"
+tone = 2
+homepage = "https://timesofindia.indiatimes.com/"
+feed = "https://timesofindia.indiatimes.com/rssfeedstopstories.cms"
+category = "National"
+language = "en"
+
+[[sources]]
+id = "hindustan-times"
+name = "Hindustan Times"
+short = "HT"
+tone = 3
+homepage = "https://www.hindustantimes.com/"
+feed = "https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml"
+category = "National"
+language = "en"
+
+[[sources]]
+id = "new-indian-express"
+name = "The New Indian Express"
+short = "NIE"
+tone = 4
+homepage = "https://www.newindianexpress.com/"
+feed = "https://www.newindianexpress.com/feed/"
+category = "National"
+language = "en"
+
+# ---------------------------------------------------------------------------
+# Regional and digital-first
+# ---------------------------------------------------------------------------
+
+[[sources]]
+id = "deccan-herald"
+name = "Deccan Herald"
+short = "DH"
+tone = 5
+homepage = "https://www.deccanherald.com/"
+feed = "https://www.deccanherald.com/rss/india.rss"
+category = "Regional"
+language = "en"
+
+[[sources]]
+id = "eastmojo"
+name = "EastMojo"
+short = "EM"
+tone = 1
+homepage = "https://www.eastmojo.com/"
+feed = "https://www.eastmojo.com/feed/"
+category = "Regional"
+language = "en"
+
+[[sources]]
+id = "the-news-minute"
+name = "The News Minute"
+short = "TNM"
+tone = 0
+homepage = "https://www.thenewsminute.com/"
+feed = "https://www.thenewsminute.com/feed"
+category = "Regional"
+language = "en"
+
+[[sources]]
+id = "scroll"
+name = "Scroll.in"
+short = "SC"
+tone = 2
+homepage = "https://scroll.in/"
+feed = "https://feeds.feedburner.com/ScrollinArticles.rss"
+category = "Digital"
+language = "en"
+
+[[sources]]
+id = "thequint"
+name = "The Quint"
+short = "TQ"
+tone = 4
+homepage = "https://www.thequint.com/"
+feed = "https://www.thequint.com/feed"
+category = "Digital"
+language = "en"
+
+[[sources]]
+id = "newslaundry"
+name = "Newslaundry"
+short = "NL"
+tone = 5
+homepage = "https://www.newslaundry.com/"
+feed = "https://www.newslaundry.com/feed"
+category = "Digital"
+language = "en"
+
+# ---------------------------------------------------------------------------
+# Business
+# ---------------------------------------------------------------------------
+
+[[sources]]
+id = "mint"
+name = "Mint"
+short = "ML"
+tone = 0
+homepage = "https://www.livemint.com/"
+feed = "https://www.livemint.com/rss/news"
+category = "Business"
+language = "en"
+
+[[sources]]
+id = "economic-times"
+name = "The Economic Times"
+short = "ET"
+tone = 2
+homepage = "https://economictimes.indiatimes.com/"
+feed = "https://economictimes.indiatimes.com/rssfeedstopstories.cms"
+category = "Business"
+language = "en"
+
+[[sources]]
+id = "businessline"
+name = "The Hindu BusinessLine"
+short = "BL"
+tone = 3
+homepage = "https://www.thehindubusinessline.com/"
+feed = "https://www.thehindubusinessline.com/feeder/default.rss"
+category = "Business"
+language = "en"
+
+# ---------------------------------------------------------------------------
+# Broadcast and fact-checking
+# ---------------------------------------------------------------------------
+
+[[sources]]
+id = "ndtv"
+name = "NDTV"
+short = "NDTV"
+tone = 4
+homepage = "https://www.ndtv.com/"
+feed = "https://feeds.feedburner.com/ndtvnews-top-stories"
+category = "Broadcast"
+language = "en"
+
+[[sources]]
+id = "altnews"
+name = "Alt News"
+short = "AN"
+tone = 5
+homepage = "https://www.altnews.in/"
+feed = "https://www.altnews.in/feed/"
+category = "Fact-check"
+language = "en"
+
+[[sources]]
+id = "factly"
+name = "Factly"
+short = "FL"
+tone = 0
+homepage = "https://factly.in/"
+feed = "https://factly.in/feed/"
+category = "Fact-check"
+language = "en"
+
+# Audited on 2026-12-30 and not usable as plain RSS from a server:
+# ThePrint (returns an HTML bot-challenge page to non-browser clients),
+# The Week (feed stale since May 2026), The Wire (returns an HTML page),
+# The Federal (403), Telegraph India (403), The Tribune (403),
+# Business Standard (403), News18 (403), Boom Live (403), ANI (403),
+# The Caravan (401), Financial Express (410), Zee News (503).
+# Add any of them here only after verifying a working, permitted feed;
+# do not try to bypass bot protection.

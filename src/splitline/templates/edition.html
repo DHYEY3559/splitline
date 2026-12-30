@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "_macros.html" import split_card %}
+
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ root }}/archive/">Archive</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">Edition</span>
+</nav>
+
+<header class="page-head">
+  <p class="eyebrow">Edition</p>
+  <h1>{{ edition.generated_at|ist_long_date }}, {{ edition.generated_at|ist_time }}</h1>
+  <p class="page-head__dek">
+    {{ views|length }} {{ "story" if views|length == 1 else "stories" }} compared from
+    {{ edition.source_count }} outlets.
+    {% if edition.run and edition.run.sources_failed %}
+    {{ edition.run.sources_failed|length }} {{ "feed was" if edition.run.sources_failed|length == 1 else "feeds were" }} unavailable when this edition was built.
+    {% endif %}
+    {% if edition.run and edition.run.ai_stories %}
+    {{ edition.run.ai_stories }} {{ "story carries" if edition.run.ai_stories == 1 else "stories carry" }} a fresh AI framing analysis.
+    {% endif %}
+  </p>
+</header>
+
+{% if views %}
+<div class="split-list">
+  {% for item in views %}
+  {{ split_card(item, root) }}
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty">
+  <p class="eyebrow">Quiet edition</p>
+  <h1>No shared stories in this edition.</h1>
+  <p>At least two independent outlets have to cover the same event within the clustering window before {{ site.name }} publishes a comparison.</p>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,146 @@
+{% extends "base.html" %}
+{% from "_macros.html" import splitbar, panel_card, headline_card, split_card %}
+
+{% block content %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ root }}/">Today</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">Comparison</span>
+</nav>
+
+<article class="story">
+  <header class="story__head">
+    <p class="eyebrow">Framing comparison</p>
+    <h1>{{ view.story.headline }}</h1>
+    <p class="dek">{{ description }}</p>
+    <div class="story__meta">
+      {% if view.is_ai %}
+      <span class="badge badge--ai">AI framing analysis</span>
+      {% else %}
+      <span class="badge badge--plain">Headlines only</span>
+      {% endif %}
+      <span>{{ view.story.source_count }} outlets</span>
+      <span>{{ view.independent_count }} independent</span>
+      <span>Updated {{ view.updated_at|ago(now) }}</span>
+    </div>
+    {{ splitbar(view.articles) }}
+    <ul class="story__outlets" aria-label="Outlets in this comparison">
+      {% for a in view.articles %}
+      <li>
+        <span class="mark mark--sm {{ a.mark_class }}">{{ a.source.short }}</span>
+        <span>{{ a.source_name }}</span>
+        {% if a.wire_copy %}<span class="tag">Wire copy</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </header>
+
+  {% if view.is_ai and view.panels %}
+  <section class="section" aria-labelledby="split-heading">
+    <div class="section__head">
+      <h2 id="split-heading">Where they split</h2>
+      <p class="section__note">{{ view.panels|length }} framings from the outlets in this story. Each quote is checked word-for-word against that outlet's own RSS headline or excerpt.</p>
+    </div>
+    <div class="panel-grid">
+      {% for panel in view.panels %}
+      {{ panel_card(panel, now, loop.index) }}
+      {% endfor %}
+    </div>
+    {% if view.unpanelled %}
+    <p class="also-covering">
+      <span class="also-covering__label">Also covering this story:</span>
+      {% for a in view.unpanelled %}
+      <a class="chip" href="{{ a.url }}" target="_blank" rel="noopener noreferrer nofollow"><span class="mark mark--sm {{ a.mark_class }}">{{ a.source.short }}</span>{{ a.source_name }}<span aria-hidden="true">↗</span></a>
+      {% endfor %}
+    </p>
+    {% endif %}
+  </section>
+
+  {% if view.facts %}
+  <section class="section" aria-labelledby="facts-heading">
+    <div class="section__head">
+      <h2 id="facts-heading">What they agree on</h2>
+      <p class="section__note">Ground shared by at least two outlets. Citations open the original reports.</p>
+    </div>
+    <ol class="facts">
+      {% for f in view.facts %}
+      <li class="fact">
+        <p class="fact__text">{{ f.fact }}</p>
+        <p class="fact__cites">
+          {% for c in f.citations %}
+          {% if c.article %}
+          <a class="chip" href="{{ c.article.url }}" target="_blank" rel="noopener noreferrer nofollow"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}<span aria-hidden="true">↗</span></a>
+          {% else %}
+          <span class="chip"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}</span>
+          {% endif %}
+          {% endfor %}
+        </p>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% endif %}
+
+  <section class="section" aria-labelledby="coverage-heading">
+    <div class="section__head">
+      <h2 id="coverage-heading">{{ "Every report in this story" if view.is_ai else "Their headlines, side by side" }}</h2>
+      <p class="section__note">One report per outlet, newest first. Headlines link to the publisher and are shown as published.</p>
+    </div>
+    {% if view.is_ai %}
+    <ul class="coverage">
+      {% for a in view.articles %}
+      <li class="coverage__row">
+        <span class="coverage__mark mark {{ a.mark_class }}">{{ a.source.short }}</span>
+        <span class="coverage__outlet">{{ a.source_name }}{% if a.wire_copy %} <span class="tag">Syndicated</span>{% endif %}</span>
+        <a class="coverage__link" href="{{ a.url }}" target="_blank" rel="noopener noreferrer nofollow">{{ a.title }} <span class="ext" aria-hidden="true">↗</span></a>
+        <span class="coverage__time">{{ a.published_at|ago(now) }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <div class="headline-grid">
+      {% for a in view.articles %}
+      {{ headline_card(a, now) }}
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+  {% else %}
+  <section class="section" aria-labelledby="coverage-heading">
+    <div class="section__head">
+      <h2 id="coverage-heading">Their headlines, side by side</h2>
+      <p class="section__note">One report per outlet, newest first. Headlines link to the publisher and are shown as published.</p>
+    </div>
+    <div class="headline-grid">
+      {% for a in view.articles %}
+      {{ headline_card(a, now) }}
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <aside class="note" aria-labelledby="method-heading">
+    <h2 id="method-heading">How this comparison was made</h2>
+    {% if view.is_ai and view.panels %}
+    <p>{{ site.name }} read the RSS headline and excerpt of each report above. A language model (<span class="mono">{{ view.analysis.model }}</span>) wrote the neutral headline, framing labels, summaries and shared-ground list. Every quote was matched word-for-word against that outlet's own text before publishing. No outlet wrote or approved this analysis, and it can still be wrong.</p>
+    {% else %}
+    <p>No AI analysis is attached to this story yet. This page shows each outlet's original RSS headline and excerpt side by side, with links to the full reports.</p>
+    {% endif %}
+    <p><a href="{{ root }}/about/">How {{ site.name }} works</a> <span class="sep" aria-hidden="true">·</span> <a href="{{ root }}/archive/">Earlier editions</a></p>
+  </aside>
+</article>
+
+{% if related %}
+<section class="section" aria-labelledby="related-heading">
+  <div class="section__head">
+    <h2 id="related-heading">More from this edition</h2>
+    <p class="section__note">Other stories covered by two or more independent outlets.</p>
+  </div>
+  <div class="split-list">
+    {% for item in related %}
+    {{ split_card(item, root) }}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% endblock %}

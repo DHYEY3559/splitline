@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="empty">
+  <p class="eyebrow">404</p>
+  <h1>This page has left the desk.</h1>
+  <p>The edition may have rolled over, or the link was mistyped. Today's comparisons are on the front page; earlier ones are in the archive.</p>
+  <p class="empty__actions">
+    <a class="button" href="{{ root }}/">Today's edition <span aria-hidden="true">→</span></a>
+    <a class="button button--ghost" href="{{ root }}/archive/">Browse the archive</a>
+  </p>
+</div>
+{% endblock %}

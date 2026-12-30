@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block content %}
+<header class="page-head">
+  <p class="eyebrow">Archive</p>
+  <h1>Every edition, newest first.</h1>
+  <p class="page-head__dek">{{ site.name }} refreshes three times a day and keeps the last {{ retention_days }} days of editions. Each edition is a snapshot of what was compared at that hour.</p>
+</header>
+
+{% if editions %}
+<ol class="edition-list">
+  {% for e in editions %}
+  <li class="edition-row">
+    <a class="edition-row__main" href="{{ root }}/editions/{{ e.id }}/">
+      <span class="edition-row__date">{{ e.generated_at|ist_long_date }}</span>
+      <span class="edition-row__time">{{ e.generated_at|ist_time }}</span>
+      <span class="edition-row__go" aria-hidden="true">→</span>
+    </a>
+    <span class="edition-row__meta">
+      {{ e.stories|length }} {{ "story" if e.stories|length == 1 else "stories" }}
+      <span class="sep" aria-hidden="true">·</span> {{ e.ai_story_count }} AI
+      <span class="sep" aria-hidden="true">·</span> {{ e.source_count }} outlets
+    </span>
+  </li>
+  {% endfor %}
+</ol>
+{% else %}
+<div class="empty">
+  <p class="eyebrow">Nothing filed yet</p>
+  <h1>The archive is empty.</h1>
+  <p>The first edition will appear after the next refresh. <a href="{{ root }}/">Go to today's edition</a>.</p>
+</div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+  {% if canonical %}
+  <link rel="canonical" href="{{ canonical }}">
+  {% endif %}
+  <meta name="theme-color" content="#f3eee2">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:type" content="{{ og_type }}">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  {% if canonical %}
+  <meta property="og:url" content="{{ canonical }}">
+  {% endif %}
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="{{ root }}/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ root }}/static/site.css">
+  {% if site.site_url %}
+  <link rel="alternate" type="application/atom+xml" title="{{ site.name }} stories" href="{{ site.site_url }}/feed.xml">
+  {% endif %}
+  {% block head %}{% endblock %}
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="shell masthead__bar">
+      <p class="masthead__date">
+        {% if latest_edition %}
+        {{ latest_edition.generated_at|ist_long_date }} <span class="sep" aria-hidden="true">·</span> Updated {{ latest_edition.generated_at|ist_time }}
+        {% else %}
+        Awaiting the first edition
+        {% endif %}
+      </p>
+      <a class="brand" href="{{ root }}/" aria-label="{{ site.name }} — today's edition">
+        <span class="brand__mark" aria-hidden="true"><i></i><i></i></span>
+        <span class="brand__name">{{ site.name }}<span class="brand__dot">.</span></span>
+      </a>
+      <nav class="masthead__nav" aria-label="Primary">
+        <a href="{{ root }}/"{% if nav == 'today' %} aria-current="page"{% endif %}>Today</a>
+        <a href="{{ root }}/archive/"{% if nav == 'archive' %} aria-current="page"{% endif %}>Archive</a>
+        <a href="{{ root }}/about/"{% if nav == 'about' %} aria-current="page"{% endif %}>About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">{{ site.name }}<span class="brand__dot">.</span></p>
+          <p>{{ site.tagline }} We publish RSS headlines and short excerpts only, link every report to its publisher, and label all AI-written analysis. Headlines, excerpts and quotes belong to their respective outlets.</p>
+          <p class="footer__fine">AI comparisons are generated from those headlines and excerpts and checked against them word-for-word. They can still be wrong — follow the links to read the full reports.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="{{ root }}/">Today</a>
+          <a href="{{ root }}/archive/">Archive</a>
+          <a href="{{ root }}/about/">How it works</a>
+          {% if site.site_url %}
+          <a href="{{ root }}/feed.xml">RSS</a>
+          {% endif %}
+          {% if site.repository_url %}
+          <a href="{{ site.repository_url }}" rel="noopener">Source code</a>
+          {% endif %}
+          {% if site.contact_email %}
+          <a href="mailto:{{ site.contact_email }}">Contact</a>
+          {% endif %}
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

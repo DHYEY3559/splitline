@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About · Splitline</title>
+  <meta name="description" content="How Splitline compares Indian news coverage: RSS in, verified framing analysis out, links to every original report.">
+  <meta name="theme-color" content="#f3eee2">
+  <meta property="og:site_name" content="Splitline">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About · Splitline">
+  <meta property="og:description" content="How Splitline compares Indian news coverage: RSS in, verified framing analysis out, links to every original report.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../static/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="shell masthead__bar">
+      <p class="masthead__date">
+        Wednesday, 30 December 2026 <span class="sep" aria-hidden="true">·</span> Updated 8:17 pm IST
+      </p>
+      <a class="brand" href="../" aria-label="Splitline — today's edition">
+        <span class="brand__mark" aria-hidden="true"><i></i><i></i></span>
+        <span class="brand__name">Splitline<span class="brand__dot">.</span></span>
+      </a>
+      <nav class="masthead__nav" aria-label="Primary">
+        <a href="../">Today</a>
+        <a href="../archive/">Archive</a>
+        <a href="../about/" aria-current="page">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+<header class="page-head">
+  <p class="eyebrow">About</p>
+  <h1>The same story, as India's newsrooms tell it.</h1>
+  <p class="page-head__dek">Splitline puts the day's shared stories side by side so you can see what each outlet leads with — and what it leaves out. No login, no infinite feed, no hot takes.</p>
+</header>
+
+<div class="prose">
+  <section>
+    <h2>What you get</h2>
+    <p>Each story gets one page: a neutral headline written for the comparison, a one-line summary of where coverage splits, two to four framing panels quoting each outlet's own words, a list of facts at least two outlets agree on, and links to every original report. Original headlines are never rewritten.</p>
+  </section>
+
+  <section>
+    <h2>How a comparison is made</h2>
+    <ol class="prose-list">
+      <li><strong>RSS in.</strong> We poll 17 public RSS feeds three times a day and keep titles, links and short excerpts — never full articles, never anything behind a paywall.</li>
+      <li><strong>Cluster.</strong> Reports on the same event are grouped by headline and excerpt similarity within a 36-hour window. At least two independent outlets are required, with one report per outlet.</li>
+      <li><strong>AI headline desk.</strong> A language model reads the clustered headlines and excerpts and drafts the neutral headline, split line, shared facts and framing panels. Only a few new stories are analysed per run; repeats come from a cache.</li>
+      <li><strong>Check.</strong> Every quoted line has to appear word-for-word in that outlet's own RSS title or excerpt. Every citation has to name an outlet that is in the story. If any check fails, the story falls back to a plain side-by-side of original headlines.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What the AI does not do</h2>
+    <ul class="prose-list prose-list--bullets">
+      <li>It never rewrites, truncates or replaces an outlet's headline. Original headlines are shown as published and link to the publisher.</li>
+      <li>It does not read full articles, invent quotes, or cite an outlet that is not in the cluster.</li>
+      <li>It does not decide who is right. Panels describe emphasis, not truth, and every framing is labelled as AI-written.</li>
+      <li>It does not run when you load the page. Pages are static files; there is no public AI endpoint to abuse.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Syndicated copy</h2>
+    <p>If two outlets run near-identical text — shared wire copy — the later one is marked <span class="tag">Wire copy</span> and is not counted as an independent framing. A story where every outlet runs the same copy is dropped rather than presented as a split.</p>
+  </section>
+
+  <section>
+    <h2>Limits and mistakes</h2>
+    <p>Clustering works on headlines and excerpts, so it misses stories and can occasionally pair two similar-sounding but different events. AI summaries can be imprecise even when every quote checks out. The excerpt shown is whatever the RSS feed supplies; some feeds are stingy. If something looks wrong, trust the original report.</p>
+    <p>Editions are kept for 14 days. The site is rebuilt from scratch three times a day, around 8:30 am, 4:30 pm and 12:30 am IST.</p>
+  </section>
+
+  <section>
+    <h2>AI provider and disclosure</h2>
+    <p>AI analysis is generated through an OpenAI-compatible language-model API and labelled on every page. Prompts contain only the RSS headlines, excerpts, outlet names and timestamps shown on the story page; prompts, generated text and basic request metadata may be processed or logged by the model provider. Splitline collects no reader data — there are no accounts, cookies, trackers or ads on the site.</p>
+  </section>
+</div>
+
+<section class="section" aria-labelledby="sources-heading">
+  <div class="section__head">
+    <h2 id="sources-heading">The outlets we read</h2>
+    <p class="section__note">17 public RSS feeds. Only feeds that can be read as plain RSS from a server are listed.</p>
+  </div>
+  <ul class="source-grid">
+    <li class="source-card mark--0">
+      <span class="mark mark--0">TH</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.thehindu.com/" target="_blank" rel="noopener noreferrer nofollow">The Hindu <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">National <span class="sep" aria-hidden="true">·</span> <a href="https://www.thehindu.com/news/national/feeder/default.rss" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--1">
+      <span class="mark mark--1">IE</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://indianexpress.com/" target="_blank" rel="noopener noreferrer nofollow">Indian Express <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">National <span class="sep" aria-hidden="true">·</span> <a href="https://indianexpress.com/section/india/feed/" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--2">
+      <span class="mark mark--2">TOI</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://timesofindia.indiatimes.com/" target="_blank" rel="noopener noreferrer nofollow">Times of India <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">National <span class="sep" aria-hidden="true">·</span> <a href="https://timesofindia.indiatimes.com/rssfeedstopstories.cms" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--3">
+      <span class="mark mark--3">HT</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.hindustantimes.com/" target="_blank" rel="noopener noreferrer nofollow">Hindustan Times <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">National <span class="sep" aria-hidden="true">·</span> <a href="https://www.hindustantimes.com/feeds/rss/india-news/rssfeed.xml" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--4">
+      <span class="mark mark--4">NIE</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.newindianexpress.com/" target="_blank" rel="noopener noreferrer nofollow">The New Indian Express <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">National <span class="sep" aria-hidden="true">·</span> <a href="https://www.newindianexpress.com/feed/" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--5">
+      <span class="mark mark--5">DH</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.deccanherald.com/" target="_blank" rel="noopener noreferrer nofollow">Deccan Herald <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Regional <span class="sep" aria-hidden="true">·</span> <a href="https://www.deccanherald.com/rss/india.rss" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--1">
+      <span class="mark mark--1">EM</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.eastmojo.com/" target="_blank" rel="noopener noreferrer nofollow">EastMojo <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Regional <span class="sep" aria-hidden="true">·</span> <a href="https://www.eastmojo.com/feed/" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--0">
+      <span class="mark mark--0">TNM</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.thenewsminute.com/" target="_blank" rel="noopener noreferrer nofollow">The News Minute <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Regional <span class="sep" aria-hidden="true">·</span> <a href="https://www.thenewsminute.com/feed" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--2">
+      <span class="mark mark--2">SC</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://scroll.in/" target="_blank" rel="noopener noreferrer nofollow">Scroll.in <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Digital <span class="sep" aria-hidden="true">·</span> <a href="https://feeds.feedburner.com/ScrollinArticles.rss" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--4">
+      <span class="mark mark--4">TQ</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.thequint.com/" target="_blank" rel="noopener noreferrer nofollow">The Quint <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Digital <span class="sep" aria-hidden="true">·</span> <a href="https://www.thequint.com/feed" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--5">
+      <span class="mark mark--5">NL</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.newslaundry.com/" target="_blank" rel="noopener noreferrer nofollow">Newslaundry <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Digital <span class="sep" aria-hidden="true">·</span> <a href="https://www.newslaundry.com/feed" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--0">
+      <span class="mark mark--0">ML</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.livemint.com/" target="_blank" rel="noopener noreferrer nofollow">Mint <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Business <span class="sep" aria-hidden="true">·</span> <a href="https://www.livemint.com/rss/news" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--2">
+      <span class="mark mark--2">ET</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://economictimes.indiatimes.com/" target="_blank" rel="noopener noreferrer nofollow">The Economic Times <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Business <span class="sep" aria-hidden="true">·</span> <a href="https://economictimes.indiatimes.com/rssfeedstopstories.cms" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--3">
+      <span class="mark mark--3">BL</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.thehindubusinessline.com/" target="_blank" rel="noopener noreferrer nofollow">The Hindu BusinessLine <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Business <span class="sep" aria-hidden="true">·</span> <a href="https://www.thehindubusinessline.com/feeder/default.rss" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--4">
+      <span class="mark mark--4">NDTV</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.ndtv.com/" target="_blank" rel="noopener noreferrer nofollow">NDTV <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Broadcast <span class="sep" aria-hidden="true">·</span> <a href="https://feeds.feedburner.com/ndtvnews-top-stories" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--5">
+      <span class="mark mark--5">AN</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://www.altnews.in/" target="_blank" rel="noopener noreferrer nofollow">Alt News <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Fact-check <span class="sep" aria-hidden="true">·</span> <a href="https://www.altnews.in/feed/" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    <li class="source-card mark--0">
+      <span class="mark mark--0">FL</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="https://factly.in/" target="_blank" rel="noopener noreferrer nofollow">Factly <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">Fact-check <span class="sep" aria-hidden="true">·</span> <a href="https://factly.in/feed/" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+  </ul>
+</section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer__grid">
+        <div>
+          <p class="footer__brand">Splitline<span class="brand__dot">.</span></p>
+          <p>The same story, as India&#39;s newsrooms tell it. We publish RSS headlines and short excerpts only, link every report to its publisher, and label all AI-written analysis. Headlines, excerpts and quotes belong to their respective outlets.</p>
+          <p class="footer__fine">AI comparisons are generated from those headlines and excerpts and checked against them word-for-word. They can still be wrong — follow the links to read the full reports.</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <a href="../">Today</a>
+          <a href="../archive/">Archive</a>
+          <a href="../about/">How it works</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

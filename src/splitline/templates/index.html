@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% from "_macros.html" import splitbar, panel_card, headline_card, split_card %}
+
+{% block content %}
+{% if lead %}
+<article class="lead">
+  <div class="lead__intro">
+    <p class="eyebrow">Lead story <span class="eyebrow__aside">01 / {{ "%02d"|format(story_total) }}</span></p>
+    <h1 class="lead__headline">
+      <a href="{{ root }}/stories/{{ lead.story.slug }}/">{{ lead.story.headline }}</a>
+    </h1>
+    <p class="lead__split">{{ lead.analysis.split }}</p>
+    <div class="lead__meta">
+      {% if lead.is_ai %}
+      <span class="badge badge--ai">AI framing analysis</span>
+      {% else %}
+      <span class="badge badge--plain">Headlines only</span>
+      {% endif %}
+      <span>{{ lead.story.source_count }} outlets</span>
+      <span>{{ lead.independent_count }} independent</span>
+      <span>Updated {{ lead.updated_at|ago(now) }}</span>
+    </div>
+    <a class="button" href="{{ root }}/stories/{{ lead.story.slug }}/">See how {{ lead.story.source_count }} outlets framed it <span aria-hidden="true">→</span></a>
+  </div>
+
+  <aside class="lead__rail" aria-label="Outlets covering the lead story">
+    <p class="rail__title">The split</p>
+    {{ splitbar(lead.articles) }}
+    <ul class="outlet-list">
+      {% for a in lead.articles %}
+      <li>
+        <span class="mark mark--sm {{ a.mark_class }}">{{ a.source.short }}</span>
+        <span class="outlet-list__name">{{ a.source_name }}</span>
+        {% if a.wire_copy %}<span class="tag">Wire copy</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="rail__note">Each colour is one outlet. Faded bars carry syndicated copy.</p>
+  </aside>
+</article>
+
+{% if lead.is_ai %}
+<section class="section" aria-labelledby="lead-split-heading">
+  <div class="section__head">
+    <h2 id="lead-split-heading">Where they split</h2>
+    <p class="section__note">How the lead story is framed across today's outlets. Every quote is checked word-for-word against the outlet's RSS text.</p>
+  </div>
+  <div class="panel-grid panel-grid--lead">
+    {% for panel in lead.panels %}
+    {{ panel_card(panel, now, loop.index) }}
+    {% endfor %}
+  </div>
+</section>
+{% if lead.facts %}
+<section class="section" aria-labelledby="lead-facts-heading">
+  <div class="section__head">
+    <h2 id="lead-facts-heading">What they agree on</h2>
+    <p class="section__note">Ground shared by at least two outlets in the lead story.</p>
+  </div>
+  <ol class="facts facts--compact">
+    {% for f in lead.facts %}
+    <li class="fact">
+      <p class="fact__text">{{ f.fact }}</p>
+      <p class="fact__cites">
+        {% for c in f.citations %}
+        {% if c.article %}
+        <a class="chip" href="{{ c.article.url }}" target="_blank" rel="noopener noreferrer nofollow"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}<span aria-hidden="true">↗</span></a>
+        {% else %}
+        <span class="chip"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}</span>
+        {% endif %}
+        {% endfor %}
+      </p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
+{% else %}
+<section class="section" aria-labelledby="lead-headlines-heading">
+  <div class="section__head">
+    <h2 id="lead-headlines-heading">Their headlines, side by side</h2>
+    <p class="section__note">No AI framing analysis is attached to the lead story yet. These are the outlets' original RSS headlines and excerpts.</p>
+  </div>
+  <div class="headline-grid">
+    {% for a in lead.articles %}
+    {{ headline_card(a, now) }}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if more %}
+<section class="section" aria-labelledby="more-heading">
+  <div class="section__head">
+    <h2 id="more-heading">More splits today</h2>
+    <p class="section__note">{{ more|length }} more {{ "story" if more|length == 1 else "stories" }} covered by two or more independent outlets.</p>
+  </div>
+  <div class="split-list">
+    {% for item in more %}
+    {{ split_card(item, root) }}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% else %}
+<div class="empty">
+  <p class="eyebrow">Quiet desk</p>
+  <h1>No shared story on the wire right now.</h1>
+  <p>{{ site.name }} only publishes a comparison when at least two independent outlets have covered the same event within the last {{ window_hours }} hours. The next edition will be along shortly — earlier comparisons are in the archive.</p>
+  <p class="empty__actions"><a class="button" href="{{ root }}/archive/">Browse the archive <span aria-hidden="true">→</span></a></p>
+</div>
+{% endif %}
+
+<section class="steps" aria-labelledby="how-heading">
+  <div class="steps__intro">
+    <p class="eyebrow">The method</p>
+    <h2 id="how-heading">Same story. Different front pages.</h2>
+  </div>
+  <ol class="steps__list">
+    <li class="step">
+      <span class="step__num">01</span>
+      <h3>Reads the wires</h3>
+      <p>We poll the public RSS feeds of {{ source_count }} Indian newsrooms and cluster reports on the same event.</p>
+    </li>
+    <li class="step">
+      <span class="step__num">02</span>
+      <h3>Maps the framing</h3>
+      <p>An AI headline desk compares how each outlet tells it — and every quote is checked line-by-line against the original RSS text.</p>
+    </li>
+    <li class="step">
+      <span class="step__num">03</span>
+      <h3>Links to the source</h3>
+      <p>Every panel opens the publisher's report. No full articles are republished and nothing is hidden behind a login.</p>
+    </li>
+  </ol>
+</section>
+{% endblock %}

@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block content %}
+<header class="page-head">
+  <p class="eyebrow">About</p>
+  <h1>The same story, as India's newsrooms tell it.</h1>
+  <p class="page-head__dek">{{ site.name }} puts the day's shared stories side by side so you can see what each outlet leads with — and what it leaves out. No login, no infinite feed, no hot takes.</p>
+</header>
+
+<div class="prose">
+  <section>
+    <h2>What you get</h2>
+    <p>Each story gets one page: a neutral headline written for the comparison, a one-line summary of where coverage splits, two to four framing panels quoting each outlet's own words, a list of facts at least two outlets agree on, and links to every original report. Original headlines are never rewritten.</p>
+  </section>
+
+  <section>
+    <h2>How a comparison is made</h2>
+    <ol class="prose-list">
+      <li><strong>RSS in.</strong> We poll {{ source_count }} public RSS feeds three times a day and keep titles, links and short excerpts — never full articles, never anything behind a paywall.</li>
+      <li><strong>Cluster.</strong> Reports on the same event are grouped by headline and excerpt similarity within a {{ window_hours }}-hour window. At least two independent outlets are required, with one report per outlet.</li>
+      <li><strong>AI headline desk.</strong> A language model reads the clustered headlines and excerpts and drafts the neutral headline, split line, shared facts and framing panels. Only a few new stories are analysed per run; repeats come from a cache.</li>
+      <li><strong>Check.</strong> Every quoted line has to appear word-for-word in that outlet's own RSS title or excerpt. Every citation has to name an outlet that is in the story. If any check fails, the story falls back to a plain side-by-side of original headlines.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>What the AI does not do</h2>
+    <ul class="prose-list prose-list--bullets">
+      <li>It never rewrites, truncates or replaces an outlet's headline. Original headlines are shown as published and link to the publisher.</li>
+      <li>It does not read full articles, invent quotes, or cite an outlet that is not in the cluster.</li>
+      <li>It does not decide who is right. Panels describe emphasis, not truth, and every framing is labelled as AI-written.</li>
+      <li>It does not run when you load the page. Pages are static files; there is no public AI endpoint to abuse.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Syndicated copy</h2>
+    <p>If two outlets run near-identical text — shared wire copy — the later one is marked <span class="tag">Wire copy</span> and is not counted as an independent framing. A story where every outlet runs the same copy is dropped rather than presented as a split.</p>
+  </section>
+
+  <section>
+    <h2>Limits and mistakes</h2>
+    <p>Clustering works on headlines and excerpts, so it misses stories and can occasionally pair two similar-sounding but different events. AI summaries can be imprecise even when every quote checks out. The excerpt shown is whatever the RSS feed supplies; some feeds are stingy. If something looks wrong, trust the original report{% if site.contact_email or site.repository_url %} and <a href="{% if site.contact_email %}mailto:{{ site.contact_email }}{% else %}{{ site.repository_url }}{% endif %}">tell us</a>{% endif %}.</p>
+    <p>Editions are kept for {{ retention_days }} days. The site is rebuilt from scratch three times a day, around 8:30 am, 4:30 pm and 12:30 am IST.</p>
+  </section>
+
+  <section>
+    <h2>AI provider and disclosure</h2>
+    <p>AI analysis is generated through an OpenAI-compatible language-model API and labelled on every page. Prompts contain only the RSS headlines, excerpts, outlet names and timestamps shown on the story page; prompts, generated text and basic request metadata may be processed or logged by the model provider. {{ site.name }} collects no reader data — there are no accounts, cookies, trackers or ads on the site.</p>
+  </section>
+</div>
+
+<section class="section" aria-labelledby="sources-heading">
+  <div class="section__head">
+    <h2 id="sources-heading">The outlets we read</h2>
+    <p class="section__note">{{ source_list|length }} public RSS feeds. Only feeds that can be read as plain RSS from a server are listed.</p>
+  </div>
+  <ul class="source-grid">
+    {% for s in source_list %}
+    <li class="source-card {{ s.mark_class }}">
+      <span class="mark {{ s.mark_class }}">{{ s.short }}</span>
+      <div class="source-card__body">
+        <a class="source-card__name" href="{{ s.homepage }}" target="_blank" rel="noopener noreferrer nofollow">{{ s.name }} <span class="ext" aria-hidden="true">↗</span></a>
+        <p class="source-card__meta">{{ s.category }} <span class="sep" aria-hidden="true">·</span> <a href="{{ s.feed }}" rel="nofollow">RSS</a></p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endblock %}
