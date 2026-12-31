@@ -3,57 +3,30 @@ from __future__ import annotations
 import copy
 import json
 from datetime import datetime, timedelta, timezone
-from types import SimpleNamespace
 
 import pytest
 
 from splitline.analysis import (
+    ANALYSIS_VERSION,
     AnalysisError,
-    PROMPT_VERSION,
     analyze_articles,
-    build_messages,
     cache_key,
+    deterministic_analysis,
     extractive_analysis,
     extractive_headline,
     find_verbatim_quote,
     framing_articles,
-    llm_calls_on_day,
     load_cache,
     parse_json_object,
     save_cache,
     validate_analysis,
 )
-from splitline.llm import LLMError, LLMResponse
+from splitline.models import Article
 
 HINDU_TITLE = "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities"
 EXPRESS_TITLE = "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts"
 HINDU_EXCERPT = "The state appealed the order that struck down the quota for Christian converts."
 EXPRESS_EXCERPT = "The appeal argues the High Court misread the 1950 presidential order on conversion."
-
-VALID_REPLY = {
-    "headline": "Tamil Nadu challenges quota ruling in Supreme Court",
-    "split": "The reports focus on the legal challenge, with one leading on the community and the other on the conversion clause.",
-    "shared_facts": [
-        {
-            "fact": "Tamil Nadu has appealed a Madras High Court ruling on the quota.",
-            "sources": ["the-hindu", "indian-express"],
-        }
-    ],
-    "panels": [
-        {
-            "source_id": "the-hindu",
-            "label": "Community focus",
-            "gist": "The Hindu leads with the effect of the verdict on Christian communities.",
-            "quote": "scrapping quota for Christian communities",
-        },
-        {
-            "source_id": "indian-express",
-            "label": "Legal framing",
-            "gist": "Indian Express foregrounds the High Court order and Christian converts.",
-            "quote": "order striking down quota for Christian converts",
-        },
-    ],
-}
 
 
 @pytest.fixture
@@ -64,69 +37,105 @@ def pair(make_article):
     ]
 
 
-class FakeLLM:
-    def __init__(self, content: str = "", error: Exception | None = None, model: str = "test/model"):
-        self.config = SimpleNamespace(model=model)
-        self.content = content
-        self.error = error
-        self.calls = 0
-
-    def complete(self, system_prompt: str, user_prompt: str) -> LLMResponse:
-        self.calls += 1
-        if self.error is not None:
-            raise self.error
-        return LLMResponse(content=self.content, model=self.config.model, usage={"total_tokens": 42}, attempts=1)
-
-
 # ---------------------------------------------------------------------------
-# Prompt
+# Deterministic analysis
 # ---------------------------------------------------------------------------
 
 
-def test_build_messages_contains_only_supplied_rss_fields(pair):
-    system, user = build_messages(pair, window_hours=36)
-    payload = json.loads(user)
+def test_deterministic_analysis_returns_grounded_output(pair):
+    analysis = deterministic_analysis(pair, generated_at="2026-12-30T12:00:00Z")
 
-    assert "shared_facts" in system and "panels" in system
-    assert "between 2 and 2 items" in system
-    assert payload["outlet_count"] == 2
-    assert [item["source_id"] for item in payload["outlets"]] == ["the-hindu", "indian-express"]
-    first = payload["outlets"][0]
-    assert first["title"] == HINDU_TITLE
-    assert first["excerpt"] == HINDU_EXCERPT
-    assert first["framing"] is True
-    assert first["wire_copy"] is False
-    assert "published_ist" in first
+    assert analysis["method"] == "deterministic"
+    assert analysis["prompt_version"] == ANALYSIS_VERSION
+    assert analysis["generated_at"] == "2026-12-30T12:00:00Z"
+    assert len(analysis["headline"]) >= 3
+    assert len(analysis["split"]) >= 20
+    assert len(analysis["panels"]) >= 2
+    for panel in analysis["panels"]:
+        assert panel["source_id"] in {"the-hindu", "indian-express"}
+        assert panel["quote"]
+        assert panel["quote_from"] in ("headline", "excerpt")
 
 
-def test_build_messages_caps_panels_at_four(make_article):
+def test_deterministic_analysis_quotes_are_verbatim(pair):
+    analysis = deterministic_analysis(pair, generated_at="2026-12-30T12:00:00Z")
+
+    by_source = {a.source_id: a for a in pair}
+    for panel in analysis["panels"]:
+        article = by_source[panel["source_id"]]
+        source_text = article.title if panel["quote_from"] == "headline" else article.excerpt
+        assert panel["quote"] in source_text, f"quote not in {panel['source_id']} {panel['quote_from']}"
+
+
+def test_deterministic_analysis_panels_are_distinct_outlets(pair):
+    analysis = deterministic_analysis(pair, generated_at="2026-12-30T12:00:00Z")
+    ids = [panel["source_id"] for panel in analysis["panels"]]
+    assert len(ids) == len(set(ids))
+
+
+def test_deterministic_analysis_shared_facts_cite_two_sources(pair):
+    analysis = deterministic_analysis(pair, generated_at="2026-12-30T12:00:00Z")
+    for fact in analysis["shared_facts"]:
+        assert len(fact["sources"]) >= 2
+        for sid in fact["sources"]:
+            assert sid in {"the-hindu", "indian-express"}
+
+
+def test_deterministic_analysis_no_political_labels(pair):
+    analysis = deterministic_analysis(pair, generated_at="2026-12-30T12:00:00Z")
+    text = json.dumps(analysis, ensure_ascii=False).lower()
+    for banned in ("right-wing", "leftwing", "left wing", "right wing", "conservative", "liberal"):
+        assert banned not in text, f"banned political label found: {banned}"
+
+
+# ---------------------------------------------------------------------------
+# Extractive headline (unchanged logic)
+# ---------------------------------------------------------------------------
+
+
+def test_extractive_headline_uses_shared_words_in_order_with_acronyms(make_article):
     articles = [
-        make_article(source_id=f"outlet-{index}", title=f"Headline number {index} about the same event") for index in range(6)
-    ]
-    system, _ = build_messages(articles)
-    assert "between 2 and 4 items" in system
-
-
-def test_build_messages_marks_wire_copy_as_not_for_framing(make_article):
-    articles = [
-        make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT),
         make_article("indian-express", EXPRESS_TITLE, EXPRESS_EXCERPT),
-        make_article("mint", "Agencies: Tamil Nadu moves top court", "Syndicated copy.", wire_copy=True),
+        make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT),
     ]
-    _, user = build_messages(articles)
-    outlets = {item["source_id"]: item for item in json.loads(user)["outlets"]}
-    assert outlets["mint"]["wire_copy"] is True
-    assert outlets["mint"]["framing"] is False
-    assert outlets["the-hindu"]["framing"] is True
+    headline = extractive_headline(articles)
+    assert headline.startswith("Tamil Nadu Moves")
+    assert "Madras" in headline
+    assert "Quota" in headline
+    assert "Christian" in headline
+    assert len(headline.split()) <= 9
 
 
-def test_framing_articles_prefers_non_wire_copy(make_article):
-    a = make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT)
-    b = make_article("indian-express", EXPRESS_TITLE, EXPRESS_EXCERPT)
-    c = make_article("mint", "Wire title", "Wire excerpt", wire_copy=True)
-    assert [article.source_id for article in framing_articles([a, b, c])] == ["the-hindu", "indian-express"]
-    # With only one independent outlet, wire copy is used rather than losing the story.
-    assert len(framing_articles([a, c])) == 2
+def test_extractive_headline_keeps_acronyms_and_drops_duplicate_stems(make_article):
+    articles = [
+        make_article("mint", "Repeat traffic offenders could lose driving licences; mandatory driving tests proposed", "x"),
+        make_article("the-hindu", "New Year traffic plan: Repeat drunk driving can land offenders in jail for 2 years, ₹15,000 fine", "y"),
+    ]
+    headline = extractive_headline(articles)
+    assert "Repeat" in headline and "Traffic" in headline and "Offenders" in headline
+    assert headline.count("Driving") == 1
+
+    aiims = extractive_headline(
+        [
+            make_article("mint", "Dedicated accommodation, dining facilities for attendants to be developed across all AIIMS: JP Nadda", "x"),
+            make_article("the-hindu", "Patient attendants to get accommodation, dining facilities across all AIIMS, key institutes: Nadda", "y"),
+        ]
+    )
+    assert "AIIMS" in aiims
+    assert "Accommodation" in aiims and "Facilities" in aiims
+
+
+def test_extractive_headline_handles_empty_input():
+    assert extractive_headline([]) == "A story covered by multiple outlets"
+
+
+def test_extractive_analysis_shape(pair):
+    analysis = extractive_analysis(pair, generated_at="2026-12-30T12:00:00Z")
+    assert analysis["method"] == "extractive"
+    assert analysis["panels"] == []
+    assert analysis["shared_facts"] == []
+    assert "2 outlets" in analysis["split"]
+    assert analysis["generated_at"] == "2026-12-30T12:00:00Z"
 
 
 # ---------------------------------------------------------------------------
@@ -170,12 +179,38 @@ def test_find_verbatim_quote_rejects_paraphrases_and_short_fragments():
 # ---------------------------------------------------------------------------
 
 
+VALID_REPLY = {
+    "headline": "Tamil Nadu challenges quota ruling in Supreme Court",
+    "split": "The reports focus on the legal challenge, with one leading on the community and the other on the conversion clause.",
+    "shared_facts": [
+        {
+            "fact": "Tamil Nadu has appealed a Madras High Court ruling on the quota.",
+            "sources": ["the-hindu", "indian-express"],
+        }
+    ],
+    "panels": [
+        {
+            "source_id": "the-hindu",
+            "label": "Community focus",
+            "gist": "The Hindu leads with the effect of the verdict on Christian communities.",
+            "quote": "scrapping quota for Christian communities",
+        },
+        {
+            "source_id": "indian-express",
+            "label": "Legal framing",
+            "gist": "Indian Express foregrounds the High Court order and Christian converts.",
+            "quote": "order striking down quota for Christian converts",
+        },
+    ],
+}
+
+
 def test_validate_analysis_accepts_grounded_output(pair):
     result = validate_analysis(VALID_REPLY, pair, model="test/model", generated_at="2026-12-30T10:00:00Z")
 
     assert result["method"] == "llm"
     assert result["model"] == "test/model"
-    assert result["prompt_version"] == PROMPT_VERSION
+    assert result["prompt_version"] == ANALYSIS_VERSION
     assert result["headline"] == VALID_REPLY["headline"]
     assert result["panels"][0]["quote"] == "scrapping quota for Christian communities"
     assert result["panels"][0]["quote_from"] == "headline"
@@ -237,7 +272,7 @@ def test_validate_analysis_rejects_bad_output(pair, mutator, message):
 
 def test_validate_analysis_rejects_quote_borrowed_from_another_outlet(pair):
     raw = copy.deepcopy(VALID_REPLY)
-    raw["panels"][0]["quote"] = "order striking down quota for Christian converts"  # Indian Express text
+    raw["panels"][0]["quote"] = "order striking down quota for Christian converts"
     with pytest.raises(AnalysisError, match="verbatim substring of the-hindu"):
         validate_analysis(raw, pair)
 
@@ -263,7 +298,6 @@ def test_validate_analysis_rejects_panel_from_wire_copy_only_outlet(make_article
 
 
 def test_validate_analysis_limits_panels_to_non_wire_outlets(make_article):
-    # Only two outlets have independent copy, so a third panel is rejected outright.
     articles = [
         make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT),
         make_article("indian-express", EXPRESS_TITLE, EXPRESS_EXCERPT),
@@ -284,56 +318,6 @@ def test_validate_analysis_limits_panels_to_non_wire_outlets(make_article):
 
 
 # ---------------------------------------------------------------------------
-# Extractive fallback
-# ---------------------------------------------------------------------------
-
-
-def test_extractive_headline_uses_shared_words_in_order_with_acronyms(make_article):
-    articles = [
-        make_article("indian-express", EXPRESS_TITLE, EXPRESS_EXCERPT),
-        make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT),
-    ]
-    headline = extractive_headline(articles)
-    assert headline.startswith("Tamil Nadu Moves")
-    assert "Madras" in headline
-    assert "Quota" in headline
-    assert "Christian" in headline
-    assert len(headline.split()) <= 9
-
-
-def test_extractive_headline_keeps_acronyms_and_drops_duplicate_stems(make_article):
-    articles = [
-        make_article("mint", "Repeat traffic offenders could lose driving licences; mandatory driving tests proposed", "x"),
-        make_article("the-hindu", "New Year traffic plan: Repeat drunk driving can land offenders in jail for 2 years, ₹15,000 fine", "y"),
-    ]
-    headline = extractive_headline(articles)
-    assert "Repeat" in headline and "Traffic" in headline and "Offenders" in headline
-    assert headline.count("Driving") == 1
-
-    aiims = extractive_headline(
-        [
-            make_article("mint", "Dedicated accommodation, dining facilities for attendants to be developed across all AIIMS: JP Nadda", "x"),
-            make_article("the-hindu", "Patient attendants to get accommodation, dining facilities across all AIIMS, key institutes: Nadda", "y"),
-        ]
-    )
-    assert "AIIMS" in aiims
-    assert "Accommodation" in aiims and "Facilities" in aiims
-
-
-def test_extractive_headline_handles_empty_input():
-    assert extractive_headline([]) == "A story covered by multiple outlets"
-
-
-def test_extractive_analysis_shape(pair):
-    analysis = extractive_analysis(pair, generated_at="2026-12-30T10:00:00Z")
-    assert analysis["method"] == "extractive"
-    assert analysis["panels"] == []
-    assert analysis["shared_facts"] == []
-    assert "2 outlets" in analysis["split"]
-    assert analysis["generated_at"] == "2026-12-30T10:00:00Z"
-
-
-# ---------------------------------------------------------------------------
 # Cache
 # ---------------------------------------------------------------------------
 
@@ -343,7 +327,7 @@ def test_cache_key_is_order_independent_and_source_sensitive(pair, make_article)
     assert base == cache_key(list(reversed(pair)), "test/model")
     assert base != cache_key(pair, "other/model")
     assert base != cache_key(pair, "test/model", prompt_version="v2")
-    extra = pair + [make_article("mint", "Another report on the same court case", "Details.")]
+    extra = pair + [Article(source_id="mint", source_name="Mint", title="Another report on the same court case", url="https://example.test/mint", excerpt="Details.", published_at="2026-12-30T10:00:00Z")]
     assert base != cache_key(extra, "test/model")
     pair[0].url = "https://example.test/changed"
     assert base != cache_key(pair, "test/model")
@@ -379,90 +363,47 @@ def test_load_cache_tolerates_missing_or_corrupt_files(tmp_path):
     assert load_cache(path) == {"version": 1, "entries": {}}
 
 
-def test_llm_calls_on_day_uses_ist_calendar_day():
-    cache = {
-        "entries": {
-            "late_dec30": {"created_at": "2026-12-30T18:29:00Z", "analysis": {}},  # 23:59 IST Dec 30
-            "early_dec31": {"created_at": "2026-12-30T18:31:00Z", "analysis": {}},  # 00:01 IST Dec 31
-            "dec31_morning": {"created_at": "2026-12-31T04:00:00Z", "analysis": {}},  # 09:30 IST Dec 31
-            "bad": {"created_at": "nope", "analysis": {}},
-        }
-    }
-    assert llm_calls_on_day(cache, datetime(2026, 12, 30, 18, 0, tzinfo=timezone.utc)) == 1
-    assert llm_calls_on_day(cache, datetime(2026, 12, 31, 5, 0, tzinfo=timezone.utc)) == 2
-
-
 # ---------------------------------------------------------------------------
-# analyze_articles orchestration
+# analyze_articles orchestration (deterministic)
 # ---------------------------------------------------------------------------
 
 NOW = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc)
 
 
-def test_analyze_articles_uses_llm_and_caches_valid_result(pair):
+def test_analyze_articles_uses_deterministic_and_caches(pair):
     cache = {"version": 1, "entries": {}}
-    llm = FakeLLM(content=json.dumps(VALID_REPLY))
 
-    first = analyze_articles(
-        pair, llm=llm, cache=cache, allow_call=True, window_hours=36, now=NOW, model="test/model"
-    )
+    first = analyze_articles(pair, cache=cache, now=NOW)
 
-    assert first.status == "llm"
-    assert first.analysis["method"] == "llm"
+    assert first.status == "deterministic"
+    assert first.analysis["method"] == "deterministic"
     assert first.analysis["generated_at"] == "2026-12-30T12:00:00Z"
-    assert first.attempts == 1
-    assert first.usage["total_tokens"] == 42
     assert list(cache["entries"]) == [first.cache_key]
-    assert llm.calls == 1
 
-    # Same outlet set: served from cache, no second API call.
-    second = analyze_articles(
-        pair, llm=llm, cache=cache, allow_call=True, window_hours=36, now=NOW, model="test/model"
-    )
+    # Same outlet set: served from cache.
+    second = analyze_articles(pair, cache=cache, now=NOW)
     assert second.status == "cached"
-    assert second.analysis["headline"] == VALID_REPLY["headline"]
-    assert llm.calls == 1
+    assert second.analysis["headline"] == first.analysis["headline"]
 
 
-def test_analyze_articles_does_not_cache_invalid_output(pair):
+def test_analyze_articles_without_cache_returns_deterministic(pair):
+    outcome = analyze_articles(pair, cache=None, now=NOW)
+    assert outcome.status == "deterministic"
+    assert outcome.analysis["method"] == "deterministic"
+
+
+def test_analyze_articles_different_outlets_change_key(pair, make_article):
     cache = {"version": 1, "entries": {}}
-    bad = copy.deepcopy(VALID_REPLY)
-    bad["panels"][0]["quote"] = "a quote that nobody wrote"
-    llm = FakeLLM(content=json.dumps(bad))
-
-    outcome = analyze_articles(
-        pair, llm=llm, cache=cache, allow_call=True, window_hours=36, now=NOW, model="test/model"
-    )
-
-    assert outcome.status == "fallback"
-    assert "verbatim" in outcome.detail
-    assert outcome.analysis["method"] == "extractive"
-    assert cache["entries"] == {}
-    assert llm.calls == 1
+    first = analyze_articles(pair, cache=cache, now=NOW)
+    extra = pair + [make_article("mint", "Another report on the same court case", "Details.")]
+    second = analyze_articles(extra, cache=cache, now=NOW)
+    assert first.cache_key != second.cache_key
 
 
-def test_analyze_articles_handles_llm_errors_without_caching(pair):
-    cache = {"version": 1, "entries": {}}
-    llm = FakeLLM(error=LLMError("HTTP 503", status=503, retryable=True))
-
-    outcome = analyze_articles(
-        pair, llm=llm, cache=cache, allow_call=True, window_hours=36, now=NOW, model="test/model"
-    )
-
-    assert outcome.status == "fallback"
-    assert "HTTP 503" in outcome.detail
-    assert outcome.analysis["method"] == "extractive"
-    assert cache["entries"] == {}
-
-
-def test_analyze_articles_skips_llm_when_not_allowed_or_missing(pair):
-    cache = {"version": 1, "entries": {}}
-    llm = FakeLLM(content=json.dumps(VALID_REPLY))
-
-    skipped = analyze_articles(pair, llm=llm, cache=cache, allow_call=False, window_hours=36, now=NOW, model="test/model")
-    assert skipped.status == "extractive"
-    assert llm.calls == 0
-
-    disabled = analyze_articles(pair, llm=None, cache=cache, allow_call=True, window_hours=36, now=NOW)
-    assert disabled.status == "extractive"
-    assert disabled.analysis["method"] == "extractive"
+def test_framing_articles_prefers_non_wire_copy(make_article):
+    a = make_article("the-hindu", HINDU_TITLE, HINDU_EXCERPT)
+    b = make_article("indian-express", EXPRESS_TITLE, EXPRESS_EXCERPT)
+    c = make_article("mint", "Wire title", "Wire excerpt", wire_copy=True)
+    assert [article.source_id for article in framing_articles([a, b, c])] == ["the-hindu", "indian-express"]
+    # With only one independent outlet, wire copy is used rather than losing the story.
+    assert len(framing_articles([a, c])) == 2

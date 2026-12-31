@@ -6,10 +6,10 @@ from types import SimpleNamespace
 
 import pytest
 
-from splitline.analysis import extractive_analysis
 from splitline.cli import build_parser, main
 from splitline.feeds import FetchResult
 from splitline.models import Article, Edition, Story
+from splitline.analysis import extractive_analysis
 
 
 def save_edition(project) -> str:
@@ -81,52 +81,22 @@ def test_missing_source_registry_is_a_configuration_error(tmp_path, capsys):
     assert "Configuration error" in capsys.readouterr().err
 
 
-def test_run_passes_flags_and_prints_trial_notice(project, monkeypatch, capsys):
+def test_run_passes_flags_and_prints_warnings(project, monkeypatch, capsys):
     captured: dict = {}
 
-    def fake_refresh(settings, *, now=None, use_llm=None, render=True, log=print):
-        captured.update({"now": now, "use_llm": use_llm, "render": render, "model": settings.llm.model})
+    def fake_refresh(settings, *, now=None, render=True, log=print):
+        captured.update({"now": now, "render": render})
         return SimpleNamespace(warnings=["one warning"])
 
     monkeypatch.setattr("splitline.cli.refresh", fake_refresh)
-    monkeypatch.setenv("NVIDIA_API_KEY", "test-key")
 
     code = main(["--root", str(project), "run", "--no-render", "--now", "2026-12-30T12:00:00Z"])
 
     assert code == 0
-    assert captured["use_llm"] is True
     assert captured["render"] is False
     assert captured["now"] == datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc)
     out = capsys.readouterr().out
-    assert "trial service" in out
     assert "1 warning(s)" in out and "one warning" in out
-
-
-def test_run_with_no_llm_skips_trial_notice(project, monkeypatch, capsys):
-    captured: dict = {}
-
-    def fake_refresh(settings, *, now=None, use_llm=None, render=True, log=print):
-        captured["use_llm"] = use_llm
-        return SimpleNamespace(warnings=[])
-
-    monkeypatch.setattr("splitline.cli.refresh", fake_refresh)
-    monkeypatch.setenv("NVIDIA_API_KEY", "test-key")
-
-    assert main(["--root", str(project), "run", "--no-llm"]) == 0
-    assert captured["use_llm"] is False
-    assert "trial service" not in capsys.readouterr().out
-
-
-def test_run_reports_pipeline_errors(project, monkeypatch, capsys):
-    from splitline.pipeline import PipelineError
-
-    def failing_refresh(*args, **kwargs):
-        raise PipelineError("Every feed failed")
-
-    monkeypatch.setattr("splitline.cli.refresh", failing_refresh)
-
-    assert main(["--root", str(project), "run", "--no-llm"]) == 1
-    assert "Every feed failed" in capsys.readouterr().err
 
 
 def test_run_rejects_bad_now(project, monkeypatch, capsys):

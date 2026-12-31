@@ -14,13 +14,6 @@ from .feeds import fetch_all
 from .models import parse_dt
 from .pipeline import PipelineError, load_editions, refresh
 
-TRIAL_NOTICE = (
-    "Note: NVIDIA's hosted NIM endpoint (integrate.api.nvidia.com) is a free trial service. "
-    "NVIDIA's API Trial Terms limit it to non-production use and say prompts and outputs may be "
-    "logged to improve NVIDIA products. For a public launch, point LLM_BASE_URL / LLM_API_KEY / "
-    "LLM_MODEL at a production provider - no code changes needed."
-)
-
 
 def _load_settings(args: argparse.Namespace) -> Settings:
     return Settings.load(root=args.root, sources_path=args.sources)
@@ -34,15 +27,10 @@ def _parse_now(raw: str | None) -> datetime | None:
 
 def cmd_run(args: argparse.Namespace) -> int:
     settings = _load_settings(args)
-    use_llm = not args.no_llm
-    if use_llm and settings.llm.enabled and "integrate.api.nvidia.com" in settings.llm.base_url:
-        print(TRIAL_NOTICE)
-        print()
     try:
         result = refresh(
             settings,
             now=_parse_now(args.now),
-            use_llm=use_llm,
             render=not args.no_render,
             log=print,
         )
@@ -63,8 +51,7 @@ def cmd_build(args: argparse.Namespace) -> int:
     editions = load_editions(settings.editions_dir)
     if not editions:
         print(
-            "No editions saved yet. Run `python -m splitline run` first (without a key it still builds "
-            "the extractive, headlines-only site).",
+            "No editions saved yet. Run `python -m splitline run` first to build the site.",
             file=sys.stderr,
         )
         return 1
@@ -123,7 +110,6 @@ def build_parser() -> argparse.ArgumentParser:
     sub = parser.add_subparsers(dest="command", required=True)
 
     run_parser = sub.add_parser("run", help="Fetch feeds, build an edition and render the static site")
-    run_parser.add_argument("--no-llm", action="store_true", help="Skip AI analysis; use original headlines only")
     run_parser.add_argument("--no-render", action="store_true", help="Save the edition without rendering HTML")
     run_parser.add_argument("--now", default=None, help="Override current time (ISO-8601; for testing)")
     run_parser.set_defaults(func=cmd_run)

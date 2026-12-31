@@ -99,7 +99,7 @@ class Story:
 
     @property
     def is_ai(self) -> bool:
-        return self.method == "llm"
+        return self.method in ("llm", "deterministic")
 
     @property
     def source_count(self) -> int:

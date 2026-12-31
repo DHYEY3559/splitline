@@ -1,0 +1,542 @@
+{
+  "id": "2026-12-30-2022",
+  "generated_at": "2026-12-30T14:52:46Z",
+  "generated_at_ist": "2026-12-30T20:22+05:30",
+  "stories": [
+    {
+      "slug": "tata-trusts-charity-commissioner-seeks-neville-appointment-13688099",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Tata Trusts Charity Commissioner Seeks Neville Appointment Records",
+        "split": "3 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Regulator Seeks Records Of Meeting At Which Neville Tata Appointed SDTT Trustee",
+          "url": "https://www.ndtv.com/india-news/regulator-seeks-records-of-meeting-at-which-noel-tata-appointed-sdtt-trustee-12531472",
+          "excerpt": "Neville Tata is the son of Noel Tata",
+          "published_at": "2026-12-30T14:14:55Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Charity Commissioner seeks records of Neville Tata’s appointment on Tata Trusts",
+          "url": "https://www.thehindubusinessline.com/companies/charity-commissioner-seeks-records-of-neville-tatas-appointment-on-tata-trusts/article71873107.ece",
+          "excerpt": "The fresh letter comes following his directives to trustees to resolve disputes by January 15 or face legal action",
+          "published_at": "2026-12-30T13:50:20Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Tata Trusts row: Charity commissioner seeks Neville Tata's appointment records",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/tata-trusts-row-charity-commissioner-seeks-full-records-of-neville-tatas-appointment-as-trustee/articleshow/137172367.cms",
+          "excerpt": "Commissioner Amogh Kaloti ordered trustees to submit complete records of a Sir Dorabji Tata Trust meeting. Records concern Neville Tata’s appointment, including minutes, notice and agenda from the November 2025 meeting. Two trustees filed complaints, and records are due January 18, while amicable resolution is expected by January 15. Sir Ratan Tata Trust must appoint three trustees and reduce lifetime trustees to one under Maharashtra law.",
+          "published_at": "2026-12-30T13:26:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "tamil-nadu-moves-court-against-madras-hc-quota-for-4bd1e73a",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Tamil Nadu Moves Court against Madras HC Quota for Christian Communities",
+        "split": "3 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities",
+          "url": "https://www.deccanherald.com/india/tamil-nadu-moves-supreme-court-against-madras-hc-verdict-scrapping-quota-for-christian-communities-4272553",
+          "excerpt": "",
+          "published_at": "2026-12-30T13:25:03Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Tamil Nadu moves SC against Madras HC order striking down quota for Christian converts",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/30/tamil-nadu-moves-sc-against-madras-hc-order-striking-down-quota-for-christian-converts",
+          "excerpt": "",
+          "published_at": "2026-12-30T12:18:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Tamil Nadu moves top court after HC strikes down quota for Christian communities",
+          "url": "https://www.hindustantimes.com/india-news/tamil-nadu-moves-supreme-court-court-against-madras-high-court-order-striking-down-quota-for-christian-fishing-communities-101798630662938.html",
+          "excerpt": "The Tamil Nadu government has sought a stay on the high court verdict, contending that it is bad in law and contrary to the Constitution.",
+          "published_at": "2026-12-30T11:50:33Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "crore-trail-delhi-police-7e0a6d14",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Crore Trail Delhi Police",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Delhi Police bust suspected cryptocurrency trail of over ₹8,000 crore, arrest 23 conmen",
+          "url": "https://www.thehindu.com/news/national/cyber-fraud-network-busted-in-delhi-23-arrested-8000-crore-cryptocurrency-trail-exposed/article71872233.ece",
+          "excerpt": "Nationwide crackdown across 10 States and Union Territories exposes links between former hawala operators and cyber fraudsters, with investigators tracing 88 lakh USDT transactions and placing ₹17.42 crore on lien in bank accounts",
+          "published_at": "2026-12-30T14:44:15Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Rs 8,000 crore trail leads Delhi Police to 23",
+          "url": "https://economictimes.indiatimes.com/news/india/delhi-police-busts-crypto-network-linked-to-cyber-fraud-23-arrested-rs-8000-crore-trail-traced/articleshow/137171570.cms",
+          "excerpt": "",
+          "published_at": "2026-12-30T12:58:38Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "tamil-nadu-announces-pongal-gift-f6b548dc",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Tamil Nadu Announces Pongal Gift",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Tamil Nadu announces ₹1,000 Pongal gift for ration card holders",
+          "url": "https://www.thehindubusinessline.com/news/tamil-nadu-announces-1000-pongal-gift-for-ration-card-holders/article71873263.ece",
+          "excerpt": "The package will also include one kilogram of raw rice, one kilogram of sugar and one full-length sugarcane",
+          "published_at": "2026-12-30T14:41:41Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Tamil Nadu CM Vijay announces Pongal gift hamper with ₹1,000 cash for over 2.26 crore beneficiaries",
+          "url": "https://www.hindustantimes.com/india-news/tamil-nadu-cm-vijay-announces-pongal-gift-hamper-with-rs-1-000-cash-for-over-2-26-crore-beneficiaries-101798640136275.html",
+          "excerpt": "Each beneficiary will get one kg of raw rice, one kg of sugar and one sugarcane, in addition to the cash.",
+          "published_at": "2026-12-30T14:20:40Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "bjp-cancels-vijendra-hooda-membership-e748980f",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "BJP Cancels Vijendra Hooda Membership",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Inducted 48 hours ago, BJP cancels membership of Vijendra Hooda over ‘fake’ mark-sheet, degree racket charges",
+          "url": "https://www.deccanherald.com/india/uttar-pradesh/bjp-cancels-membership-of-vijendra-singh-hooda-after-48-hours-of-joining-the-party-4272654",
+          "excerpt": "",
+          "published_at": "2026-12-30T14:39:27Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "BJP cancels Vijendra Singh Hooda’s membership days after induction amid row over cases against him",
+          "url": "https://www.hindustantimes.com/india-news/bjp-cancels-vijendra-singh-hooda-s-membership-days-after-induction-amid-row-over-cases-against-him-101798626003552.html",
+          "excerpt": "Samajwadi Party said a wanted criminal who ruined the lives of millions was washed clean in the BJP’s machine",
+          "published_at": "2026-12-30T10:20:03Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "repeat-traffic-offenders-driving-31221b38",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Repeat Traffic Offenders Driving",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "New Year traffic plan: Repeat drunk driving can land offenders in jail for 2 years, ₹15,000 fine",
+          "url": "https://www.thehindu.com/news/cities/Delhi/new-year-traffic-plan-repeat-drunk-driving-can-land-offenders-in-jail-for-2-years-15000-fine/article71873305.ece",
+          "excerpt": "The traffic police have urged revellers to either hire a cab, use public transport or designate a sober driver for their return journe",
+          "published_at": "2026-12-30T14:34:25Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Repeat traffic offenders could lose driving licences; mandatory driving tests proposed for people above 75",
+          "url": "https://www.livemint.com/news/india/repeat-traffic-offenders-could-lose-driving-licences-mandatory-driving-tests-proposed-for-people-above-75-11798564812385.html",
+          "excerpt": "The Motor Vehicles (Amendment) Bill, 2026, proposes a points-based licensing system, revised penalties for speeding and new eligibility rules for young and elderly motorists",
+          "published_at": "2026-12-29T17:52:39Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "seven-naga-men-ukhrul-1cfd9c5d",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Seven Naga Men Ukhrul",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Thousands gather in Manipur's Ukhrul to bid farewell to seven Naga men killed in attack",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/30/thousands-gather-in-manipurs-ukhrul-to-bid-farewell-to-seven-naga-men-killed-in-attack",
+          "excerpt": "",
+          "published_at": "2026-12-30T14:22:01Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "eastmojo",
+          "source_name": "EastMojo",
+          "title": "Seven slain Naga men brought to Ukhrul hospital for post-mortem",
+          "url": "https://eastmojo.com/manipur/2026/12/29/seven-slain-naga-men-brought-to-ukhrul-hospital-for-post-mortem/",
+          "excerpt": "Ukhrul: Emotions ran high at the Ukhrul District Hospital on Tuesday as the mortal remains of seven Naga men killed in a suspected militant attack in Kamjong district were brought for post-mortem examination. The post-mortem was conducted by a forensic team from Imphal, assisted by medical staff of the Ukhrul District Hospital. Despite the ongoing […] The post Seven slain Naga men brought to Ukhrul hospital for post-mortem appeared first on EastMojo.",
+          "published_at": "2026-12-29T13:17:33Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "attendants-accommodation-dining-facilities-aiims-nadda-6b64a897",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Attendants Accommodation Dining Facilities AIIMS Nadda",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Dedicated accommodation, dining facilities for attendants to be developed across all AIIMS: JP Nadda",
+          "url": "https://www.deccanherald.com/india/uttar-pradesh/dedicated-accommodation-dining-facilities-for-attendants-to-be-developed-across-all-aiims-jp-nadda-4272616",
+          "excerpt": "",
+          "published_at": "2026-12-30T13:59:57Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Patient attendants to get accommodation, dining facilities across all AIIMS, key institutes: Nadda",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/30/patient-attendants-to-get-accommodation-dining-facilities-across-all-aiims-key-institutes-nadda",
+          "excerpt": "",
+          "published_at": "2026-12-30T13:16:37Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "santos-goalkeeper-dead-cb4f25ee",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Santos Goalkeeper Dead",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Santos goalkeeper Diógenes Vinicius, 11-month-old son, mother found dead after speedboat mishap",
+          "url": "https://www.newindianexpress.com/sport/2026/Dec/30/santos-goalkeeper-di%C3%B3genes-vinicius-11-month-old-son-mother-found-dead-after-speedboat-mishap",
+          "excerpt": "",
+          "published_at": "2026-12-30T13:55:28Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Santos goalkeeper Diogenes, 25, confirmed dead after Brazil boat tragedy",
+          "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/tragedy-in-brazil-santos-declare-3-day-mourning-after-goalkeeper-diogenes-25-his-baby-son-and-mother-die-in-speedboat-capsize/articleshow/137172311.cms",
+          "excerpt": "Santos goalkeeper Diogenes Vinicius, 25, has been confirmed dead after rescue teams recovered his body on Wednesday morning following a 15-hour search off Buzios, Rio de Janeiro. Tuesday's speedboat capsize also killed his 11-month-old son, his mother, and the child's nanny, prompting Santos to declare three days of official mourning while police investigate the arrested boat operator.",
+          "published_at": "2026-12-30T13:33:42Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "bodies-recovered-from-avalanche-hit-drass-in-ladakh-toll-452aedb0",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Bodies Recovered from Avalanche Hit Drass in Ladakh Toll",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Three more bodies recovered from avalanche-hit Drass in Ladakh, toll rises to 7",
+          "url": "https://www.hindustantimes.com/india-news/three-more-bodies-recovered-from-avalanche-hit-drass-in-ladakh-death-toll-101798637996246.html",
+          "excerpt": "While two bodies were recovered from the avalanche debris on Tuesday, two were recovered immediately after the avalanche struck on December 26.",
+          "published_at": "2026-12-30T13:47:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Three more bodies recovered from avalanche-hit Drass in Ladakh, toll reaches seven",
+          "url": "https://www.deccanherald.com/india/ladakh/three-more-bodies-recovered-from-avalanche-hit-drass-in-ladakh-toll-reaches-seven-4272446",
+          "excerpt": "",
+          "published_at": "2026-12-30T12:34:21Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "pm-to-disburse-incentives-9c9e50ae",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "PM to Disburse Incentives",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "PM Modi to disburse Rs 3,900 crore incentives under PM-VBRY on January 2",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/30/pm-modi-to-disburse-rs-3900-crore-incentives-under-pm-vbry-on-january-2",
+          "excerpt": "PM Modi",
+          "published_at": "2026-12-30T13:46:45Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "PM to disburse Rs 3,900 cr in job incentives",
+          "url": "https://economictimes.indiatimes.com/news/india/pm-modi-to-disburse-rs-3900-crore-in-job-incentives-under-pm-vbry-distribute-71000-appointment-letters-at-rozgar-mela-on-jan-2/articleshow/137172368.cms",
+          "excerpt": "Prime Minister Narendra Modi will disburse employment incentives worth nearly Rs 3,900 crore to first-time employees and employers under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM- VBRY) on January 2, as the government seeks to boost job creation in the private sector.More than 16 lakh first-time employees and over 1 lakh employers are expected to benefit from the incentives, with the participating employers having generated more than 47 lakh jobs, Union Labour and Employment Minister Mansukh Mandaviya said on Wednesday.Also Read: Seasoned diplomat Pavan Kapoor takes charge as foreign…",
+          "published_at": "2026-12-30T13:29:18Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    },
+    {
+      "slug": "pavan-kapoor-foreign-secretary-969a890b",
+      "edition": "2026-12-30-2022",
+      "analysis": {
+        "headline": "Pavan Kapoor Foreign Secretary",
+        "split": "2 outlets are covering this story. Their original headlines are side by side below.",
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": "splitline-analysis-v1",
+        "generated_at": "2026-12-30T14:52:46Z"
+      },
+      "articles": [
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Pavan Kapoor succeeds Vikram Misri as Foreign Secretary",
+          "url": "https://indianexpress.com/article/india/pavan-kapoor-succeeds-vikram-misri-foreign-secretary-indian-foreign-service-11027269/",
+          "excerpt": "",
+          "published_at": "2026-12-30T13:42:59Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Pavan Kapoor takes charge as Foreign Secretary",
+          "url": "https://www.thehindubusinessline.com/economy/pavan-kapoor-takes-charge-as-foreign-secretary/article71872572.ece",
+          "excerpt": "Former envoy to Russia succeeds Vikram Misri; gets service extension till December 2028",
+          "published_at": "2026-12-30T12:36:40Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-30T14:52:46Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 17,
+    "sources_failed": [],
+    "articles_fetched": 359,
+    "articles_fresh": 346,
+    "clusters_found": 25,
+    "stories_published": 12,
+    "ai_stories": 0,
+    "cached_stories": 0,
+    "fallback_stories": 0,
+    "extractive_stories": 12,
+    "llm_enabled": false,
+    "llm_calls": 0,
+    "llm_failures": 0,
+    "llm_model": "",
+    "prompt_version": "splitline-analysis-v1",
+    "warnings": []
+  }
+}

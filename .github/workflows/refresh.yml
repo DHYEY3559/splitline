@@ -5,11 +5,6 @@ on:
     # 03:00, 11:00 and 19:00 UTC = 08:30, 16:30 and 00:30 IST
     - cron: "0 3,11,19 * * *"
   workflow_dispatch:
-    inputs:
-      no_llm:
-        description: "Skip AI analysis (headlines only, zero LLM calls)"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -37,21 +32,10 @@ jobs:
 
       - name: Build edition
         env:
-          # Prototype default: add NVIDIA_API_KEY as a repository secret.
-          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-          # Production switch: set LLM_API_KEY secret and LLM_BASE_URL / LLM_MODEL variables.
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
-          LLM_MODEL: ${{ vars.LLM_MODEL }}
           SITE_URL: ${{ vars.SITE_URL }}
           CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
           SPLITLINE_USER_AGENT: ${{ vars.SPLITLINE_USER_AGENT }}
-        run: |
-          if [ "${{ inputs.no_llm }}" = "true" ]; then
-            python -m splitline run --no-llm
-          else
-            python -m splitline run
-          fi
+        run: python -m splitline run
 
       - name: Commit edition and rendered site
         run: |

@@ -17,8 +17,8 @@
     {% if edition.run and edition.run.sources_failed %}
     {{ edition.run.sources_failed|length }} {{ "feed was" if edition.run.sources_failed|length == 1 else "feeds were" }} unavailable when this edition was built.
     {% endif %}
-    {% if edition.run and edition.run.ai_stories %}
-    {{ edition.run.ai_stories }} {{ "story carries" if edition.run.ai_stories == 1 else "stories carry" }} a fresh AI framing analysis.
+    {% if edition.run and edition.run.deterministic_stories %}
+    {{ edition.run.deterministic_stories }} {{ "story carries" if edition.run.deterministic_stories == 1 else "stories carry" }} a fresh framing comparison.
     {% endif %}
   </p>
 </header>

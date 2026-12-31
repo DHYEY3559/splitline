@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from splitline.analysis import PROMPT_VERSION, extractive_analysis
+from splitline.analysis import ANALYSIS_VERSION, deterministic_analysis, extractive_analysis
 from splitline.config import Settings
 from splitline.models import Edition, Story
 from splitline.render import render_site
@@ -15,7 +15,7 @@ from splitline.render import render_site
 NOW = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc)
 NOW_ISO = "2026-12-30T12:00:00Z"
 EDITION_ID = "2026-12-30-1730"
-AI_SLUG = "tamil-nadu-quota-ruling-abc12345"
+DETERMINISTIC_SLUG = "tamil-nadu-quota-ruling-abc12345"
 EXTRACTIVE_SLUG = "rupee-steady-rbi-00000000"
 
 HINDU_TITLE = "Tamil Nadu moves Supreme Court against Madras HC verdict scrapping quota for Christian communities"
@@ -45,37 +45,14 @@ def build_edition(make_article) -> Edition:
         published_at="2026-12-30T09:00:00Z",
         wire_copy=True,
     )
-    ai_analysis = {
-        "headline": "Tamil Nadu challenges quota ruling in Supreme Court",
-        "split": "Reports focus on the legal challenge, one leading on the community and the other on the conversion clause.",
-        "shared_facts": [
-            {
-                "fact": "Tamil Nadu has appealed a Madras High Court ruling on the quota.",
-                "sources": ["the-hindu", "indian-express", "mint"],
-            }
-        ],
-        "panels": [
-            {
-                "source_id": "the-hindu",
-                "label": "Community focus",
-                "gist": "The Hindu leads with the effect of the verdict on Christian communities.",
-                "quote": "scrapping quota for Christian communities",
-                "quote_from": "headline",
-            },
-            {
-                "source_id": "indian-express",
-                "label": "Legal framing",
-                "gist": "Indian Express foregrounds the High Court order and Christian converts.",
-                "quote": "order striking down quota for Christian converts",
-                "quote_from": "headline",
-            },
-        ],
-        "method": "llm",
-        "model": "test/model",
-        "prompt_version": PROMPT_VERSION,
-        "generated_at": NOW_ISO,
-    }
-    ai_story = Story(slug=AI_SLUG, edition=EDITION_ID, analysis=ai_analysis, articles=[hindu, express, mint], created_at=NOW_ISO)
+    det_analysis = deterministic_analysis([hindu, express, mint], generated_at=NOW_ISO)
+    det_story = Story(
+        slug=DETERMINISTIC_SLUG,
+        edition=EDITION_ID,
+        analysis=det_analysis,
+        articles=[hindu, express, mint],
+        created_at=NOW_ISO,
+    )
 
     rupee_hindu = make_article("the-hindu", "Rupee ends flat against dollar as RBI holds rates", "The rupee closed unchanged.", published_at="2026-12-30T09:30:00Z")
     rupee_mint = make_article("mint", "Rupee steady as RBI keeps repo rate unchanged", "Currency traders await the central bank's commentary.", published_at="2026-12-30T09:15:00Z")
@@ -90,8 +67,8 @@ def build_edition(make_article) -> Edition:
         id=EDITION_ID,
         generated_at=NOW_ISO,
         generated_at_ist="2026-12-30T17:30+05:30",
-        stories=[ai_story, ex_story],
-        run={"ai_stories": 1, "sources_failed": [], "extractive_stories": 1},
+        stories=[det_story, ex_story],
+        run={"deterministic_stories": 1, "sources_failed": [], "cached_stories": 0},
     )
 
 
@@ -120,7 +97,7 @@ def test_render_site_creates_pages_assets_and_machine_files(project, make_articl
         "archive/index.html",
         "about/index.html",
         f"editions/{EDITION_ID}/index.html",
-        f"stories/{AI_SLUG}/index.html",
+        f"stories/{DETERMINISTIC_SLUG}/index.html",
         f"stories/{EXTRACTIVE_SLUG}/index.html",
         "static/site.css",
         "static/favicon.svg",
@@ -135,50 +112,47 @@ def test_home_page_shows_lead_analysis_facts_and_more_stories(project, make_arti
     render_site(settings, [build_edition(make_article)], now=NOW)
     html = read(settings, "index.html")
 
-    assert "Tamil Nadu challenges quota ruling in Supreme Court" in html
-    assert "AI framing analysis" in html
-    assert "Community focus" in html and "Legal framing" in html
+    assert "Tamil Nadu Moves" in html
+    assert "Where they split" in html
+    assert "Community" in html and "Legal" in html
     assert "scrapping quota for Christian communities" in html
     assert "What they agree on" in html
-    assert "Tamil Nadu has appealed a Madras High Court ruling on the quota." in html
+    assert "Tamil Nadu" in html and ("indian-express" in html or "the-hindu" in html)
     assert "More splits today" in html
     assert f'href="./stories/{EXTRACTIVE_SLUG}/"' in html
     assert "headlines only" in html
 
 
-def test_ai_story_page_renders_panels_facts_coverage_and_disclosure(project, make_article):
+def test_deterministic_story_page_renders_panels_facts_coverage(project, make_article):
     settings = Settings.load(root=project)
     render_site(settings, [build_edition(make_article)], now=NOW)
-    html = read(settings, f"stories/{AI_SLUG}/index.html")
+    html = read(settings, f"stories/{DETERMINISTIC_SLUG}/index.html")
 
-    assert "AI framing analysis" in html
     assert "Where they split" in html
-    assert "Community focus" in html and "Legal framing" in html
-    assert "The Hindu leads with the effect of the verdict on Christian communities." in html
+    assert "Community" in html and "Legal" in html
+    assert "scrapping quota for Christian communities" in html
     assert "Every report in this story" in html
     assert "Also covering this story" in html  # Mint carried wire copy only, so it is unpanelled
     assert "Syndicated" in html and "Wire copy" in html
-    assert "How this comparison was made" in html and "test/model" in html
-    assert "AI-written" in html or "language model" in html
+    assert "How this comparison was made" in html
     assert "More from this edition" in html
     # Publisher links open in a new tab without passing referrer or link equity.
-    publisher_links = re.findall(r'<a [^>]*href="https://(?:www\.thehindu\.com|indianexpress\.com|www\.livemint\.com)[^"]*"[^>]*>', html)
+    publisher_links = re.findall(r'<a [^>]*href="https://(?:www\.thehindu\.com|indianexpress\.com|www\.livemint\.com)[^\"]*"[^>]*>', html)
     assert len(publisher_links) >= 4
     for tag in publisher_links:
         assert 'target="_blank"' in tag
         assert 'rel="noopener noreferrer nofollow"' in tag
 
 
-def test_extractive_story_page_has_no_ai_claims(project, make_article):
+def test_extractive_story_page_has_no_analysis_claims(project, make_article):
     settings = Settings.load(root=project)
     render_site(settings, [build_edition(make_article)], now=NOW)
     html = read(settings, f"stories/{EXTRACTIVE_SLUG}/index.html")
 
     assert "Headlines only" in html
-    assert "AI framing analysis" not in html
     assert "Where they split" not in html
     assert "What they agree on" not in html
-    assert "No AI analysis is attached to this story yet." in html
+    assert "No analysis is attached to this story yet." in html
     assert "Rupee ends flat against dollar as RBI holds rates" in html
     assert "Rupee steady as RBI keeps repo rate unchanged" in html
 
@@ -231,7 +205,7 @@ def test_absolute_urls_sitemap_and_feed_only_when_site_url_is_set(project, make_
         "https://splitline.example/archive/",
         "https://splitline.example/about/",
         f"https://splitline.example/editions/{EDITION_ID}/",
-        f"https://splitline.example/stories/{AI_SLUG}/",
+        f"https://splitline.example/stories/{DETERMINISTIC_SLUG}/",
         f"https://splitline.example/stories/{EXTRACTIVE_SLUG}/",
     }
 
@@ -240,7 +214,7 @@ def test_absolute_urls_sitemap_and_feed_only_when_site_url_is_set(project, make_
     entries = feed.findall("a:entry", atom)
     assert len(entries) == 2
     assert {entry.find("a:id", atom).text for entry in entries} == {
-        f"https://splitline.example/stories/{AI_SLUG}/",
+        f"https://splitline.example/stories/{DETERMINISTIC_SLUG}/",
         f"https://splitline.example/stories/{EXTRACTIVE_SLUG}/",
     }
     assert feed.find("a:link[@rel='self']", atom).get("href") == "https://splitline.example/feed.xml"
@@ -258,7 +232,7 @@ def test_without_site_url_no_canonical_sitemap_or_feed(project, make_article):
     assert '<link rel="alternate"' not in read(settings, "index.html")
     # Relative links still resolve without a configured domain.
     assert '<link rel="stylesheet" href="./static/site.css">' in read(settings, "index.html")
-    assert '<link rel="stylesheet" href="../../static/site.css">' in read(settings, f"stories/{AI_SLUG}/index.html")
+    assert '<link rel="stylesheet" href="../../static/site.css">' in read(settings, f"stories/{DETERMINISTIC_SLUG}/index.html")
 
 
 def test_render_escapes_feed_text_and_replaces_old_public_files(project, make_article):

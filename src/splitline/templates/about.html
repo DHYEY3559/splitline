@@ -18,18 +18,19 @@
     <ol class="prose-list">
       <li><strong>RSS in.</strong> We poll {{ source_count }} public RSS feeds three times a day and keep titles, links and short excerpts — never full articles, never anything behind a paywall.</li>
       <li><strong>Cluster.</strong> Reports on the same event are grouped by headline and excerpt similarity within a {{ window_hours }}-hour window. At least two independent outlets are required, with one report per outlet.</li>
-      <li><strong>AI headline desk.</strong> A language model reads the clustered headlines and excerpts and drafts the neutral headline, split line, shared facts and framing panels. Only a few new stories are analysed per run; repeats come from a cache.</li>
+      <li><strong>Deterministic framing.</strong> Rule-based text processing writes the neutral headline, split line, shared facts and framing panels from the clustered headlines and excerpts. Every new story is analysed on every run; repeats come from a cache.</li>
       <li><strong>Check.</strong> Every quoted line has to appear word-for-word in that outlet's own RSS title or excerpt. Every citation has to name an outlet that is in the story. If any check fails, the story falls back to a plain side-by-side of original headlines.</li>
     </ol>
   </section>
 
   <section>
-    <h2>What the AI does not do</h2>
+    <h2>What the comparison does not do</h2>
     <ul class="prose-list prose-list--bullets">
       <li>It never rewrites, truncates or replaces an outlet's headline. Original headlines are shown as published and link to the publisher.</li>
       <li>It does not read full articles, invent quotes, or cite an outlet that is not in the cluster.</li>
-      <li>It does not decide who is right. Panels describe emphasis, not truth, and every framing is labelled as AI-written.</li>
+      <li>It does not decide who is right. Panels describe emphasis, not truth, and every framing is grounded in the outlet's own words.</li>
       <li>It does not run when you load the page. Pages are static files; there is no public AI endpoint to abuse.</li>
+      <li>It never labels an outlet as left-wing, right-wing, or any political side. Framing angles are internal only; readers see outlet names and emphasis, never ideology tags.</li>
     </ul>
   </section>
 
@@ -40,13 +41,8 @@
 
   <section>
     <h2>Limits and mistakes</h2>
-    <p>Clustering works on headlines and excerpts, so it misses stories and can occasionally pair two similar-sounding but different events. AI summaries can be imprecise even when every quote checks out. The excerpt shown is whatever the RSS feed supplies; some feeds are stingy. If something looks wrong, trust the original report{% if site.contact_email or site.repository_url %} and <a href="{% if site.contact_email %}mailto:{{ site.contact_email }}{% else %}{{ site.repository_url }}{% endif %}">tell us</a>{% endif %}.</p>
+    <p>Clustering works on headlines and excerpts, so it misses stories and can occasionally pair two similar-sounding but different events. Deterministic summaries can be imprecise even when every quote checks out. The excerpt shown is whatever the RSS feed supplies; some feeds are stingy. If something looks wrong, trust the original report{% if site.contact_email or site.repository_url %} and <a href="{% if site.contact_email %}mailto:{{ site.contact_email }}{% else %}{{ site.repository_url }}{% endif %}">tell us</a>{% endif %}.</p>
     <p>Editions are kept for {{ retention_days }} days. The site is rebuilt from scratch three times a day, around 8:30 am, 4:30 pm and 12:30 am IST.</p>
-  </section>
-
-  <section>
-    <h2>AI provider and disclosure</h2>
-    <p>AI analysis is generated through an OpenAI-compatible language-model API and labelled on every page. Prompts contain only the RSS headlines, excerpts, outlet names and timestamps shown on the story page; prompts, generated text and basic request metadata may be processed or logged by the model provider. {{ site.name }} collects no reader data — there are no accounts, cookies, trackers or ads on the site.</p>
   </section>
 </div>
 

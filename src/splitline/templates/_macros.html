@@ -53,7 +53,7 @@
     <span class="mark-row" aria-hidden="true">
       {% for s in item.outlets[:6] %}<span class="mark mark--sm {{ s.mark_class }}">{{ s.short }}</span>{% endfor %}
     </span>
-    <span class="split-card__meta">{{ item.story.source_count }} outlets · {{ "AI analysis" if item.is_ai else "headlines only" }}</span>
+    <span class="split-card__meta">{{ item.story.source_count }} outlets · {{ "comparison" if item.is_ai else "headlines only" }}</span>
   </span>
   <span class="split-card__headline">{{ item.story.headline }}</span>
   <span class="split-card__split">{{ item.analysis.split }}</span>

@@ -11,17 +11,15 @@ from pathlib import Path
 from typing import Any, Callable
 
 from .analysis import (
-    PROMPT_VERSION,
+    ANALYSIS_VERSION,
     analyze_articles,
     cache_key,
-    llm_calls_on_day,
     load_cache,
     save_cache,
 )
 from .cluster import DEFAULT_THRESHOLD, build_clusters
 from .config import Settings
 from .feeds import fetch_all
-from .llm import LLMClient
 from .models import IST, Article, Edition, Story, iso_utc, parse_dt
 from .textutil import slugify
 
@@ -36,12 +34,8 @@ class PipelineError(RuntimeError):
 class RefreshResult:
     edition: Edition
     edition_path: Path
-    llm_enabled: bool = False
-    llm_calls: int = 0
-    llm_failures: int = 0
+    deterministic: int = 0
     cached: int = 0
-    fallbacks: int = 0
-    extractive: int = 0
     duration_seconds: float = 0.0
     written: list[Path] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
@@ -112,14 +106,12 @@ def refresh(
     settings: Settings,
     *,
     now: datetime | None = None,
-    use_llm: bool | None = None,
     render: bool = True,
     log: Callable[[str], None] = print,
 ) -> RefreshResult:
     started = time.monotonic()
     now = (now or datetime.now(timezone.utc)).astimezone(timezone.utc)
     now_iso = iso_utc(now)
-    llm_on = settings.llm.enabled if use_llm is None else bool(use_llm and settings.llm.enabled)
     warnings: list[str] = []
 
     log(f"Fetching {len(settings.sources)} feeds...")
@@ -155,63 +147,25 @@ def refresh(
     log(f"Clustered into {clusters_found} multi-outlet stories; publishing {len(clusters)}.")
 
     cache = load_cache(settings.cache_path)
-    daily_calls = llm_calls_on_day(cache, now)
-    calls_this_run = 0
-    llm_client: LLMClient | None = None
-    if llm_on and settings.llm.max_stories_per_run > 0:
-        if daily_calls >= settings.llm.max_stories_per_day:
-            log(
-                f"Daily AI cap reached ({daily_calls}/{settings.llm.max_stories_per_day} for today, IST); "
-                "new stories will use the extractive fallback."
-            )
-            warnings.append("daily AI cap reached")
-        else:
-            llm_client = LLMClient(settings.llm)
-            log(
-                f"AI headline desk: {settings.llm.model} via {settings.llm.base_url} "
-                f"(run budget {settings.llm.max_stories_per_run}, used today {daily_calls}/{settings.llm.max_stories_per_day})."
-            )
-    elif not llm_on:
-        log("AI headline desk disabled (no key or --no-llm); using extractive fallback only.")
+    deterministic_count = 0
+    cached = 0
 
     edition_id = edition_id_for(now)
     edition_ist = now.astimezone(IST).isoformat(timespec="minutes")
     stories: list[Story] = []
     used_slugs: set[str] = set()
-    llm_calls = 0
-    cached = 0
-    fallbacks = 0
-    extractive = 0
 
     for position, cluster in enumerate(clusters, start=1):
-        key = cache_key(cluster.articles, settings.llm.model)
-        has_cached = key in cache.get("entries", {})
-        allow_call = (
-            llm_client is not None
-            and not has_cached
-            and calls_this_run < settings.llm.max_stories_per_run
-            and daily_calls + calls_this_run < settings.llm.max_stories_per_day
-        )
         outcome = analyze_articles(
             cluster.articles,
-            llm=llm_client,
             cache=cache,
-            allow_call=allow_call,
-            window_hours=float(settings.cluster_window_hours),
             now=now,
-            model=settings.llm.model,
             log=log,
         )
-        if outcome.status == "llm":
-            llm_calls += 1
-            calls_this_run += 1
-        elif outcome.status == "cached":
+        if outcome.status == "cached":
             cached += 1
-        elif outcome.status == "fallback":
-            fallbacks += 1
-            warnings.append(f"LLM fallback: {outcome.detail}")
         else:
-            extractive += 1
+            deterministic_count += 1
 
         slug = story_slug(outcome.analysis, cluster.articles)
         if slug in used_slugs:
@@ -226,9 +180,8 @@ def refresh(
                 created_at=now_iso,
             )
         )
-        label = {"llm": "AI", "cached": "cached", "fallback": "fallback", "extractive": "extractive"}[outcome.status]
         log(
-            f"  [{position:02d}] [{label}] {outcome.analysis['headline']} "
+            f"  [{position:02d}] [deterministic] {outcome.analysis['headline']} "
             f"({len({a.source_id for a in cluster.articles})} outlets)"
         )
 
@@ -243,15 +196,9 @@ def refresh(
         "articles_fresh": len(fresh),
         "clusters_found": clusters_found,
         "stories_published": len(stories),
-        "ai_stories": sum(1 for story in stories if story.is_ai),
+        "deterministic_stories": deterministic_count,
         "cached_stories": cached,
-        "fallback_stories": fallbacks,
-        "extractive_stories": extractive,
-        "llm_enabled": llm_on,
-        "llm_calls": llm_calls,
-        "llm_failures": fallbacks,
-        "llm_model": settings.llm.model if llm_on else "",
-        "prompt_version": PROMPT_VERSION,
+        "version": ANALYSIS_VERSION,
         "warnings": warnings[:12],
     }
     edition = Edition(
@@ -284,18 +231,14 @@ def refresh(
     duration = round(time.monotonic() - started, 1)
     log(
         f"Edition {edition_id}: {len(stories)} stories "
-        f"({run_stats['ai_stories']} AI, {cached} cached, {fallbacks} fallback, {extractive} extractive) "
+        f"({deterministic_count} deterministic, {cached} cached) "
         f"in {duration}s. Kept {len(editions)} edition(s)."
     )
     return RefreshResult(
         edition=edition,
         edition_path=edition_path,
-        llm_enabled=llm_on,
-        llm_calls=llm_calls,
-        llm_failures=fallbacks,
+        deterministic=deterministic_count,
         cached=cached,
-        fallbacks=fallbacks,
-        extractive=extractive,
         duration_seconds=duration,
         written=written,
         warnings=warnings,

@@ -1,0 +1,1104 @@
+{
+  "id": "2026-12-31-1103",
+  "generated_at": "2026-12-31T05:33:23Z",
+  "generated_at_ist": "2026-12-31T11:03+05:30",
+  "stories": [
+    {
+      "slug": "delimitation-commission-retired-judge-sharma-cec-gyanesh-cb5c2baa",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Delimitation Commission Retired Judge Sharma CEC Gyanesh Kumar as Member",
+        "split": "The Hindu BusinessLine reads it as the political angle. Mint reads it as the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Kumar is covered by businessline, deccan-herald, indian-express, mint, scroll, times-of-india.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "indian-express",
+              "mint",
+              "scroll",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by indian-express, mint, ndtv, scroll, times-of-india.",
+            "sources": [
+              "indian-express",
+              "mint",
+              "ndtv",
+              "scroll",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Sharma is covered by businessline, deccan-herald, mint, ndtv, scroll.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint",
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Cec is covered by deccan-herald, indian-express, mint, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "indian-express",
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "Centre sets up two-year delimitation panel under retired Justice Satish Chandra Sharma",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Legal Angle",
+            "gist": "Mint foregrounds the legal and procedural angles.",
+            "quote": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Legal Angle",
+            "gist": "Scroll.in foregrounds the legal and procedural angles.",
+            "quote": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Legal Angle",
+            "gist": "NDTV foregrounds the legal and procedural angles.",
+            "quote": "Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Centre sets up two-year delimitation panel under retired Justice Satish Chandra Sharma",
+          "url": "https://www.thehindubusinessline.com/news/national/centre-sets-up-two-year-delimitation-panel-under-retired-justice-satish-chandra-sharma/article71875368.ece",
+          "excerpt": "Chief Election Commissioner Gyanesh Kumar and State Election Commissioners will serve as ex officio members as the panel prepares to redraw Lok Sabha and Assembly constituencies across India.",
+          "published_at": "2026-12-31T05:21:43Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+          "url": "https://www.livemint.com/news/india/who-is-former-sc-judge-satish-chandra-sharma-meet-the-delimitation-commission-chairperson-and-its-members-11798683510624.html",
+          "excerpt": "The Centre appointed retired Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission. Here's all you need to know about him.",
+          "published_at": "2026-12-31T03:10:46Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+          "url": "https://scroll.in/latest/1098114/centre-sets-up-delimitation-commission-with-poll-chief-gyanesh-kumar-as-member",
+          "excerpt": "The panel will be headed by retired Supreme Court judge Satish Chandra Sharma.",
+          "published_at": "2026-12-31T02:54:20Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Who Is Justice SC Sharma, Ex-Top Court Judge To Lead Delimitation Panel?",
+          "url": "https://www.ndtv.com/india-news/justice-satish-chandra-sharma-the-ex-supreme-court-judge-who-will-lead-delimitation-panel-along-side-gyanesh-kumar-12532894",
+          "excerpt": "Justice Sharma was elevated as a judge of the top court in 2023",
+          "published_at": "2026-12-31T02:44:10Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Delimitation commission: CEC Gyanesh Kumar to be member, retired SC judge to head",
+          "url": "https://timesofindia.indiatimes.com/india/retired-sc-judge-sc-sharma-head-of-delimitation-panel-cec-is-member/articleshow/137185786.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T01:55:18Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+          "excerpt": "",
+          "published_at": "2026-12-30T23:50:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Govt constitutes delimitation commission; retired SC judge Satish Chandra Sharma appointed as chairperson with CEC Gyanesh Kumar as member",
+          "url": "https://www.deccanherald.com/india/govt-constitutes-delimitation-commission-retired-sc-judge-satish-chandra-sharma-appointed-as-chairperson-with-cec-gyanesh-kumar-as-member-4272913",
+          "excerpt": "",
+          "published_at": "2026-12-30T18:41:12Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "jnu-murder-case-roommate-held-for-killing-student-with-8f881d33",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "JNU Murder Case Roommate Held for Killing Student with Dumbbells Fights",
+        "split": "Hindustan Times leads with the story; The New Indian Express foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Jnu is covered by deccan-herald, hindustan-times, ndtv, new-indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Roommate is covered by deccan-herald, ndtv, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Teja is covered by hindustan-times, ndtv, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Andhra is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "JNU murder case: Roommate held for killing student with dumbbells",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "I spent so much money on him': What JNU student murder accused told cops",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Harassment, Assault: Roommate On Why He Killed JNU Student With Dumbbell",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+          "url": "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
+          "excerpt": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said.",
+          "published_at": "2026-12-31T04:30:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "JNU murder case: Roommate held for killing student with dumbbells",
+          "url": "https://www.newindianexpress.com/cities/delhi/2026/Dec/31/jnu-murder-case-roommate-held-for-killing-student-with-dumbbells",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:04:09Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'I spent so much money on him': What JNU student murder accused told cops",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-tejas-murder-i-spent-so-much-on-him-yet-he-mentally-harassed-and-assaulted-me-accused-tells-police/articleshow/137187329.cms",
+          "excerpt": "A JNU student was allegedly killed by his roommate during a fight in their hostel room. The accused told police he faced repeated assaults and harassment, despite spending money on Teja. Police said he struck Teja with dumbbells early December 30, then left and later alerted a friend. A student found Teja dead in Barak hostel after noticing blood, and police registered a murder case.",
+          "published_at": "2026-12-31T03:56:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Harassment, Assault: Roommate On Why He Killed JNU Student With Dumbbell",
+          "url": "https://www.ndtv.com/india-news/jnu-engineering-student-murdered-by-roommate-over-mental-harassment-police-12532971",
+          "excerpt": "Ravi Teja was found dead in his hostel on Wednesday",
+          "published_at": "2026-12-31T03:34:32Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "JNU murder case | Roommate held for killing BTech student with dumbbells after frequent fights",
+          "url": "https://www.deccanherald.com/india/jnu-murder-case-roommate-held-for-killing-btech-student-with-dumbbells-after-frequent-fights-4273086",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:23:45Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "JNU hostel murder: Roommate arrested; confesses to killing Andhra student with dumbbells after month of fights",
+          "url": "https://www.thehindu.com/news/cities/Delhi/jnu-murder-roommate-confesses-to-killing-btech-student-with-dumbbells-after-month-of-frequent-fights/article71875148.ece",
+          "excerpt": "The 20-year-old accused allegedly told police that repeated arguments and physical altercations over the past month had led to the fatal attack in Barak Hostel; he also claimed that Ravi Teja had asked him to stay out of the room for three to four days before the incident",
+          "published_at": "2026-12-31T03:09:44Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "parliament-winter-session-ends-productivity-5267ba2e",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Parliament Winter Session Ends Productivity",
+        "split": "Where Hindustan Times sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Session is covered by deccan-herald, hindustan-times, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Lok is covered by hindustan-times, indian-express.",
+            "sources": [
+              "hindustan-times",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Winter is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Seven-day Parliament Winter Session ends with a productivity record, 13 Bills introduced",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Winter Session saw more than 100% productivity",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Seven-day Parliament Winter Session ends with a productivity record, 13 Bills introduced",
+          "url": "https://www.hindustantimes.com/india-news/sevenday-parliament-winter-session-ends-with-a-productivity-record-101798659307769.html",
+          "excerpt": "In his valedictory remarks, Lok Sabha Speaker Om Birla said the Lower House sat for 52 hours, registering “an impressive productivity of over 141%”.",
+          "published_at": "2026-12-31T02:20:40Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Winter Session saw more than 100% productivity",
+          "url": "https://www.deccanherald.com/india/winter-session-saw-more-than-100-productivity-4273052",
+          "excerpt": "",
+          "published_at": "2026-12-31T01:21:58Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Parliament Winter Session ends: Lok Sabha sees 141% productivity, RS 119%",
+          "url": "https://indianexpress.com/article/india/parliament-winter-session-2026-adjourned-bills-passed-11027642/",
+          "excerpt": "",
+          "published_at": "2026-12-30T23:13:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "sensex-stock-market-94b127bc",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Sensex Stock Market",
+        "split": "The Hindu BusinessLine leads with the economic angle; NDTV foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Market is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Nifty is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Sensex is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Share is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat On Year's Final Trading Day, Asian Stocks Slip",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+          "excerpt": "Sensex, Nifty, Share Prices Live: Indian markets start last session of 2026 on a subdued note",
+          "published_at": "2026-12-31T05:19:13Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat On Year's Final Trading Day, Asian Stocks Slip",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-31-december-oil-price-12533030",
+          "excerpt": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+          "published_at": "2026-12-31T03:48:07Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "delhi-wakes-chilly-remains-poor-037a77da",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Delhi Wakes Chilly Remains Poor",
+        "split": "NDTV highlights the story. Hindustan Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Delhi Wakes Up To Another Chilly Morning, Air Quality Remains Poor",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Delhi wakes up to chilly New Year's Eve, Palam records 4.9°C; AQI remains in 'poor' category",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Delhi Wakes Up To Another Chilly Morning, Air Quality Remains Poor",
+          "url": "https://www.ndtv.com/delhi-news/delhi-wakes-up-to-another-chilly-morning-air-quality-remains-poor-12533200",
+          "excerpt": "Delhi's minimum temperature has dropped by more than 11 degrees Celsius in two days.",
+          "published_at": "2026-12-31T05:13:08Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Delhi wakes up to chilly New Year's Eve, Palam records 4.9°C; AQI remains in 'poor' category",
+          "url": "https://www.hindustantimes.com/india-news/delhi-wakes-up-to-chilly-new-years-eve-palam-records-4-9-c-aqi-remains-in-poor-category-weather-update-pollution-101798690167314.html",
+          "excerpt": "Palam recorded a minimum of 4.9°C, 2.3 degrees below normal, making it the coldest among the five stations.",
+          "published_at": "2026-12-31T04:20:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "ganja-oil-keralam-arrested-d65d3fd3",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Ganja Oil Keralam Arrested",
+        "split": "The Hindu puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Keralam is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Ahead of New Year celebrations, two arrested with 100 kg of ganja, 5 kg of hash oil in Keralam’s Kozhikode",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Around 100 kg ganja, 5 kg hashish oil seized in Keralam; two arrested",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Ahead of New Year celebrations, two arrested with 100 kg of ganja, 5 kg of hash oil in Keralam’s Kozhikode",
+          "url": "https://www.thehindu.com/news/national/kerala/ahead-of-new-year-celebrations-two-arrested-with-100-kg-of-ganja-5-kg-of-hash-oil-in-keralams-kozhikode/article71875339.ece",
+          "excerpt": "According to preliminary police findings, narcotics transported into Kozhikode from Karnataka. Investigators suspect that contraband was intended for supply linked to New Year festivities",
+          "published_at": "2026-12-31T05:08:23Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Around 100 kg ganja, 5 kg hashish oil seized in Keralam; two arrested",
+          "url": "https://www.deccanherald.com/india/around-100-kg-ganja-5-kg-hashish-oil-seized-in-keralam-two-arrested-4273092",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:54:04Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "blast-rescuers-struggle-to-progress-2026-amid-headwinds-f34e9d53",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Blast Rescuers Struggle to Progress 2026 amid Headwinds",
+        "split": "The Hindu puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Rescuers is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Bengal mine blast | Rescuers struggle to progress on last day of 2026 amid headwinds",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Chinakuri blast: Rescuers struggle to progress on last day of 2026 amid headwinds",
+          "url": "https://www.thehindu.com/news/national/west-bengal/chinakuri-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds/article71875348.ece",
+          "excerpt": "Personnel of Eastern Coalfields Limited (ECL), Coal India, the Army and the National Disaster Response Force (NDRF) are making coordinated efforts to strengthen the dewatering arrangements",
+          "published_at": "2026-12-31T04:51:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Bengal mine blast | Rescuers struggle to progress on last day of 2026 amid headwinds",
+          "url": "https://www.deccanherald.com/india/bengal-mine-blast-rescuers-struggle-to-progress-on-last-day-of-2026-amid-headwinds-4273113",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:39:12Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "fifth-delimitation-commission-pre-cooked-exercise-congress-f661005f",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Fifth Delimitation Commission Pre Cooked Exercise Congress",
+        "split": "Where The Hindu sees the political angle, The New Indian Express sees the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Congress is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Congress calls fifth Delimitation Commission 'pre-cooked exercise', questions CEC's role",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Fifth Delimitation Commission set up by Goverment ‘pre-cooked exercise’, says Congress",
+          "url": "https://www.thehindu.com/news/national/fifth-delimitation-commission-set-up-by-goverment-pre-cooked-exercise-says-congress/article71875319.ece",
+          "excerpt": "The government constituted the Delimitation Commission to redraw Lok Sabha and Assembly constituencies, within a month of Parliament approving the historic legislation to implement a 33% women's quota in legislatures by 2029",
+          "published_at": "2026-12-31T04:39:52Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Congress calls fifth Delimitation Commission 'pre-cooked exercise', questions CEC's role",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/congress-calls-fifth-delimitation-commission-pre-cooked-exercise-questions-cecs-role",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:21:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "bengaluru-cops-suspended-advocates-4557038d",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Bengaluru Cops Suspended Advocates",
+        "split": "Times of India puts the human angle first; NDTV puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Advocates is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bengaluru is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Police is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "Watch: Bengaluru cops, advocates trade blows over FIR delay; 4 suspended",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Inspector Among 4 Bengaluru Cops Suspended For Allegedly Assaulting Advocates",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Watch: Bengaluru cops, advocates trade blows over FIR delay; 4 suspended",
+          "url": "https://timesofindia.indiatimes.com/city/bengaluru/watch-bengaluru-cops-advocates-trade-blows-over-fir-delay-4-police-personnel-suspended/articleshow/137187933.cms",
+          "excerpt": "Four police personnel were suspended pending inquiry after advocates alleged assault inside the station on Wednesday. Advocates alleged police assaulted colleagues over delays registering an FIR in a property dispute case. Police countered that advocates initiated quarrels, abused staff, mistreated a woman employee and assaulted personnel. Advocates protested outside the station, while media workers reported attacks during coverage of the demonstration.",
+          "published_at": "2026-12-31T04:37:50Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Inspector Among 4 Bengaluru Cops Suspended For Allegedly Assaulting Advocates",
+          "url": "https://www.ndtv.com/bangalore-news/inspector-among-4-bengaluru-cops-suspended-for-allegedly-assaulting-advocates-12533152",
+          "excerpt": "Advocates protested outside the KR Puram Police Station",
+          "published_at": "2026-12-31T03:56:05Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "air-force-rescue-avalanche-ladakh-4a13c393",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Air Force Rescue Avalanche Ladakh",
+        "split": "Deccan Herald puts the human angle first; Indian Express puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by deccan-herald, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Force is covered by deccan-herald, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Ladakh is covered by deccan-herald, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Indian Air Force choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "India News Live Updates, 31 December 2026: Indian Air Force rescues 195 in avalanche in Ladakh; 7 dead",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Indian Air Force choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/def-iaf-avalanche-4272819",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:30:53Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "India News Live Updates, 31 December 2026: Indian Air Force rescues 195 in avalanche in Ladakh; 7 dead",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:52:52Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "rupee-falls-paise-dollar-19349af2",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Rupee Falls Paise Dollar",
+        "split": "The Hindu BusinessLine puts the economic angle first; The New Indian Express puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Rupee is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Rupee falls 14 paise to 93.85 against US dollar in early trade",
+          "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-14-paise-to-9385-against-us-dollar-in-early-trade/article71875292.ece",
+          "excerpt": "The rupee opened at 93.77/$, slid to 93.85, down 14 paise from the previous close",
+          "published_at": "2026-12-31T04:24:46Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Rupee falls 14 paise to 93.85 against US dollar amid crude oil surge",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/31/rupee-falls-14-paise-to-9385-against-us-dollar-amid-crude-oil-surge",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:13:48Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    },
+    {
+      "slug": "low-intensity-earthquakes-strike-sikkim-namchi-district-8baba89c",
+      "edition": "2026-12-31-1103",
+      "analysis": {
+        "headline": "Low Intensity Earthquakes Strike Sikkim Namchi District",
+        "split": "The Hindu puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Namchi is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sikkim'S is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Two low-intensity earthquakes strike Sikkim's Namchi district",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Two low-intensity earthquakes strike Sikkim's Namchi district",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Two low-intensity earthquakes strike Sikkim's Namchi district",
+          "url": "https://www.thehindu.com/news/national/sikkim/sikkim-namchi-low-intensity-earthquakes/article71875293.ece",
+          "excerpt": "Local authorities said there were no immediate reports of casualties or damage to properties",
+          "published_at": "2026-12-31T04:23:03Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Two low-intensity earthquakes strike Sikkim's Namchi district",
+          "url": "https://www.deccanherald.com/india/sikkim/two-low-intensity-earthquakes-strike-sikkims-namchi-district-4273102",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:52:59Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T05:33:23Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 15,
+    "sources_failed": [
+      {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "error": "ValueError: No entries found in feed"
+      },
+      {
+        "id": "thequint",
+        "name": "The Quint",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 351,
+    "articles_fresh": 337,
+    "clusters_found": 20,
+    "stories_published": 12,
+    "deterministic_stories": 12,
+    "cached_stories": 0,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "The News Minute: ValueError: No entries found in feed",
+      "The Quint: ValueError: No entries found in feed"
+    ]
+  }
+}

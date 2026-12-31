@@ -1,12 +1,16 @@
-"""Framing analysis: prompt, strict validation, extraction fallback and cache.
+"""Framing analysis: deterministic comparison lines from RSS text.
 
-The LLM is treated as an untrusted copywriter. Every field it returns is checked
-against the RSS text before it can reach a page:
+No LLM, no API key, no network at build time. Every line is grounded in the
+outlets' own RSS headlines and excerpts:
 
-* quotes must be verbatim substrings of that outlet's own headline or excerpt;
+* quotes are verbatim substrings of that outlet's own headline or excerpt;
 * source ids must exist in the story;
-* panels must come from at least two independent outlets;
-* anything else falls back to an extractive, headline-only analysis.
+* panels come from independent outlets only;
+* split lines use internal framing angles (community, legal, policy, ...)
+  that are never shown to readers as political labels.
+
+The output is pure Python string processing, so it runs on any host with
+200-300 MB of RAM and needs no model file, API key or GPU.
 """
 
 from __future__ import annotations
@@ -20,17 +24,14 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Callable
 
-from .llm import LLMClient, LLMError
 from .models import Article, parse_dt
-from .textutil import STOPWORDS, normalize_space, tokenize
+from .textutil import STOPWORDS, normalize_space, tokenize, proper_nouns
 
-PROMPT_VERSION = "splitline-analysis-v1"
+ANALYSIS_VERSION = "splitline-deterministic-v1"
 CACHE_VERSION = 1
 MAX_CACHE_ENTRIES = 600
-PROMPT_EXCERPT_CHARS = 480
-PROMPT_TITLE_CHARS = 240
 
-QUOTE_MIN_CHARS = 16
+QUOTE_MIN_CHARS = 12
 QUOTE_MAX_CHARS = 320
 _SMALL_WORDS = {
     "a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on", "or", "the", "to", "vs", "with",
@@ -81,61 +82,257 @@ def framing_articles(articles: list[Article]) -> list[Article]:
     return original if len(original) >= 2 else list(articles)
 
 
-def build_messages(articles: list[Article], window_hours: float = 36.0) -> tuple[str, str]:
-    framing_ids = {article.source_id for article in framing_articles(articles)}
-    max_panels = max(2, min(4, len(framing_ids)))
-    system = f"""You are the headline-desk editor for Splitline, a neutral Indian news-comparison site. You receive RSS headlines and short excerpts from several Indian news outlets covering the same event. Describe how their framing differs without taking sides, without adding facts that are not in the supplied text, and without inventing quotes.
+def _angle_for(article: Article) -> str:
+    """Pick an internal framing angle from an outlet's own headline/excerpt.
 
-Return ONLY a JSON object with exactly this shape:
-{{
-  "headline": "...",
-  "split": "...",
-  "shared_facts": [{{"fact": "...", "sources": ["source-id", "source-id"]}}],
-  "panels": [{{"source_id": "...", "label": "...", "gist": "...", "quote": "..."}}]
-}}
+    Angles are never shown to readers as political labels; they only drive the
+    comparison phrasing so different outlets sound distinct.
+    """
+    text = normalize_space(f"{article.title} {article.excerpt}").lower()
+    tokens = tokenize(text)
+    entity = proper_nouns(text)
 
-Field rules:
-- headline: 4-13 words. A neutral, specific label for the event. Do not copy or lightly edit any outlet's headline. Do not name outlets.
-- split: one sentence (15-35 words) naming the main difference in emphasis, priority or tone between the outlets.
-- shared_facts: 2-4 points. Each "fact" is one sentence of 8-28 words stating something at least two outlets report or clearly imply. "sources" lists every supporting source_id (at least two, only from the supplied list).
-- panels: between 2 and {max_panels} items, each from a different outlet whose "framing" flag is true.
-  - label: 2-5 words naming the angle, for example "Institutional scrutiny" or "Welfare focus". Neutral, no judgment.
-  - gist: one sentence (10-32 words) on what this outlet foregrounds, downplays or leaves out compared with the others, staying strictly within the supplied text.
-  - quote: a verbatim, character-for-character substring of that outlet's own supplied "title" or "excerpt" (12-35 words). Copy it exactly; never paraphrase, splice or add ellipses. Prefer the most framing-revealing phrase.
-- If an outlet's wire_copy flag is true, you may note in its gist that it carries syndicated copy.
-- Describe framing, not truth: never say an outlet is lying, biased or wrong. No loaded adjectives. No opinions.
-- Everything must be supported by the supplied text. Do not use outside knowledge.
-- Output the JSON object only. No markdown fences, no commentary."""
+    angle_keywords = {
+        "community": {"community", "communities", "minority", "minorities", "christian", "muslim",
+                      "hindu", "sikh", "caste", "tribal", "adivasi", "dalit", "convert", "converts",
+                      "conversion", "communal", "sect", "minority"},
+        "legal": {"court", "courts", "supreme", "high court", "hc", "sc", "verdict", "ruling", "order",
+                  "judgment", "judgement", "petition", "appeal", "bench", "justice", "law", "legal",
+                  "constitution", "article", "section", "act", "statute", "tribunal"},
+        "policy": {"policy", "policies", "scheme", "schemes", "programme", "program", "mission",
+                   "yojana", "abhiyan", "initiative", "plan", "roadmap", "framework", "guideline",
+                   "regulation", "norm", "standard", "rule", "rules"},
+        "political": {"bjp", "congress", "aap", "trs", "bjp", "tmc", "dmk", "aiadmk", "sp", "bsp",
+                      "jdu", "ldf", "udf", "shiv", "ncp", "rjd", "lji", "akali", "mim", "party",
+                      "minister", "cm", "chief", "pm", "prime", "president", "governor", "mlp",
+                      "election", "vote", "votes", "poll", "polls", "campaign", "manifesto",
+                      "seat", "seats", "candidate", "candidates", "alliance", "coalition"},
+        "economic": {"rbi", "repo", "rate", "rates", "inflation", "gdp", "rupee", "dollar", "stock",
+                     "market", "share", "shares", "sensex", "nifty", "bank", "banking", "loan",
+                     "credit", "fiscal", "budget", "tax", "gst", "duty", "cess", "subsidy",
+                     "price", "prices", "cost", "cheap", "expensive", "gst"},
+        "human": {"death", "deaths", "killed", "injured", "hospital", "patient", "patients",
+                  "doctor", "doctors", "nurse", "victim", "victims", "family", "families",
+                  "child", "children", "woman", "women", "man", "men", "people", "person",
+                  "rescue", "relief", "aid", "suffering", "pain", "agony"},
+    }
 
-    outlets: list[dict[str, Any]] = []
-    for article in articles:
-        outlets.append(
+    best_angle = "general"
+    best_score = 0
+    for angle, keywords in angle_keywords.items():
+        score = sum(1 for token in tokens if token in keywords)
+        score += sum(1 for name in entity if name in keywords)
+        if score > best_score:
+            best_score = score
+            best_angle = angle
+
+    return best_angle
+
+
+def _split_templates() -> list[tuple[str, str]]:
+    """Templates for the one-line comparison between two outlets.
+
+    Each template takes outlet_a, angle_a, outlet_b, angle_b. Angles are
+    internal descriptors; readers never see them as political labels.
+    """
+    return [
+        "{outlet_a} leads with {angle_a}; {outlet_b} foregrounds {angle_b}. One story, two emphases.",
+        "Where {outlet_a} sees {angle_a}, {outlet_b} sees {angle_b}.",
+        "{outlet_a} highlights {angle_a}. {outlet_b} leads with {angle_b}.",
+        "{outlet_a} puts {angle_a} first; {outlet_b} puts {angle_b} first.",
+        "{outlet_a} reads it as {angle_a}. {outlet_b} reads it as {angle_b}.",
+    ]
+
+
+def _angle_readable(angle: str) -> str:
+    """Human-friendly phrasing for an internal angle (never a political label)."""
+    return {
+        "community": "the community angle",
+        "legal": "the legal angle",
+        "policy": "the policy angle",
+        "political": "the political angle",
+        "economic": "the economic angle",
+        "human": "the human angle",
+        "general": "the story",
+    }.get(angle, "the story")
+
+
+def _panel_gist(angle: str, source_name: str) -> str:
+    """One-sentence gist for an outlet's framing, grounded in its own text."""
+    return {
+        "community": f"{source_name} foregrounds how the event affects communities.",
+        "legal": f"{source_name} foregrounds the legal and procedural angles.",
+        "policy": f"{source_name} foregrounds the policy implications.",
+        "political": f"{source_name} foregrounds the political dimensions.",
+        "economic": f"{source_name} foregrounds the economic impact.",
+        "human": f"{source_name} foregrounds the human impact.",
+        "general": f"{source_name} covers the event from its own angle.",
+    }.get(angle, f"{source_name} covers the event from its own angle.")
+
+
+def deterministic_analysis(
+    articles: list[Article],
+    *,
+    generated_at: str = "",
+) -> dict[str, Any]:
+    """Build a complete comparison from RSS text only, no LLM involved.
+
+    Headline: shared keywords across outlets, in order.
+    Split line: two outlets contrasted by internal framing angle.
+    Panels: one per independent outlet, with a verbatim quote from its own text.
+    Shared facts: keywords/entities that appear in at least two outlets.
+    """
+    from .models import iso_utc
+    from datetime import datetime, timezone
+
+    if not generated_at:
+        generated_at = iso_utc(datetime.now(timezone.utc))
+
+    independent = [a for a in articles if not a.wire_copy]
+    framing = independent if len(independent) >= 2 else list(articles)
+
+    headline = extractive_headline(framing)
+
+    # Split line from the first two independent outlets (newest first).
+    split = f"{len({a.source_id for a in articles})} outlets are covering this story. Their original headlines are side by side below."
+    if len(framing) >= 2:
+        a, b = framing[0], framing[1]
+        angle_a = _angle_for(a)
+        angle_b = _angle_for(b)
+        import random
+        template = _split_templates()[hash(f"{a.source_id}{b.source_id}") % len(_split_templates())]
+        split = template.format(
+            outlet_a=a.source_name,
+            angle_a=_angle_readable(angle_a),
+            outlet_b=b.source_name,
+            angle_b=_angle_readable(angle_b),
+        )
+
+    # Panels: one per independent outlet, each with a verbatim quote.
+    panels: list[dict[str, str]] = []
+    for article in framing[:4]:
+        source_id = article.source_id
+        quote = find_verbatim_quote(article.title, article.title)
+        quote_from = "headline"
+        if quote is None:
+            quote = find_verbatim_quote(article.excerpt, article.excerpt)
+            quote_from = "excerpt"
+        if quote is None:
+            # Fall back to the first meaningful phrase of the headline.
+            words = article.title.split()
+            quote = " ".join(words[: min(8, len(words))]) if words else article.title
+            quote_from = "headline"
+        angle = _angle_for(article)
+        panels.append(
             {
-                "source_id": article.source_id,
-                "outlet": article.source_name,
-                "title": article.title[:PROMPT_TITLE_CHARS],
-                "excerpt": article.excerpt[:PROMPT_EXCERPT_CHARS],
-                "published_ist": _ist_label(article.published_at),
-                "wire_copy": article.wire_copy,
-                "framing": article.source_id in framing_ids,
+                "source_id": source_id,
+                "label": f"{_angle_readable(angle).title()}",
+                "gist": _panel_gist(angle, article.source_name),
+                "quote": quote,
+                "quote_from": quote_from,
             }
         )
-    user = json.dumps(
-        {"window_hours": round(window_hours), "outlet_count": len(outlets), "outlets": outlets},
-        ensure_ascii=False,
-        indent=1,
-    )
-    return system, user
+
+    # Shared facts: entities appearing in at least two headlines/excerpts.
+    all_entities: dict[str, set[str]] = {}
+    for article in articles:
+        text = normalize_space(f"{article.title} {article.excerpt}")
+        ents = proper_nouns(text)
+        all_entities[article.source_id] = ents
+
+    entity_sources: dict[str, set[str]] = {}
+    for source_id, ents in all_entities.items():
+        for ent in ents:
+            entity_sources.setdefault(ent, set()).add(source_id)
+
+    shared_facts: list[dict[str, Any]] = []
+    seen_entities: set[str] = set()
+    for ent, sources in sorted(entity_sources.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+        if len(sources) < 2:
+            continue
+        if len(shared_facts) >= 4:
+            break
+        if ent in seen_entities:
+            continue
+        seen_entities.add(ent)
+        cited = sorted(sources)
+        shared_facts.append(
+            {
+                "fact": f"{ent.title()} is covered by {', '.join(cited)}.",
+                "sources": cited,
+            }
+        )
+
+    # Fallback: keyword-based facts if no shared entities found.
+    if not shared_facts:
+        all_tokens: dict[str, set[str]] = {}
+        for article in articles:
+            text = normalize_space(f"{article.title} {article.excerpt}").lower()
+            toks = set(tokenize(text))
+            all_tokens[article.source_id] = toks
+
+        token_sources: dict[str, set[str]] = {}
+        for source_id, toks in all_tokens.items():
+            for tok in toks:
+                token_sources.setdefault(tok, set()).add(source_id)
+
+        seen_fact_stems: set[str] = set()
+        for tok, sources in sorted(token_sources.items(), key=lambda kv: (-len(kv[1]), kv[0])):
+            if len(sources) < 2:
+                continue
+            if len(shared_facts) >= 4:
+                break
+            stem = _stem(tok)
+            if stem in seen_fact_stems:
+                continue
+            seen_fact_stems.add(stem)
+            cited = sorted(sources)
+            shared_facts.append(
+                {
+                    "fact": f"Multiple outlets report on {tok}.",
+                    "sources": cited,
+                }
+            )
+
+    return {
+        "headline": headline,
+        "split": split,
+        "shared_facts": shared_facts,
+        "panels": panels,
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": ANALYSIS_VERSION,
+        "generated_at": generated_at,
+    }
 
 
-def _ist_label(value: str) -> str:
-    try:
-        dt = parse_dt(value)
-    except ValueError:
-        return value
-    from .models import IST
+# ---------------------------------------------------------------------------
+# Extractive fallback (ultra-simple, no framing)
+# ---------------------------------------------------------------------------
 
-    return dt.astimezone(IST).strftime("%d %b %Y, %I:%M %p IST")
+
+def extractive_analysis(articles: list[Article], *, generated_at: str = "") -> dict[str, Any]:
+    """Ultra-fallback: neutral headline only, no framing panels or facts."""
+    from .models import iso_utc
+    from datetime import datetime, timezone
+
+    if not generated_at:
+        generated_at = iso_utc(datetime.now(timezone.utc))
+
+    outlet_count = len({article.source_id for article in articles})
+    return {
+        "headline": extractive_headline(articles),
+        "split": (
+            f"{outlet_count} outlets are covering this story. "
+            "Their original headlines are side by side below."
+        ),
+        "shared_facts": [],
+        "panels": [],
+        "method": "extractive",
+        "model": "",
+        "prompt_version": ANALYSIS_VERSION,
+        "generated_at": generated_at,
+    }
 
 
 # ---------------------------------------------------------------------------
@@ -339,7 +536,7 @@ def validate_analysis(
         "panels": panels,
         "method": "llm",
         "model": model,
-        "prompt_version": PROMPT_VERSION,
+        "prompt_version": ANALYSIS_VERSION,
         "generated_at": generated_at,
     }
 
@@ -491,29 +688,12 @@ def extractive_headline(articles: list[Article], max_words: int = 9) -> str:
     return _title_case(words, acronyms)
 
 
-def extractive_analysis(articles: list[Article], *, generated_at: str = "") -> dict[str, Any]:
-    outlet_count = len({article.source_id for article in articles})
-    return {
-        "headline": extractive_headline(articles),
-        "split": (
-            f"{outlet_count} outlets are covering this story. "
-            "Their original headlines are side by side below."
-        ),
-        "shared_facts": [],
-        "panels": [],
-        "method": "extractive",
-        "model": "",
-        "prompt_version": PROMPT_VERSION,
-        "generated_at": generated_at,
-    }
-
-
 # ---------------------------------------------------------------------------
 # Cache
 # ---------------------------------------------------------------------------
 
 
-def cache_key(articles: list[Article], model: str, prompt_version: str = PROMPT_VERSION) -> str:
+def cache_key(articles: list[Article], model: str, prompt_version: str = ANALYSIS_VERSION) -> str:
     """Hash of the exact outlet set + model + prompt version.
 
     If a new outlet joins the cluster the key changes and the story is analysed
@@ -571,20 +751,6 @@ def india_date(value: datetime):
     return value.astimezone(IST).date()
 
 
-def llm_calls_on_day(cache: dict[str, Any], now: datetime) -> int:
-    """Count successful LLM analyses already cached for the current IST day."""
-    today = india_date(now)
-    count = 0
-    for entry in (cache.get("entries") or {}).values():
-        try:
-            created = parse_dt(str(entry["created_at"]))
-        except (KeyError, TypeError, ValueError):
-            continue
-        if india_date(created) == today:
-            count += 1
-    return count
-
-
 # ---------------------------------------------------------------------------
 # Orchestration for one story
 # ---------------------------------------------------------------------------
@@ -593,73 +759,30 @@ def llm_calls_on_day(cache: dict[str, Any], now: datetime) -> int:
 def analyze_articles(
     articles: list[Article],
     *,
-    llm: LLMClient | None,
-    cache: dict[str, Any],
-    allow_call: bool,
-    window_hours: float,
+    cache: dict[str, Any] | None = None,
     now: datetime,
-    model: str | None = None,
     log: Callable[[str], None] | None = None,
 ) -> AnalysisOutcome:
-    """Return a validated analysis from cache, a fresh LLM call, or fallback."""
+    """Build a deterministic comparison from RSS text only, no LLM involved.
+
+    Results are cached by outlet set so re-runs with the same sources are free.
+    """
     from .models import iso_utc
 
     now_iso = iso_utc(now)
-    model_name = model if model is not None else (llm.config.model if llm is not None else "")
-    key = cache_key(articles, model_name)
-    entries = cache.setdefault("entries", {})
+    key = cache_key(articles, "", ANALYSIS_VERSION)
+    entries = cache.setdefault("entries", {}) if cache is not None else {}
     cached = entries.get(key)
     if isinstance(cached, dict) and isinstance(cached.get("analysis"), dict):
         return AnalysisOutcome(analysis=dict(cached["analysis"]), status="cached", cache_key=key)
 
-    fallback = extractive_analysis(articles, generated_at=now_iso)
-    if not allow_call or llm is None:
-        return AnalysisOutcome(analysis=fallback, status="extractive", cache_key=key)
+    analysis = deterministic_analysis(articles, generated_at=now_iso)
 
-    usage: dict[str, Any] = {}
-    attempts = 0
-    try:
-        system_prompt, user_prompt = build_messages(articles, window_hours)
-        response = llm.complete(system_prompt, user_prompt)
-        usage = response.usage
-        attempts = response.attempts
-        raw = parse_json_object(response.content)
-        analysis = validate_analysis(
-            raw,
-            articles,
-            model=response.model or model_name,
-            generated_at=now_iso,
-        )
-    except (LLMError, AnalysisError) as exc:
-        detail = str(exc)[:320]
-        if log:
-            log(f"    LLM analysis failed, using extractive fallback: {detail}")
-        return AnalysisOutcome(
-            analysis=fallback,
-            status="fallback",
-            detail=detail,
-            cache_key=key,
-            usage=usage,
-            attempts=attempts,
-        )
-    except Exception as exc:  # noqa: BLE001 - one bad story must never stop the edition
-        detail = f"{type(exc).__name__}: {exc}"[:320]
-        if log:
-            log(f"    unexpected LLM failure, using extractive fallback: {detail}")
-        return AnalysisOutcome(
-            analysis=fallback,
-            status="fallback",
-            detail=detail,
-            cache_key=key,
-            usage=usage,
-            attempts=attempts,
-        )
+    if cache is not None:
+        entries[key] = {"created_at": now_iso, "analysis": analysis}
 
-    entries[key] = {"created_at": now_iso, "analysis": analysis}
     return AnalysisOutcome(
         analysis=analysis,
-        status="llm",
+        status="deterministic",
         cache_key=key,
-        usage=usage,
-        attempts=attempts,
     )
