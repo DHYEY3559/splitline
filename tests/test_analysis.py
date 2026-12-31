@@ -12,6 +12,7 @@ from splitline.analysis import (
     analyze_articles,
     cache_key,
     deterministic_analysis,
+    edition_theme,
     extractive_analysis,
     extractive_headline,
     find_verbatim_quote,
@@ -19,6 +20,7 @@ from splitline.analysis import (
     load_cache,
     parse_json_object,
     save_cache,
+    theme_slot_for,
     validate_analysis,
 )
 from splitline.models import Article
@@ -407,3 +409,37 @@ def test_framing_articles_prefers_non_wire_copy(make_article):
     assert [article.source_id for article in framing_articles([a, b, c])] == ["the-hindu", "indian-express"]
     # With only one independent outlet, wire copy is used rather than losing the story.
     assert len(framing_articles([a, c])) == 2
+
+
+# ---------------------------------------------------------------------------
+# Edition colour theme
+# ---------------------------------------------------------------------------
+
+
+def test_theme_slot_by_ist_hour():
+    utc = timezone.utc
+    # 03:00Z = 08:30 IST (morning), 11:00Z = 16:30 IST (evening), 19:00Z = 00:30 IST (night)
+    assert theme_slot_for(datetime(2026, 12, 31, 3, 0, tzinfo=utc)) == "morning"
+    assert theme_slot_for(datetime(2026, 12, 31, 11, 0, tzinfo=utc)) == "evening"
+    assert theme_slot_for(datetime(2026, 12, 31, 19, 0, tzinfo=utc)) == "night"
+    # Boundaries: 05:00 IST -> morning, 12:00 IST -> evening, 20:00 IST -> night
+    assert theme_slot_for(datetime(2026, 12, 30, 23, 30, tzinfo=utc)) == "morning"
+    assert theme_slot_for(datetime(2026, 12, 31, 6, 30, tzinfo=utc)) == "evening"
+    assert theme_slot_for(datetime(2026, 12, 31, 14, 30, tzinfo=utc)) == "night"
+
+
+def test_edition_theme_picks_dominant_angle(make_article):
+    legal = [
+        make_article("the-hindu", "Supreme Court verdict strikes down order in appeal", "The constitution bench judgment ruling will reshape law and legal procedure."),
+        make_article("indian-express", "High Court ruling on petition upheld by justice bench", "The court order and statute were central to the legal appeal."),
+    ]
+    economic = [
+        make_article("mint", "RBI repo rate decision as rupee dollar inflation sensex stock market falls", "Budget tax gst fiscal bank loan credit price pressure grows."),
+        make_article("the-hindu", "Bank rates steady amid inflation and market share gains", "The rupee and dollar moved after the fiscal budget tax announcement."),
+    ]
+    morning = datetime(2026, 12, 31, 3, 0, tzinfo=timezone.utc)
+    evening = datetime(2026, 12, 31, 11, 0, tzinfo=timezone.utc)
+
+    assert edition_theme(legal, morning) == ("morning", "legal")
+    assert edition_theme(economic, evening) == ("evening", "economic")
+    assert edition_theme([], morning) == ("morning", "general")

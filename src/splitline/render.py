@@ -11,6 +11,7 @@ from xml.sax.saxutils import escape as xml_escape, quoteattr as xml_quoteattr
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
+from .analysis import SLOT_PAPERS, THEME_ANGLES, THEME_SLOTS, theme_slot_for
 from .config import Settings, SourceConfig
 from .models import IST, Article, Edition, Story, parse_dt
 
@@ -244,6 +245,30 @@ class SiteRenderer:
     def relative_url(self, path: str) -> str:
         return f"/{path.lstrip('/')}" if self.base_url else path
 
+    def _theme_context(self, edition: Edition | None) -> dict[str, Any]:
+        """Colour-theme classes for a page; old editions fall back to slot + general."""
+        slot: str = "morning"
+        angle: str = "general"
+        if edition is not None:
+            run = edition.run or {}
+            stored_slot = run.get("theme_slot")
+            stored_angle = run.get("theme_angle")
+            if stored_slot in THEME_SLOTS:
+                slot = str(stored_slot)
+            else:
+                try:
+                    slot = theme_slot_for(parse_dt(edition.generated_at))
+                except (TypeError, ValueError):
+                    slot = "morning"
+            if stored_angle in THEME_ANGLES:
+                angle = str(stored_angle)
+        return {
+            "theme_slot": slot,
+            "theme_angle": angle,
+            "theme_class": f"slot-{slot} angle-{angle}",
+            "theme_paper": SLOT_PAPERS[slot],
+        }
+
     def _base_context(self, *, root: str, nav: str, page_title: str, page_description: str, canonical: str = "", og_type: str = "website") -> dict[str, Any]:
         return {
             "site": self.site,
@@ -260,6 +285,7 @@ class SiteRenderer:
             "window_hours": self.settings.cluster_window_hours,
             "source_count": len(self.settings.sources),
             "retention_days": self.settings.retention_days,
+            **self._theme_context(self.latest),
         }
 
     def _write(self, tmp_root: Path, rel: str, html: str) -> None:
@@ -308,6 +334,7 @@ class SiteRenderer:
                 "related": related,
                 "edition": edition,
                 "description": str(description),
+                **self._theme_context(edition),
             }
         )
         self._write(
@@ -329,14 +356,29 @@ class SiteRenderer:
 
     def render_edition(self, tmp_root: Path, edition: Edition) -> None:
         views = [story_view(story, self.sources) for story in edition.stories]
+        theme = self._theme_context(edition)
+        slot = theme["theme_slot"]
+        angle = theme["theme_angle"]
+        if angle != "general":
+            page_title = (
+                f"{slot.title()} {angle} edition — {filter_ist_day_date(edition.generated_at)}"
+                f" · {self.site.name}"
+            )
+            page_description = (
+                f"A {slot} edition led by {angle} coverage: stories compared in the "
+                f"{filter_ist_datetime(edition.generated_at)} edition of {self.site.name}."
+            )
+        else:
+            page_title = f"Edition {filter_ist_day_date(edition.generated_at)}, {filter_ist_time(edition.generated_at)} · {self.site.name}"
+            page_description = f"Stories compared in the {filter_ist_datetime(edition.generated_at)} edition of {self.site.name}."
         context = self._base_context(
             root="../..",
             nav="archive",
-            page_title=f"Edition {filter_ist_day_date(edition.generated_at)}, {filter_ist_time(edition.generated_at)} · {self.site.name}",
-            page_description=f"Stories compared in the {filter_ist_datetime(edition.generated_at)} edition of {self.site.name}.",
+            page_title=page_title,
+            page_description=page_description,
             canonical=self.absolute(f"editions/{edition.id}/"),
         )
-        context.update({"edition": edition, "views": views})
+        context.update({"edition": edition, "views": views, **theme})
         self._write(
             tmp_root,
             f"editions/{edition.id}/index.html",

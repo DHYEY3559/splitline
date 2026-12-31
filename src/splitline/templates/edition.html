@@ -9,7 +9,7 @@
 </nav>
 
 <header class="page-head">
-  <p class="eyebrow">Edition</p>
+  <p class="eyebrow">Edition · {{ theme_slot|title }}{% if theme_angle != 'general' %} · {{ theme_angle|title }} theme{% endif %}</p>
   <h1>{{ edition.generated_at|ist_long_date }}, {{ edition.generated_at|ist_time }}</h1>
   <p class="page-head__dek">
     {{ views|length }} {{ "story" if views|length == 1 else "stories" }} compared from

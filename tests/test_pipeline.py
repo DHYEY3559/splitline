@@ -53,6 +53,8 @@ def test_refresh_saves_edition_and_renders(settings, make_article, monkeypatch):
     assert edition.run["articles_fetched"] == 3 and edition.run["articles_fresh"] == 3
     assert edition.run["deterministic_stories"] == 1
     assert edition.run["cached_stories"] == 0
+    assert edition.run["theme_slot"] == "evening"  # NOW 12:00 UTC = 17:30 IST
+    assert edition.run["theme_angle"] in {"legal", "economic", "political", "policy", "community", "human", "general"}
 
     assert (settings.root / "public" / "index.html").is_file()
     story_html = (settings.root / "public" / "stories" / story.slug / "index.html").read_text(encoding="utf-8")

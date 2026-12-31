@@ -25,6 +25,18 @@
   --gutter: clamp(1.1rem, 4vw, 3rem);
 }
 
+/* Edition colour themes: slot sets the paper tint, angle sets the accent.
+   political/general keep the vermilion brand accent from :root.
+   Accent hexes reuse the source-tone palette so the brand stays coherent. */
+body.slot-morning { --paper: #f8efdb; --paper-raised: #fdfaf1; --paper-tint: #efe3c2; }
+body.slot-evening { --paper: #f7ead9; --paper-raised: #fdf6ee; --paper-tint: #eeddc6; }
+body.slot-night { --paper: #e9edf1; --paper-raised: #f4f6f8; --paper-tint: #dde3ea; }
+body.angle-legal { --accent: #2b4877; --accent-deep: #1d3357; --accent-wash: #dfe6f1; }
+body.angle-economic { --accent: #1c5f59; --accent-deep: #144741; --accent-wash: #d9eae7; }
+body.angle-policy { --accent: #7c5a12; --accent-deep: #5f450d; --accent-wash: #f1e6cb; }
+body.angle-community { --accent: #633468; --accent-deep: #4a2650; --accent-wash: #ecdcf0; }
+body.angle-human { --accent: #6b5d4f; --accent-deep: #524639; --accent-wash: #e7dfd3; }
+
 /* Source tones: dark enough for white chips, colour strips and small-caps text. */
 .mark--0 { --tone: #2b4877; --tone-wash: #dfe6f1; }
 .mark--1 { --tone: #a9331b; --tone-wash: #f4ddd4; }
@@ -1356,6 +1368,22 @@ a.chip:hover {
   color: var(--ink-3);
   font-size: 0.76rem;
 }
+
+/* Roundel showing each archived edition's theme angle. */
+.edition-row__theme {
+  flex: 0 0 auto;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-top: 0.35rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.dot--legal { background: #2b4877; }
+.dot--economic { background: #1c5f59; }
+.dot--policy { background: #7c5a12; }
+.dot--community { background: #633468; }
+.dot--human { background: #6b5d4f; }
+.dot--political, .dot--general { background: #c03a20; }
 
 /* --------------------------------------------------------------------------
    About page

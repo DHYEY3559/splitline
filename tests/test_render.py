@@ -112,6 +112,8 @@ def test_home_page_shows_lead_analysis_facts_and_more_stories(project, make_arti
     render_site(settings, [build_edition(make_article)], now=NOW)
     html = read(settings, "index.html")
 
+    # Edition generated 12:00 UTC = 17:30 IST, no stored theme -> evening/general fallback.
+    assert '<body class="slot-evening angle-general">' in html
     assert "Tamil Nadu Moves" in html
     assert "Where they split" in html
     assert "Community" in html and "Legal" in html
@@ -155,6 +157,28 @@ def test_extractive_story_page_has_no_analysis_claims(project, make_article):
     assert "No analysis is attached to this story yet." in html
     assert "Rupee ends flat against dollar as RBI holds rates" in html
     assert "Rupee steady as RBI keeps repo rate unchanged" in html
+
+
+def test_edition_theme_renders_on_pages_and_archive_dot(project, make_article):
+    settings = Settings.load(root=project)
+    edition = build_edition(make_article)
+    edition.run["theme_slot"] = "morning"
+    edition.run["theme_angle"] = "legal"
+    render_site(settings, [edition], now=NOW)
+
+    home = read(settings, "index.html")
+    assert '<body class="slot-morning angle-legal">' in home
+
+    edition_html = read(settings, f"editions/{EDITION_ID}/index.html")
+    assert '<body class="slot-morning angle-legal">' in edition_html
+    assert "Morning legal edition" in edition_html
+    assert "Edition · Morning · Legal theme" in edition_html
+
+    story_html = read(settings, f"stories/{DETERMINISTIC_SLUG}/index.html")
+    assert '<body class="slot-morning angle-legal">' in story_html
+
+    archive_html = read(settings, "archive/index.html")
+    assert "edition-row__theme dot--legal" in archive_html
 
 
 def test_every_page_is_static_html_with_resolving_internal_links(project, make_article, monkeypatch):

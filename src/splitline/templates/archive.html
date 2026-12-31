@@ -12,6 +12,7 @@
   {% for e in editions %}
   <li class="edition-row">
     <a class="edition-row__main" href="{{ root }}/editions/{{ e.id }}/">
+      <span class="edition-row__theme dot--{{ (e.run.theme_angle or 'general') if e.run else 'general' }}" title="{{ (e.run.theme_slot or '') if e.run else '' }} {{ (e.run.theme_angle or '') if e.run else '' }} theme" aria-hidden="true"></span>
       <span class="edition-row__date">{{ e.generated_at|ist_long_date }}</span>
       <span class="edition-row__time">{{ e.generated_at|ist_time }}</span>
       <span class="edition-row__go" aria-hidden="true">→</span>

@@ -129,6 +129,39 @@ def _angle_for(article: Article) -> str:
     return best_angle
 
 
+THEME_SLOTS = ("morning", "evening", "night")
+THEME_ANGLES = ("legal", "economic", "political", "policy", "community", "human", "general")
+SLOT_PAPERS = {"morning": "#f8efdb", "evening": "#f7ead9", "night": "#e9edf1"}
+
+
+def theme_slot_for(moment: datetime) -> str:
+    """Edition slot by IST clock: morning (05-12), evening (12-20), night (else)."""
+    from .models import IST
+
+    hour = moment.astimezone(IST).hour
+    if 5 <= hour < 12:
+        return "morning"
+    if 12 <= hour < 20:
+        return "evening"
+    return "night"
+
+
+def edition_theme(articles: list[Article], moment: datetime) -> tuple[str, str]:
+    """(slot, dominant angle) for an edition's colour theme.
+
+    Slot comes from the IST time of the edition; angle is the most common
+    internal framing angle across its articles (ties prefer the earliest
+    entry in THEME_ANGLES, so a mixed day falls through to a specific angle
+    only when one genuinely leads). Empty input -> general.
+    """
+    slot = theme_slot_for(moment)
+    if not articles:
+        return slot, "general"
+    counts = Counter(_angle_for(article) for article in articles)
+    angle = min(THEME_ANGLES, key=lambda name: (-counts.get(name, 0), THEME_ANGLES.index(name)))
+    return slot, angle
+
+
 def _split_templates() -> list[tuple[str, str]]:
     """Templates for the one-line comparison between two outlets.
 

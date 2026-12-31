@@ -1,6 +1,63 @@
 {
   "version": 1,
   "entries": {
+    "37a7e6b971d806ab563bb587": {
+      "created_at": "2026-12-31T06:59:44Z",
+      "analysis": {
+        "headline": "NCERT Class Textbook Operation Sindoor Maoist Conflict",
+        "split": "The Quint puts the story first; Scroll.in puts the community angle first.",
+        "shared_facts": [
+          {
+            "fact": "Class is covered by scroll, thequint.",
+            "sources": [
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Maoist is covered by scroll, thequint.",
+            "sources": [
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Ncert is covered by scroll, thequint.",
+            "sources": [
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Operation is covered by scroll, thequint.",
+            "sources": [
+              "scroll",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Story",
+            "gist": "The Quint covers the event from its own angle.",
+            "quote": "NCERT Class 10 Textbook Adds Operation Sindoor, Dharma, Maoist Conflict",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Community Angle",
+            "gist": "Scroll.in foregrounds how the event affects communities.",
+            "quote": "New Class 10 NCERT textbook includes Operation Sindoor, sovereignty, end of Maoist conflict",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:59:44Z"
+      }
+    },
     "d470624b623fcdb2aa448a38": {
       "created_at": "2026-12-31T06:47:11Z",
       "analysis": {

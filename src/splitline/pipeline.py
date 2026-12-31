@@ -14,6 +14,7 @@ from .analysis import (
     ANALYSIS_VERSION,
     analyze_articles,
     cache_key,
+    edition_theme,
     load_cache,
     save_cache,
 )
@@ -186,6 +187,9 @@ def refresh(
         )
 
     sources_ok = len(settings.sources) - len(failed)
+    theme_slot, theme_angle = edition_theme(
+        [article for story in stories for article in story.articles], now
+    )
     run_stats: dict[str, Any] = {
         "sources_total": len(settings.sources),
         "sources_ok": sources_ok,
@@ -198,6 +202,8 @@ def refresh(
         "stories_published": len(stories),
         "deterministic_stories": deterministic_count,
         "cached_stories": cached,
+        "theme_slot": theme_slot,
+        "theme_angle": theme_angle,
         "version": ANALYSIS_VERSION,
         "warnings": warnings[:12],
     }
