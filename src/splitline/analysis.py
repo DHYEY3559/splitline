@@ -135,13 +135,13 @@ SLOT_PAPERS = {"morning": "#f8efdb", "evening": "#f7ead9", "night": "#e9edf1"}
 
 
 def theme_slot_for(moment: datetime) -> str:
-    """Edition slot by IST clock: morning (05-12), evening (12-20), night (else)."""
+    """Edition slot by IST clock: morning (06-11), evening (11-20), night (else)."""
     from .models import IST
 
     hour = moment.astimezone(IST).hour
-    if 5 <= hour < 12:
+    if 6 <= hour < 11:
         return "morning"
-    if 12 <= hour < 20:
+    if 11 <= hour < 20:
         return "evening"
     return "night"
 

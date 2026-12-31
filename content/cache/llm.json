@@ -1,6 +1,674 @@
 {
   "version": 1,
   "entries": {
+    "b9608cb4aef50546571f84ca": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Retired Justice Satish Chandra Sharma Takes Charge as Delimitation Commission",
+        "split": "Hindustan Times highlights the legal angle. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Sharma is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Satish is covered by deccan-herald, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "Justice (retired) Sharma takes charge as Delimitation Commission chairman amid Opposition criticism",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Former SC judge Satish Chandra Sharma takes over as Delimitation Commission head amid Opposition attack",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Legal Angle",
+            "gist": "Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Retired Justice Satish Chandra Sharma takes charge as Delimitation Commission chief",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Legal Angle",
+            "gist": "Mint foregrounds the legal and procedural angles.",
+            "quote": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "2f0a70a2997040c9a7071d96": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "ICICI App Outage Cyber Breach Bank",
+        "split": "Where Times of India sees the economic angle, NDTV sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Icici is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "ICICI app down: Bank shares update after users see 'DDOS attack detected' error",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Economic Angle",
+            "gist": "Hindustan Times foregrounds the economic impact.",
+            "quote": "ICICI Bank rules out cyber breach after customers report app outage, login issues",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "43e6a792ce8b58319a64ba20": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Petronet Force Majeure LNG Supplies",
+        "split": "The Hindu puts the story first; The Hindu BusinessLine puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Petronet is covered by businessline, economic-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Qatar is covered by businessline, economic-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Lng is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Petronet issues fresh force majeure to QatarEnergy over delayed LNG supplies",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Petronet renews force majeure as Qatar crisis drags",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "0eb09cfc00bc388b54e976b4": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Avalanche PM Modi Announces Lakh Gratia for Kin Expresses Grief",
+        "split": "Where The New Indian Express sees the story, Times of India sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Gurez avalanche: PM Modi announces Rs 2 lakh ex-gratia for kin as Prez Murmu expresses grief",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "PM Modi announces Rs 2 lakh ex-gratia for kin of J&K avalanche victims; 28 dead",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹ 2 lakh",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "ada0cf0beb7f0ab6cb655452": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Haryana Governor Ashim Kumar Ghosh Removed Tenure",
+        "split": "The Hindu puts the political angle first; The New Indian Express puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Ashim is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Ghosh is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Haryana is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Governor is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Haryana Governor removed from office",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Haryana Governor Ashim Kumar Ghosh removed before completing tenure",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Political Angle",
+            "gist": "Mint foregrounds the political dimensions.",
+            "quote": "Who is Ashim Kumar Ghosh? Why he was removed as Haryana Governor less than 18 months into his tenure?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "fb5ce42dec3a6eaf044b637f": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Bodies Recovered from Blast Hit Meghalaya Coal Toll Rises",
+        "split": "The New Indian Express leads with the human angle; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Meghalaya is covered by deccan-herald, ndtv, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Meghalaya coal mine blast toll rises to 13 as rescue teams recover three bodies from site",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "3 more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "3 More Bodies Recovered From Blast-Hit Meghalaya Coal Mine, Death Count Now 13",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "1538fea53a1de1413e32fe5f": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche PM Modi Speaks to Omar Abdullah",
+        "split": "NDTV highlights the story. Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Kashmir is covered by indian-express, mint, ndtv.",
+            "sources": [
+              "indian-express",
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Abdullah is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Avalanche is covered by indian-express, ndtv.",
+            "sources": [
+              "indian-express",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Kashmir Gurez Avalanche LIVE Updates: PM Modi speaks with J&K CM, Ladakh LG, assures all possible assistance",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "88eb387e224d700f20905968": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Missing as Avalanche Buries Village in Kashmir Gurez",
+        "split": "Deccan Herald puts the human angle first; NDTV puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "31 bodies recovered, dozens still missing as avalanche buries village in Kashmir's Gurez; rescue efforts hit by bad weather",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Avalanche buries entire Kashmir village under snow",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "66d33df94fe85d8276c80347": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Delhi Metro Extends Services Till Eve",
+        "split": "Times of India leads with the policy angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by economic-times, indian-express, times-of-india.",
+            "sources": [
+              "economic-times",
+              "indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Metro is covered by economic-times, indian-express, times-of-india.",
+            "sources": [
+              "economic-times",
+              "indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Eve is covered by indian-express, times-of-india.",
+            "sources": [
+              "indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Policy Angle",
+            "gist": "Times of India foregrounds the policy implications.",
+            "quote": "Delhi Metro extends New Year's Eve services; last trains to run at 1 am, 20-min frequency",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Delhi Metro extends services till 1 am tonight",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "0bbed79327cf5e845d821a41": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "JNU Student Roommate Sent to Judicial Custody Seek Tighter",
+        "split": "Deccan Herald highlights the human angle. Hindustan Times leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Jnu is covered by deccan-herald, hindustan-times, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Roommate is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "JNU student's death: Roommate sent to judicial custody for 14 days, students seek tighter security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "JNU students seek CCTV cameras, tighter security at hostel after BTech student’s murder",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Roommate Who Killed JNU Student With Dumbbell Sent To 14-Day Judicial Custody",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "f98aaef58de1c6d36c78dbb5": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Celebrations Rings in 2027",
+        "split": "The Hindu reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on celebrations.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on rings.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on world.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "New Year celebrations LIVE: World rings in 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Global New Year Celebrations Kick Off As New Zealand Rings In 2027",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
+    "0454acd997aed0bda3e1374a": {
+      "created_at": "2026-12-31T14:35:51Z",
+      "analysis": {
+        "headline": "Avalanche Rescue Efforts Gurez",
+        "split": "Where The Hindu sees the human angle, Deccan Herald sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Shah is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Gurez avalanche: PM announces Rs 2 lakh ex gratia for victims’ families, Shah reviews rescue efforts",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      }
+    },
     "37a7e6b971d806ab563bb587": {
       "created_at": "2026-12-31T06:59:44Z",
       "analysis": {

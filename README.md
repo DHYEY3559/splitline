@@ -5,7 +5,7 @@
 Splitline reads the public RSS feeds of Indian news outlets, groups reports on the same event, and publishes a static page showing how each outlet frames it — a neutral comparison headline, framing panels with the outlet's own words, shared facts, and a link to every original report.
 
 - **Live site:** `public/` — plain HTML and CSS, no client-side JavaScript, no login, no trackers.
-- **Zero hosting cost:** Vercel Hobby serves the static files, GitHub Actions refreshes them three times a day, and content lives in a private GitHub repo. No database, no server, no paid services, no API key required.
+- **Zero hosting cost:** Vercel Hobby serves the static files, GitHub Actions refreshes them four times a day, and content lives in a private GitHub repo. No database, no server, no paid services, no API key required.
 - **Deterministic by default:** comparison lines are generated from RSS text using rule-based framing. No language model, no API key, no network at build time. Runs on any host with 200-300 MB of RAM.
 
 ---
@@ -106,7 +106,7 @@ In the GitHub repo: **Settings → Secrets and variables → Actions**.
 - Optional variable `CONTACT_EMAIL` and `SPLITLINE_USER_AGENT`.
 - Optional workflow files: set `repository_url` under `[site]` in `config/sources.toml` if you want a "Source code" footer link.
 
-The workflow (`.github/workflows/refresh.yml`) runs on `0 3,11,19 * * *` UTC (08:30, 16:30 and 00:30 IST) and can be started by hand via **Actions → Refresh editions → Run workflow**. It installs dependencies, runs the tests, runs `python -m splitline run`, and commits `content/` and `public/` back to the branch if anything changed. GitHub Actions minutes for a private repo on the free plan (2,000/month) are far more than three short runs a day need.
+The workflow (`.github/workflows/refresh.yml`) runs on `30 0,5,9,14 * * *` UTC (06:00, 11:00, 15:00 and 20:00 IST — morning drop, big afternoon/evening drop with a 15:00 refresh, night drop) and can be started by hand via **Actions → Refresh editions → Run workflow**. It installs dependencies, runs the tests, runs `python -m splitline run`, and commits `content/` and `public/` back to the branch if anything changed. GitHub Actions minutes for a private repo on the free plan (2,000/month) are far more than four short runs a day need.
 
 ### 3. Vercel Hobby
 

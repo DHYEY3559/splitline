@@ -1,0 +1,1191 @@
+{
+  "id": "2026-12-31-2005",
+  "generated_at": "2026-12-31T14:35:51Z",
+  "generated_at_ist": "2026-12-31T20:05+05:30",
+  "stories": [
+    {
+      "slug": "retired-justice-satish-chandra-sharma-takes-charge-as-78c7f03d",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Retired Justice Satish Chandra Sharma Takes Charge as Delimitation Commission",
+        "split": "Hindustan Times highlights the legal angle. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Sharma is covered by deccan-herald, hindustan-times, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Satish is covered by deccan-herald, indian-express, mint, scroll.",
+            "sources": [
+              "deccan-herald",
+              "indian-express",
+              "mint",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "Justice (retired) Sharma takes charge as Delimitation Commission chairman amid Opposition criticism",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Former SC judge Satish Chandra Sharma takes over as Delimitation Commission head amid Opposition attack",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Legal Angle",
+            "gist": "Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Retired Justice Satish Chandra Sharma takes charge as Delimitation Commission chief",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Legal Angle",
+            "gist": "Mint foregrounds the legal and procedural angles.",
+            "quote": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Justice (retired) Sharma takes charge as Delimitation Commission chairman amid Opposition criticism",
+          "url": "https://www.hindustantimes.com/india-news/justice-retired-sharma-takes-charge-as-delimitation-commission-chairman-amid-opposition-criticism-101798716077574.html",
+          "excerpt": "Rahul Gandhi claimed the panel’s report was ready and alleged a road map designed to ensure a BJP win",
+          "published_at": "2026-12-31T11:21:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Former SC judge Satish Chandra Sharma takes over as Delimitation Commission head amid Opposition attack",
+          "url": "https://www.deccanherald.com/india/former-sc-judge-satish-chandra-sharma-takes-charge-as-head-of-delimitation-commission-4273262",
+          "excerpt": "",
+          "published_at": "2026-12-31T09:05:23Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Retired Justice Satish Chandra Sharma takes charge as Delimitation Commission chief",
+          "url": "https://indianexpress.com/article/india/justice-satish-chandra-sharma-takes-charge-as-chairman-of-delimitation-commission-cec-gyanesh-kumar-11028025/",
+          "excerpt": "",
+          "published_at": "2026-12-31T07:14:45Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+          "url": "https://www.livemint.com/news/india/who-is-former-sc-judge-satish-chandra-sharma-meet-the-delimitation-commission-chairperson-and-its-members-11798683510624.html",
+          "excerpt": "The Centre appointed retired Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission. Here's all you need to know about him.",
+          "published_at": "2026-12-31T03:10:46Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+          "url": "https://scroll.in/latest/1098114/centre-sets-up-delimitation-commission-with-poll-chief-gyanesh-kumar-as-member",
+          "excerpt": "The panel will be headed by retired Supreme Court judge Satish Chandra Sharma.",
+          "published_at": "2026-12-31T02:54:20Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "icici-app-outage-cyber-breach-bank-af57bc8f",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "ICICI App Outage Cyber Breach Bank",
+        "split": "Where Times of India sees the economic angle, NDTV sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Icici is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "ICICI app down: Bank shares update after users see 'DDOS attack detected' error",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Economic Angle",
+            "gist": "Hindustan Times foregrounds the economic impact.",
+            "quote": "ICICI Bank rules out cyber breach after customers report app outage, login issues",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "ICICI app down: Bank shares update after users see 'DDOS attack detected' error",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-app-net-banking-down-bank-shares-update-says-this-incident-is-not-linked-to-/articleshow/137202962.cms",
+          "excerpt": "users on December 31, and the bank has blamed an internal technical issue. In an update on X, ICICI Bank said the outage is not linked to any cyber-breach and teams are working to restore services. iMobile users had reported login errors, including a 'DDOS Attack Detected' message. Here is what ICICI Bank said and what customers can do.",
+          "published_at": "2026-12-31T14:07:10Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "ICICI App Services Hit By Outage. 'No Cyber-Breach,' Says Bank",
+          "url": "https://www.ndtv.com/business-news/icici-bank-app-down-imobile-login-issue-net-banking-outage-ddos-attack-alert-online-transactions-12534302",
+          "excerpt": "ICICI Bank customers reported problems accessing the iMobile app.",
+          "published_at": "2026-12-31T13:53:38Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Cyber threat: After SBI and BoI, ICICI Bank faces an outage, internet banking, mobile app down",
+          "url": "https://www.newindianexpress.com/business/2026/Dec/31/cyber-threat-after-sbi-and-boi-icici-bank-faces-an-outage-internet-banking-mobile-app-down",
+          "excerpt": "",
+          "published_at": "2026-12-31T12:54:05Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "ICICI Bank rules out cyber breach after customers report app outage, login issues",
+          "url": "https://www.hindustantimes.com/india-news/icici-bank-customers-report-app-outage-login-issues-on-new-years-eve-101798716144877.html",
+          "excerpt": "An ICICI Bank spokesperson said that the customers faced difficulties accessing the bank's digital platforms on Thursday due to an internal technical glitch.",
+          "published_at": "2026-12-31T11:39:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "petronet-force-majeure-lng-supplies-5a873a52",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Petronet Force Majeure LNG Supplies",
+        "split": "The Hindu puts the story first; The Hindu BusinessLine puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Petronet is covered by businessline, economic-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Qatar is covered by businessline, economic-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Lng is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Petronet issues fresh force majeure to QatarEnergy over delayed LNG supplies",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Petronet renews force majeure as Qatar crisis drags",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+          "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+          "excerpt": "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
+          "published_at": "2026-12-31T14:25:25Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Petronet issues fresh force majeure to QatarEnergy over delayed LNG supplies",
+          "url": "https://www.thehindubusinessline.com/companies/petronet-issues-fresh-force-majeure-to-qatarenergy-over-delayed-lng-supplies/article71876781.ece",
+          "excerpt": "Indian importer renews clause amid Hormuz hostilities; shortfall reaches nearly 75 cargoes as Qatar cuts next year’s volumes by a third",
+          "published_at": "2026-12-31T13:33:56Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Petronet renews force majeure as Qatar crisis drags",
+          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/petronet-lng-renews-force-majeure-on-gas-supplies-to-gail-ioc-bpcl-amid-qatar-disruption/articleshow/137197511.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T11:13:18Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "avalanche-pm-modi-announces-lakh-gratia-for-kin-expresses-72e7a1be",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Avalanche PM Modi Announces Lakh Gratia for Kin Expresses Grief",
+        "split": "Where The New Indian Express sees the story, Times of India sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Gurez avalanche: PM Modi announces Rs 2 lakh ex-gratia for kin as Prez Murmu expresses grief",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "PM Modi announces Rs 2 lakh ex-gratia for kin of J&K avalanche victims; 28 dead",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹ 2 lakh",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Gurez avalanche: PM Modi announces Rs 2 lakh ex-gratia for kin as Prez Murmu expresses grief",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/gurez-avalanche-pm-modi-announces-rs-2-lakh-ex-gratia-for-kin-as-prez-murmu-expresses-grief",
+          "excerpt": "",
+          "published_at": "2026-12-31T14:17:40Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "PM Modi announces Rs 2 lakh ex-gratia for kin of J&K avalanche victims; 28 dead",
+          "url": "https://timesofindia.indiatimes.com/india/pm-modi-announces-rs-2-lakh-ex-gratia-for-kin-of-jk-avalanche-victims-28-dead-63-missing/articleshow/137198367.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T11:46:13Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹ 2 lakh",
+          "url": "https://www.hindustantimes.com/india-news/deeply-saddened-pm-modi-expresses-grief-over-j-k-avalanche-announces-ex-gratia-of-rs-2-lakh-101798709772315.html",
+          "excerpt": "‘Deeply saddened’: PM Modi expresses grief over J-K avalanche, announces ex-gratia of ₹2 lakh",
+          "published_at": "2026-12-31T09:38:08Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "haryana-governor-ashim-kumar-ghosh-removed-tenure-e5da3212",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Haryana Governor Ashim Kumar Ghosh Removed Tenure",
+        "split": "The Hindu puts the political angle first; The New Indian Express puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Ashim is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Ghosh is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Haryana is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Governor is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Haryana Governor removed from office",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Haryana Governor Ashim Kumar Ghosh removed before completing tenure",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Political Angle",
+            "gist": "Mint foregrounds the political dimensions.",
+            "quote": "Who is Ashim Kumar Ghosh? Why he was removed as Haryana Governor less than 18 months into his tenure?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Haryana Governor removed from office",
+          "url": "https://www.thehindu.com/news/national/haryana/gulab-chand-kataria-appointed-to-discharge-duties-of-haryana-governor/article71876057.ece",
+          "excerpt": "Ashim Kumar Ghosh was appointed in July 2025 and his removal is one of its kind under the BJP-led government; Gulab Chand Kataria given additional charge of the State",
+          "published_at": "2026-12-31T14:14:51Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Haryana Governor Ashim Kumar Ghosh removed before completing tenure",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/haryana-governor-ashim-kumar-ghosh-removed-before-completing-tenure",
+          "excerpt": "",
+          "published_at": "2026-12-31T13:19:21Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Who is Ashim Kumar Ghosh? Why he was removed as Haryana Governor less than 18 months into his tenure?",
+          "url": "https://www.livemint.com/news/india/who-is-ashim-kumar-ghosh-why-he-was-removed-as-haryana-governor-less-than-18-months-into-his-tenure-11798716465049.html",
+          "excerpt": "Constitutionally, a Governor does not have an assured five-year tenure, although the normal term is five years.",
+          "published_at": "2026-12-31T11:57:03Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "bodies-recovered-from-blast-hit-meghalaya-coal-toll-rises-6ce4da76",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Bodies Recovered from Blast Hit Meghalaya Coal Toll Rises",
+        "split": "The New Indian Express leads with the human angle; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Meghalaya is covered by deccan-herald, ndtv, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Meghalaya coal mine blast toll rises to 13 as rescue teams recover three bodies from site",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "3 more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "3 More Bodies Recovered From Blast-Hit Meghalaya Coal Mine, Death Count Now 13",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Meghalaya coal mine blast toll rises to 13 as rescue teams recover three bodies from site",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/meghalaya-coal-mine-blast-toll-rises-to-13-as-rescue-teams-recover-three-bodies-from-site",
+          "excerpt": "",
+          "published_at": "2026-12-31T14:12:08Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "3 more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13",
+          "url": "https://www.deccanherald.com/india/meghalaya/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-toll-rises-to-13-4273535",
+          "excerpt": "",
+          "published_at": "2026-12-31T13:42:19Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "3 More Bodies Recovered From Blast-Hit Meghalaya Coal Mine, Death Count Now 13",
+          "url": "https://www.ndtv.com/india-news/3-more-bodies-recovered-from-blast-hit-meghalaya-coal-mine-death-count-now-13-12535231",
+          "excerpt": "Efforts are being made to establish the identities of the victims, officials said.",
+          "published_at": "2026-12-31T13:37:26Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "jammu-kashmir-avalanche-pm-modi-speaks-to-omar-abdullah-7269b0bc",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche PM Modi Speaks to Omar Abdullah",
+        "split": "NDTV highlights the story. Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Kashmir is covered by indian-express, mint, ndtv.",
+            "sources": [
+              "indian-express",
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Abdullah is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Avalanche is covered by indian-express, ndtv.",
+            "sources": [
+              "indian-express",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Kashmir Gurez Avalanche LIVE Updates: PM Modi speaks with J&K CM, Ladakh LG, assures all possible assistance",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche LIVE",
+          "published_at": "2026-12-31T14:03:01Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Kashmir Gurez Avalanche LIVE Updates: PM Modi speaks with J&K CM, Ladakh LG, assures all possible assistance",
+          "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-live-updates-deaths-omar-abdullah-mehbooba-mufti-11028170/",
+          "excerpt": "",
+          "published_at": "2026-12-31T09:06:12Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+          "url": "https://www.livemint.com/news/india/jammu-and-kashmir-avalanche-60-feared-dead-in-gurez-ndrf-teams-being-mobilised-says-cm-omar-abdullah-11798703258257.html",
+          "excerpt": "Jammu and Kashmir Chief Minister Omar Abdullah said the death toll from an avalanche in Gurez’s GG Sheikh village remains unconfirmed, though early indications suggest it could be around 60. Relief efforts are being coordinated at the site, with NDRF teams mobilising to reach the area.",
+          "published_at": "2026-12-31T08:23:13Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "missing-as-avalanche-buries-village-in-kashmir-gurez-68bdd338",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Missing as Avalanche Buries Village in Kashmir Gurez",
+        "split": "Deccan Herald puts the human angle first; NDTV puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "31 bodies recovered, dozens still missing as avalanche buries village in Kashmir's Gurez; rescue efforts hit by bad weather",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Avalanche buries entire Kashmir village under snow",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "31 bodies recovered, dozens still missing as avalanche buries village in Kashmir's Gurez; rescue efforts hit by bad weather",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-31-bodies-recovered-one-child-rescued-many-trapped-4273541",
+          "excerpt": "",
+          "published_at": "2026-12-31T13:35:44Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Over 65 Dead, Many Missing As Massive Avalanche Buries Village In J&K's Gurez",
+          "url": "https://www.ndtv.com/india-news/over-60-feared-buried-under-massive-avalanche-in-j-ks-gurez-village-12533983",
+          "excerpt": "It is not clear when exactly did the avalanche hit the village in J&K",
+          "published_at": "2026-12-31T11:24:54Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Avalanche buries entire Kashmir village under snow",
+          "url": "https://indianexpress.com/article/india/kashmir-gurez-avalanche-update-death-toll-rescue-indian-army-air-force-omar-abdullah-11028194/",
+          "excerpt": "",
+          "published_at": "2026-12-31T09:47:41Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "delhi-metro-extends-services-till-eve-4a13c393",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Delhi Metro Extends Services Till Eve",
+        "split": "Times of India leads with the policy angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by economic-times, indian-express, times-of-india.",
+            "sources": [
+              "economic-times",
+              "indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Metro is covered by economic-times, indian-express, times-of-india.",
+            "sources": [
+              "economic-times",
+              "indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Eve is covered by indian-express, times-of-india.",
+            "sources": [
+              "indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Policy Angle",
+            "gist": "Times of India foregrounds the policy implications.",
+            "quote": "Delhi Metro extends New Year's Eve services; last trains to run at 1 am, 20-min frequency",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Delhi Metro extends services till 1 am tonight",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Delhi Metro extends New Year's Eve services; last trains to run at 1 am, 20-min frequency",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/delhi-metro-extends-new-years-eve-services-till-1am-on-most-lines-trains-to-run-every-20-minutes-during-extra-hours/articleshow/137201111.cms",
+          "excerpt": "DMRC will extend Delhi Metro services on New Year’s Eve, with departures scheduled at 1am. Airport Express and Majlis Park–Deepali Chowk services are excluded; trains run every 20 minutes. Timings will help passengers reach Connaught Place, where crowds are expected for New Year celebrations. Delhi police will restrict movement towards Connaught Place from 7pm, enforcing drunk-driving and obstructive-parking rules.",
+          "published_at": "2026-12-31T13:00:30Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Delhi Metro extends services till 1 am tonight",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-metro-extends-services-till-1-am-on-new-years-eve-excludes-airport-express-line/articleshow/137201042.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T12:59:45Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "India News Live Updates, 31 December 2026: Delhi Metro extends services till 1 am on New Year’s Eve",
+          "url": "https://indianexpress.com/article/india/today-india-breaking-news-live-updates-31-december-2026-iaf-avalanche-rescue-kashmir-ladakh-delimitation-panel-cuba-us-strikes-jnu-murder-arrest-karnataka-bypoll-11027752/",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:52:52Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "jnu-student-roommate-sent-to-judicial-custody-seek-tighter-b4725d02",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "JNU Student Roommate Sent to Judicial Custody Seek Tighter",
+        "split": "Deccan Herald highlights the human angle. Hindustan Times leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Jnu is covered by deccan-herald, hindustan-times, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Roommate is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "JNU student's death: Roommate sent to judicial custody for 14 days, students seek tighter security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "JNU students seek CCTV cameras, tighter security at hostel after BTech student’s murder",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Roommate Who Killed JNU Student With Dumbbell Sent To 14-Day Judicial Custody",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "JNU student's death: Roommate sent to judicial custody for 14 days, students seek tighter security",
+          "url": "https://www.deccanherald.com/india/delhi/jnu-students-death-roommate-sent-to-judicial-custody-for-14-days-students-seek-tighter-security-4273486",
+          "excerpt": "",
+          "published_at": "2026-12-31T12:35:56Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "JNU students seek CCTV cameras, tighter security at hostel after BTech student’s murder",
+          "url": "https://www.hindustantimes.com/india-news/jnu-students-seek-cctv-cameras-tighter-security-at-hostel-after-btech-student-s-murder-101798718032894.html",
+          "excerpt": "JNU students have flagged security lapses and missing CCTV cameras at Barak hostel a day after a BTech student was killed in his room.",
+          "published_at": "2026-12-31T12:16:20Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Roommate Who Killed JNU Student With Dumbbell Sent To 14-Day Judicial Custody",
+          "url": "https://www.ndtv.com/india-news/roommate-amgothu-narender-who-killed-jnu-student-ravi-teja-with-dumbbell-sent-to-14-day-judicial-custody-12534816",
+          "excerpt": "The magistrate allowed the Delhi Police's plea seeking 14 days' judicial custody of the accused.",
+          "published_at": "2026-12-31T11:25:01Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "celebrations-rings-in-2027-df183d63",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Celebrations Rings in 2027",
+        "split": "The Hindu reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on celebrations.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on rings.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on world.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "New Year celebrations LIVE: World rings in 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Global New Year Celebrations Kick Off As New Zealand Rings In 2027",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "New Year celebrations LIVE: World rings in 2027",
+          "url": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+          "excerpt": "While much of the world is still preparing for New Year’s Eve, Sydney rings in the New Year with fireworks and celebrations",
+          "published_at": "2026-12-31T14:30:46Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Global New Year Celebrations Kick Off As New Zealand Rings In 2027",
+          "url": "https://www.ndtv.com/world-news/global-new-year-celebrations-kick-off-as-new-zealand-rings-in-2027-12534930",
+          "excerpt": "Auckland in New Zealand became the first major city in the world to welcome 2027",
+          "published_at": "2026-12-31T11:47:06Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    },
+    {
+      "slug": "avalanche-rescue-efforts-gurez-d8347734",
+      "edition": "2026-12-31-2005",
+      "analysis": {
+        "headline": "Avalanche Rescue Efforts Gurez",
+        "split": "Where The Hindu sees the human angle, Deccan Herald sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Shah is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Gurez avalanche: PM announces Rs 2 lakh ex gratia for victims’ families, Shah reviews rescue efforts",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T14:35:51Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "J&K avalanche LIVE: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+          "excerpt": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
+          "published_at": "2026-12-31T14:24:44Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Gurez avalanche: PM announces Rs 2 lakh ex gratia for victims’ families, Shah reviews rescue efforts",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanche-pm-announces-rs-2-lakh-ex-gratia-for-victims-families-shah-reviews-rescue-efforts-4273651",
+          "excerpt": "",
+          "published_at": "2026-12-31T14:21:53Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T14:35:51Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 16,
+    "sources_failed": [
+      {
+        "id": "newslaundry",
+        "name": "Newslaundry",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 355,
+    "articles_fresh": 332,
+    "clusters_found": 22,
+    "stories_published": 12,
+    "deterministic_stories": 12,
+    "cached_stories": 0,
+    "theme_slot": "night",
+    "theme_angle": "general",
+    "stories_cap": 12,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Newslaundry: ValueError: No entries found in feed"
+    ]
+  }
+}

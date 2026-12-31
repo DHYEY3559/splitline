@@ -17,6 +17,7 @@ from .analysis import (
     edition_theme,
     load_cache,
     save_cache,
+    theme_slot_for,
 )
 from .cluster import DEFAULT_THRESHOLD, build_clusters
 from .config import Settings
@@ -25,6 +26,12 @@ from .models import IST, Article, Edition, Story, iso_utc, parse_dt
 from .textutil import slugify
 
 MAX_FUTURE_SKEW = timedelta(hours=6)
+BIG_EDITION_STORIES = 20
+
+
+def story_cap_for(slot: str, configured: int) -> int:
+    """Afternoon/evening editions are the big ones: more stories than the base cap."""
+    return BIG_EDITION_STORIES if slot == "evening" else configured
 
 
 class PipelineError(RuntimeError):
@@ -144,7 +151,8 @@ def refresh(
         min_sources=settings.min_sources,
     )
     clusters_found = len(clusters)
-    clusters = clusters[: settings.max_stories_per_edition]
+    stories_cap = story_cap_for(theme_slot_for(now), settings.max_stories_per_edition)
+    clusters = clusters[:stories_cap]
     log(f"Clustered into {clusters_found} multi-outlet stories; publishing {len(clusters)}.")
 
     cache = load_cache(settings.cache_path)
@@ -204,6 +212,7 @@ def refresh(
         "cached_stories": cached,
         "theme_slot": theme_slot,
         "theme_angle": theme_angle,
+        "stories_cap": stories_cap,
         "version": ANALYSIS_VERSION,
         "warnings": warnings[:12],
     }

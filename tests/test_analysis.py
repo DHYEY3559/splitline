@@ -418,14 +418,16 @@ def test_framing_articles_prefers_non_wire_copy(make_article):
 
 def test_theme_slot_by_ist_hour():
     utc = timezone.utc
-    # 03:00Z = 08:30 IST (morning), 11:00Z = 16:30 IST (evening), 19:00Z = 00:30 IST (night)
-    assert theme_slot_for(datetime(2026, 12, 31, 3, 0, tzinfo=utc)) == "morning"
-    assert theme_slot_for(datetime(2026, 12, 31, 11, 0, tzinfo=utc)) == "evening"
-    assert theme_slot_for(datetime(2026, 12, 31, 19, 0, tzinfo=utc)) == "night"
-    # Boundaries: 05:00 IST -> morning, 12:00 IST -> evening, 20:00 IST -> night
-    assert theme_slot_for(datetime(2026, 12, 30, 23, 30, tzinfo=utc)) == "morning"
-    assert theme_slot_for(datetime(2026, 12, 31, 6, 30, tzinfo=utc)) == "evening"
+    # Drop slots: 00:30Z = 06:00 IST (morning), 05:30Z = 11:00 IST and
+    # 09:30Z = 15:00 IST (evening), 14:30Z = 20:00 IST (night).
+    assert theme_slot_for(datetime(2026, 12, 31, 0, 30, tzinfo=utc)) == "morning"
+    assert theme_slot_for(datetime(2026, 12, 31, 5, 30, tzinfo=utc)) == "evening"
+    assert theme_slot_for(datetime(2026, 12, 31, 9, 30, tzinfo=utc)) == "evening"
     assert theme_slot_for(datetime(2026, 12, 31, 14, 30, tzinfo=utc)) == "night"
+    # Boundaries: 06:00 IST -> morning, 11:00 IST -> evening, 20:00 IST -> night
+    assert theme_slot_for(datetime(2026, 12, 31, 0, 29, tzinfo=utc)) == "night"
+    assert theme_slot_for(datetime(2026, 12, 31, 5, 29, tzinfo=utc)) == "morning"
+    assert theme_slot_for(datetime(2026, 12, 31, 14, 29, tzinfo=utc)) == "evening"
 
 
 def test_edition_theme_picks_dominant_angle(make_article):

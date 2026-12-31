@@ -8,7 +8,7 @@ import pytest
 from splitline.config import Settings
 from splitline.feeds import FetchResult
 from splitline.models import Edition
-from splitline.pipeline import PipelineError, load_editions, refresh
+from splitline.pipeline import PipelineError, load_editions, refresh, story_cap_for
 
 NOW = datetime(2026, 12, 30, 12, 0, tzinfo=timezone.utc)
 SILENT = lambda _message: None  # noqa: E731
@@ -54,6 +54,7 @@ def test_refresh_saves_edition_and_renders(settings, make_article, monkeypatch):
     assert edition.run["deterministic_stories"] == 1
     assert edition.run["cached_stories"] == 0
     assert edition.run["theme_slot"] == "evening"  # NOW 12:00 UTC = 17:30 IST
+    assert edition.run["stories_cap"] == 20  # evening is the big edition
     assert edition.run["theme_angle"] in {"legal", "economic", "political", "policy", "community", "human", "general"}
 
     assert (settings.root / "public" / "index.html").is_file()
@@ -129,3 +130,10 @@ def test_refresh_drops_stale_articles(settings, make_article, monkeypatch):
     assert result.edition.run["articles_fetched"] == 2
     assert result.edition.run["articles_fresh"] == 1
     assert result.edition.stories == []
+
+
+def test_story_cap_for_big_evening_editions():
+    assert story_cap_for("evening", 12) == 20
+    assert story_cap_for("evening", 5) == 20
+    assert story_cap_for("morning", 12) == 12
+    assert story_cap_for("night", 12) == 12

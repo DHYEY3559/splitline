@@ -2,8 +2,9 @@ name: Refresh editions
 
 on:
   schedule:
-    # 03:00, 11:00 and 19:00 UTC = 08:30, 16:30 and 00:30 IST
-    - cron: "0 3,11,19 * * *"
+    # 00:30, 05:30, 09:30 and 14:30 UTC = 06:00, 11:00, 15:00 and 20:00 IST
+    # (morning drop, big afternoon/evening drop + 15:00 refresh, night drop)
+    - cron: "30 0,5,9,14 * * *"
   workflow_dispatch:
 
 permissions:
