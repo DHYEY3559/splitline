@@ -1,0 +1,1110 @@
+{
+  "id": "2026-12-31-1217",
+  "generated_at": "2026-12-31T06:47:11Z",
+  "generated_at_ist": "2026-12-31T12:17+05:30",
+  "stories": [
+    {
+      "slug": "jnu-murder-case-roommate-held-student-with-dumbbells-after-a03c2bd7",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "JNU Murder Case Roommate Held Student with Dumbbells after Frequent Fights",
+        "split": "Newslaundry leads with the story; The News Minute foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Jnu is covered by deccan-herald, hindustan-times, newslaundry, the-news-minute, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "newslaundry",
+              "the-news-minute",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Andhra is covered by hindustan-times, the-news-minute.",
+            "sources": [
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Police is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Pradesh is covered by hindustan-times, the-news-minute.",
+            "sources": [
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "newslaundry",
+            "label": "The Story",
+            "gist": "Newslaundry covers the event from its own angle.",
+            "quote": "‘Fights’ in hostel, then ‘hit by dumbbells’ early morning: Roommate held in JNU murder case",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Andhra Pradesh student found murdered in JNU hostel, 20-year-old roommate held",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "I spent so much money on him': What JNU student murder accused told cops",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "newslaundry",
+          "source_name": "Newslaundry",
+          "title": "‘Fights’ in hostel, then ‘hit by dumbbells’ early morning: Roommate held in JNU murder case",
+          "url": "https://www.newslaundry.com/2026/12/31/fights-in-hostel-then-hit-by-dumbbells-early-morning-roommate-held-in-jnu-murder-case",
+          "excerpt": "",
+          "published_at": "2026-12-31T05:37:02Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Andhra Pradesh student found murdered in JNU hostel, 20-year-old roommate held",
+          "url": "https://www.thenewsminute.com/andhra-pradesh/andhra-pradesh-student-found-murdered-in-jnu-hostel-20-year-old-roommate-held",
+          "excerpt": "",
+          "published_at": "2026-12-31T05:21:31Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "JNU student’s roommate says alleged mental harassment, frequent fights led to hostel murder: Police",
+          "url": "https://www.hindustantimes.com/india-news/jnu-student-s-roommate-says-alleged-mental-harassment-frequent-fights-led-to-hostel-murder-police-101798689682994.html",
+          "excerpt": "Ravi Teja, a third-year engineering student from Andhra Pradesh, was struck by his roommate, Amgothu Narendhar, with a dumbbell after a fight, police said.",
+          "published_at": "2026-12-31T04:30:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'I spent so much money on him': What JNU student murder accused told cops",
+          "url": "https://timesofindia.indiatimes.com/city/delhi/jnu-student-ravi-tejas-murder-i-spent-so-much-on-him-yet-he-mentally-harassed-and-assaulted-me-accused-tells-police/articleshow/137187329.cms",
+          "excerpt": "A JNU student was allegedly killed by his roommate during a fight in their hostel room. The accused told police he faced repeated assaults and harassment, despite spending money on Teja. Police said he struck Teja with dumbbells early December 30, then left and later alerted a friend. A student found Teja dead in Barak hostel after noticing blood, and police registered a murder case.",
+          "published_at": "2026-12-31T03:56:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "JNU murder case | Roommate held for killing BTech student with dumbbells after frequent fights",
+          "url": "https://www.deccanherald.com/india/jnu-murder-case-roommate-held-for-killing-btech-student-with-dumbbells-after-frequent-fights-4273086",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:23:45Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "delimitation-commission-retired-satish-chandra-sharma-cb5c2baa",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Delimitation Commission Retired Satish Chandra Sharma Appointed as Chairperson with CEC",
+        "split": "Where The Hindu BusinessLine sees the political angle, The News Minute sees the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Sharma is covered by businessline, deccan-herald, mint, the-news-minute.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Chandra is covered by businessline, mint, the-news-minute.",
+            "sources": [
+              "businessline",
+              "mint",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Justice is covered by businessline, mint, the-news-minute.",
+            "sources": [
+              "businessline",
+              "mint",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "Centre sets up two-year delimitation panel under retired Justice Satish Chandra Sharma",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Legal Angle",
+            "gist": "The News Minute foregrounds the legal and procedural angles.",
+            "quote": "Delimitation Commission: Justice Satish Chandra Sharma appointed chairperson amid propriety row",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Legal Angle",
+            "gist": "Mint foregrounds the legal and procedural angles.",
+            "quote": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Govt constitutes delimitation commission; retired SC judge Satish Chandra Sharma appointed as chairperson with CEC Gyanesh Kumar as member",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Centre sets up two-year delimitation panel under retired Justice Satish Chandra Sharma",
+          "url": "https://www.thehindubusinessline.com/news/national/centre-sets-up-two-year-delimitation-panel-under-retired-justice-satish-chandra-sharma/article71875368.ece",
+          "excerpt": "Chief Election Commissioner Gyanesh Kumar and State Election Commissioners will serve as ex officio members as the panel prepares to redraw Lok Sabha and Assembly constituencies across India.",
+          "published_at": "2026-12-31T05:21:43Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Delimitation Commission: Justice Satish Chandra Sharma appointed chairperson amid propriety row",
+          "url": "https://www.thenewsminute.com/news/delimitation-commission-justice-satish-chandra-sharma-appointed-chairperson-amid-propriety-row",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:52:59Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Delimitation Commission: CEC Gyanesh Kumar gets a role; who is chairperson Satish Chandra Sharma? Know all about members",
+          "url": "https://www.livemint.com/news/india/who-is-former-sc-judge-satish-chandra-sharma-meet-the-delimitation-commission-chairperson-and-its-members-11798683510624.html",
+          "excerpt": "The Centre appointed retired Supreme Court judge Justice Satish Chandra Sharma as the chairperson of the Delimitation Commission. Here's all you need to know about him.",
+          "published_at": "2026-12-31T03:10:46Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Govt constitutes delimitation commission; retired SC judge Satish Chandra Sharma appointed as chairperson with CEC Gyanesh Kumar as member",
+          "url": "https://www.deccanherald.com/india/govt-constitutes-delimitation-commission-retired-sc-judge-satish-chandra-sharma-appointed-as-chairperson-with-cec-gyanesh-kumar-as-member-4272913",
+          "excerpt": "",
+          "published_at": "2026-12-30T18:41:12Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "forms-delimitation-commission-judge-gyanesh-kumar-member-b7f2caad",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Forms Delimitation Commission Judge Gyanesh Kumar Member",
+        "split": "The Quint reads it as the legal angle. Scroll.in reads it as the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Court is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Legal Angle",
+            "gist": "The Quint foregrounds the legal and procedural angles.",
+            "quote": "Centre Forms Delimitation Commission Led By Retd SC Judge; Gyanesh Kumar Member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Legal Angle",
+            "gist": "Scroll.in foregrounds the legal and procedural angles.",
+            "quote": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Legal Angle",
+            "gist": "Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "thequint",
+          "source_name": "The Quint",
+          "title": "Centre Forms Delimitation Commission Led By Retd SC Judge; Gyanesh Kumar Member",
+          "url": "https://www.thequint.com/news/breaking-news/delimitation-commission-formed-justice-sharma-gyanesh-kumar",
+          "excerpt": "Centre forms Delimitation Commission led by ex-Supreme Court judge Satish Chandra Sharma, Gyanesh Kumar as member.",
+          "published_at": "2026-12-31T06:37:43Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+          "url": "https://scroll.in/latest/1098114/centre-sets-up-delimitation-commission-with-poll-chief-gyanesh-kumar-as-member",
+          "excerpt": "The panel will be headed by retired Supreme Court judge Satish Chandra Sharma.",
+          "published_at": "2026-12-31T02:54:20Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+          "url": "https://indianexpress.com/article/india/delimitation-commission-panel-satish-chandra-sharma-head-gyanesh-kumar-member-women-reservation-11027569/",
+          "excerpt": "",
+          "published_at": "2026-12-30T23:50:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "duty-mysuru-cop-suspended-for-singing-hanuman-song-2222301a",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Duty Mysuru Cop Suspended for Singing Hanuman Song",
+        "split": "NDTV leads with the economic angle; Times of India foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Mysuru is covered by hindustan-times, ndtv, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Shivakumar is covered by hindustan-times, ndtv, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "December is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Hanuman is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Was After Duty Hours\": Mysuru Cop Suspended For Singing Hanuman Song In Uniform",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "‘I felt hurt’: Mysuru cop suspended over Hanuman Jayanti reel breaks silence",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Economic Angle",
+            "gist": "Hindustan Times foregrounds the economic impact.",
+            "quote": "Karnataka cop suspended for recording video during Jayanti procession duty, not for singing devotional song: Mysuru police commissioner",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "\"Was After Duty Hours\": Mysuru Cop Suspended For Singing Hanuman Song In Uniform",
+          "url": "https://www.ndtv.com/india-news/was-after-duty-hours-mysuru-cop-suspended-for-singing-hanuman-song-in-uniform-12533588",
+          "excerpt": "Mysuru constable Shivakumar S suspended for singing while on bandobast duty",
+          "published_at": "2026-12-31T06:07:10Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "‘I felt hurt’: Mysuru cop suspended over Hanuman Jayanti reel breaks silence",
+          "url": "https://timesofindia.indiatimes.com/city/mysuru/i-felt-hurt-when-they-said-lapse-mysuru-cop-suspended-for-making-devotional-reel-during-hanuman-jayanti-procession-breaks-silence/articleshow/137189580.cms",
+          "excerpt": "Police suspended Mysuru head constable S. Shivakumar after a video showed him singing and filming reels during Hanuman Jayanti security duty. He said the decision hurt, noting he reported on December 26 with three colleagues and had served without lapses. The 52-year-old cited his sports medals. Suspended on December 29 pending inquiry, he faced a reminder from Commissioner N.",
+          "published_at": "2026-12-31T05:59:47Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Karnataka cop suspended for recording video during Jayanti procession duty, not for singing devotional song: Mysuru police commissioner",
+          "url": "https://www.hindustantimes.com/india-news/karnataka-cop-suspended-for-recording-video-during-jayanti-procession-duty-not-for-singing-devotional-song-mysuru-police-commissioner-101798684219335.html",
+          "excerpt": "Shivakumar, attached to the City Armed Reserve, was deployed near Dodda Gadiyara Circle on December 26 for Hanuma Jayanti security duty.",
+          "published_at": "2026-12-31T03:38:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "meghalaya-coal-blast-fifth-accused-arrested-detonators-89223c39",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Meghalaya Coal Blast Fifth Accused Arrested Detonators Seized",
+        "split": "Where Deccan Herald sees the story, The Hindu sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Fifth is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Meghalaya is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Meghalaya coal mine blast: Fifth accused arrested; 10,000 detonators seized",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Meghalaya coal mine blast: Fifth accused arrested, 10,000 detonators seized",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Fifth accused arrested in Meghalaya coal mine blast, 10,000 detonators seized",
+          "url": "https://www.newindianexpress.com/india/2026/Dec/31/fifth-accused-arrested-in-meghalaya-coal-mine-blast-10000-detonators-seized",
+          "excerpt": "",
+          "published_at": "2026-12-31T06:02:57Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": true,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Meghalaya coal mine blast: Fifth accused arrested; 10,000 detonators seized",
+          "url": "https://www.deccanherald.com/india/meghalaya/meghalaya-coal-mine-blast-fifth-accused-arrested-10000-detonators-seized-4273162",
+          "excerpt": "",
+          "published_at": "2026-12-31T06:01:40Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Meghalaya coal mine blast: Fifth accused arrested, 10,000 detonators seized",
+          "url": "https://www.thehindu.com/news/national/meghalaya/meghalaya-coal-mine-blast-fifth-accused-arrested-10000-detonators-seized/article71875479.ece",
+          "excerpt": "Police are investigating the source, intended use and possible links of the seized electric detonators with illegal mining activities in the district",
+          "published_at": "2026-12-31T05:57:36Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "sensex-stock-market-94b127bc",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Sensex Stock Market",
+        "split": "The Hindu BusinessLine leads with the economic angle; NDTV foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Market is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Nifty is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Sensex is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Share is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Sensex today | Stock Market Live: Sensex, Nifty trade volatile; Hindalco stock up 5%",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Stock Market LIVE Updates, Sensex Today: Sensex Opens Flat On Year's Final Trading Day, Asian Stocks Slip",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T05:33:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Sensex today | Stock Market Live: Sensex down 46 points, Nifty slips 11 points in midday trade",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-31-december-2026/article71872574.ece",
+          "excerpt": "Sensex, Nifty, Share Prices Live: Indian markets start last session of 2026 on a subdued note",
+          "published_at": "2026-12-31T06:44:31Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat On Year's Final Trading Day, Asian Stocks Slip",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-31-december-oil-price-12533030",
+          "excerpt": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+          "published_at": "2026-12-31T05:39:42Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "drought-relief-moratorium-loans-tamil-nadu-ed562da2",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Drought Relief Moratorium Loans Tamil Nadu",
+        "split": "Where The New Indian Express sees the human angle, The Hindu sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Nadu is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Tamil is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Drought relief: 12-month moratorium on farm loans across Tamil Nadu",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Economic Angle",
+            "gist": "The Hindu foregrounds the economic impact.",
+            "quote": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Drought relief: 12-month moratorium on farm loans across Tamil Nadu",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/31/drought-relief-12-month-moratorium-on-farm-loans-across-tamil-nadu",
+          "excerpt": "",
+          "published_at": "2026-12-31T06:42:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-drought-relief-package-farmers-to-get-12-month-moratorium-on-agricultural-loan-repayment/article71875420.ece",
+          "excerpt": "The repayment period for eligible agricultural loans will also be extended based on the severity of drought in the respective districts, with five years for severely affected districts and three years for moderately affected districts.",
+          "published_at": "2026-12-31T06:40:22Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "sabarimala-pilgrim-dies-of-cardiac-arrest-e8512659",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Sabarimala Pilgrim Dies of Cardiac Arrest",
+        "split": "The Hindu reads it as the story. Deccan Herald reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Sabarimala is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sabarimala pilgrim dies of cardiac arrest",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
+          "url": "https://www.thehindu.com/news/national/kerala/sabarimala-witnesses-heavy-rush-as-makaravilakku-season-begins-pilgrim-dies-of-cardiac-arrest/article71875617.ece",
+          "excerpt": "Heavy crowds and long queues were seen at Pampa as authorities made arrangements to avoid overcrowding and difficulties for devotees. About 86,000 devotees had registered slots through online booking for darshan on December 31",
+          "published_at": "2026-12-31T06:39:39Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Sabarimala pilgrim dies of cardiac arrest",
+          "url": "https://www.deccanherald.com/india/keralam/sabarimala-pilgrim-dies-of-cardiac-arrest-4273135",
+          "excerpt": "",
+          "published_at": "2026-12-31T05:06:30Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "fishermen-from-rameswaram-arrested-by-sri-lankan-navy-11f5703e",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Fishermen from Rameswaram Arrested by Sri Lankan Navy",
+        "split": "The Hindu reads it as the story. The New Indian Express reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Navy is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Rameswaram is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sri is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "16 Rameswaram fishermen arrested by Sri Lankan Navy; two boats seized",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/16-indian-fishermen-from-rameswaram-arrested-by-sri-lankan-navy/article71875315.ece",
+          "excerpt": "The apprehended fishermen were said to be fishing near Neduntheevu islet. After preliminary inquiries, they were taken to the Kankesanthurai Naval Port along with their two vessels.",
+          "published_at": "2026-12-31T06:38:48Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "16 Rameswaram fishermen arrested by Sri Lankan Navy; two boats seized",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/31/16-rameswaram-fishermen-arrested-by-sri-lankan-navy-two-boats-seized",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:57:21Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "kane-williamson-zealand-04516c77",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Kane Williamson Zealand",
+        "split": "The New Indian Express highlights the story. Times of India leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Kane is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Williamson is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Zealand is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "New Zealand great Kane Williamson knighted for services to cricket",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Sir Kane Williamson: Former New Zealand captain receives knighthood",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "New Zealand great Kane Williamson knighted for services to cricket",
+          "url": "https://www.newindianexpress.com/sport/cricket/2026/Dec/31/new-zealand-great-kane-williamson-knighted-for-services-to-cricket-2",
+          "excerpt": "",
+          "published_at": "2026-12-31T06:36:18Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Sir Kane Williamson: Former New Zealand captain receives knighthood",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/sir-kane-williamson-former-new-zealand-captain-receives-knighthood/articleshow/137187696.cms",
+          "excerpt": "Former New Zealand captain Kane Williamson has received one of the country's highest honours for his contribution to cricket. He has been knighted in the New Year's Honours List and will now be known as Sir Kane Williamson. The 36-year-old announced his retirement from international cricket earlier this year, bringing the curtain down on a 16-year career. He is regarded as one of the finest batters of his generation.",
+          "published_at": "2026-12-31T04:13:57Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "diplomacy-weathered-turbulent-2026-10c8f102",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Diplomacy Weathered Turbulent 2026",
+        "split": "The Hindu BusinessLine leads with the political angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on diplomacy.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on turbulent.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on weathered.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "India’s diplomacy weathered a turbulent 2026",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India's diplomacy weathered a turbulent 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "India’s diplomacy weathered a turbulent 2026",
+          "url": "https://www.thehindubusinessline.com/news/indias-diplomacy-weathered-a-turbulent-2026/article71875335.ece",
+          "excerpt": "Prime Minister Narendra Modi largely led India’s diplomatic outreach",
+          "published_at": "2026-12-31T06:28:02Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "India's diplomacy weathered a turbulent 2026",
+          "url": "https://economictimes.indiatimes.com/news/india/indias-diplomacy-weathered-a-turbulent-2026/articleshow/137188314.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T04:46:20Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    },
+    {
+      "slug": "trump-orders-money-transfers-to-somalia-fa9b257e",
+      "edition": "2026-12-31-1217",
+      "analysis": {
+        "headline": "Trump Orders Money Transfers to Somalia",
+        "split": "The Hindu BusinessLine leads with the community angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Somalia is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Community Angle",
+            "gist": "The Hindu BusinessLine foregrounds how the event affects communities.",
+            "quote": "Trump signs order to end money transfers to Somalia from US",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Trump orders halt to US money transfers to Somalia",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Trump signs order to end money transfers to Somalia from US",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-signs-order-to-end-money-transfers-to-somalia-from-us/article71875355.ece",
+          "excerpt": "Trump used isolated cases to portray community as threat, rights groups say; Money transfers to Somalia routinely helped extremists, Trump said without evidence",
+          "published_at": "2026-12-31T06:27:57Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Trump orders halt to US money transfers to Somalia",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-order-bans-money-transfers-from-us-to-somalia/articleshow/137187156.cms",
+          "excerpt": "",
+          "published_at": "2026-12-31T03:38:46Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2026-12-31T06:47:11Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 17,
+    "sources_failed": [],
+    "articles_fetched": 358,
+    "articles_fresh": 343,
+    "clusters_found": 28,
+    "stories_published": 12,
+    "deterministic_stories": 11,
+    "cached_stories": 1,
+    "version": "splitline-deterministic-v1",
+    "warnings": []
+  }
+}

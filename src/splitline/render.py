@@ -465,6 +465,14 @@ def render_site(settings: Settings, editions: list[Edition], *, now: datetime | 
     renderer = SiteRenderer(settings, editions, now=now)
     renderer.render_all(tmp_root)
 
+    # Copy any root-level extras (e.g. search-engine verification files)
+    # from <root>/extras/ so they survive every rebuild.
+    extras_dir = settings.root / "extras"
+    if extras_dir.is_dir():
+        for extra in sorted(extras_dir.iterdir()):
+            if extra.is_file():
+                shutil.copy2(extra, tmp_root / extra.name)
+
     public_dir = settings.public_dir
     if public_dir.exists():
         shutil.rmtree(public_dir)

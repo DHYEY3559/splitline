@@ -2,10 +2,10 @@
   "version": 1,
   "entries": {
     "d470624b623fcdb2aa448a38": {
-      "created_at": "2026-12-31T06:32:57Z",
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
         "headline": "JNU Murder Case Roommate Held Student with Dumbbells after Frequent Fights",
-        "split": "Newslaundry puts the story first; The News Minute puts the story first.",
+        "split": "Newslaundry leads with the story; The News Minute foregrounds the story. One story, two emphases.",
         "shared_facts": [
           {
             "fact": "Jnu is covered by deccan-herald, hindustan-times, newslaundry, the-news-minute, times-of-india.",
@@ -72,32 +72,22 @@
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
-    "22a92fca9b284378797de535": {
-      "created_at": "2026-12-31T06:32:57Z",
+    "448231e65e0752fa5c6eac6b": {
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
-        "headline": "Delimitation Commission Satish Chandra Sharma Chairperson Gyanesh Kumar as Member",
-        "split": "The Hindu BusinessLine highlights the political angle. The News Minute leads with the legal angle.",
+        "headline": "Delimitation Commission Retired Satish Chandra Sharma Appointed as Chairperson with CEC",
+        "split": "Where The Hindu BusinessLine sees the political angle, The News Minute sees the legal angle.",
         "shared_facts": [
           {
-            "fact": "Sharma is covered by businessline, deccan-herald, mint, scroll, the-news-minute.",
+            "fact": "Sharma is covered by businessline, deccan-herald, mint, the-news-minute.",
             "sources": [
               "businessline",
               "deccan-herald",
               "mint",
-              "scroll",
               "the-news-minute"
-            ]
-          },
-          {
-            "fact": "Kumar is covered by businessline, deccan-herald, mint, scroll.",
-            "sources": [
-              "businessline",
-              "deccan-herald",
-              "mint",
-              "scroll"
             ]
           },
           {
@@ -109,11 +99,19 @@
             ]
           },
           {
-            "fact": "Commission is covered by mint, scroll, the-news-minute.",
+            "fact": "Justice is covered by businessline, mint, the-news-minute.",
             "sources": [
+              "businessline",
               "mint",
-              "scroll",
               "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
             ]
           }
         ],
@@ -140,21 +138,89 @@
             "quote_from": "headline"
           },
           {
-            "source_id": "scroll",
-            "label": "The Legal Angle",
-            "gist": "Scroll.in foregrounds the legal and procedural angles.",
-            "quote": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Govt constitutes delimitation commission; retired SC judge Satish Chandra Sharma appointed as chairperson with CEC Gyanesh Kumar as member",
             "quote_from": "headline"
           }
         ],
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
+      }
+    },
+    "a20d6f17b2391b6b3596e80f": {
+      "created_at": "2026-12-31T06:47:11Z",
+      "analysis": {
+        "headline": "Forms Delimitation Commission Judge Gyanesh Kumar Member",
+        "split": "The Quint reads it as the legal angle. Scroll.in reads it as the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Court is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by indian-express, scroll, thequint.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Legal Angle",
+            "gist": "The Quint foregrounds the legal and procedural angles.",
+            "quote": "Centre Forms Delimitation Commission Led By Retd SC Judge; Gyanesh Kumar Member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Legal Angle",
+            "gist": "Scroll.in foregrounds the legal and procedural angles.",
+            "quote": "Centre sets up Delimitation Commission with poll chief Gyanesh Kumar as member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Legal Angle",
+            "gist": "Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Government forms Delimitation Commission: Retired Supreme Court judge to head, CEC Gyanesh Kumar member",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
     "ef176a809d6fc28399ae8fae": {
-      "created_at": "2026-12-31T06:32:57Z",
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
         "headline": "Duty Mysuru Cop Suspended for Singing Hanuman Song",
         "split": "NDTV leads with the economic angle; Times of India foregrounds the economic angle. One story, two emphases.",
@@ -216,14 +282,14 @@
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
     "d8e70c5e2a2ff9802b2e2ae0": {
-      "created_at": "2026-12-31T06:32:57Z",
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
         "headline": "Meghalaya Coal Blast Fifth Accused Arrested Detonators Seized",
-        "split": "Deccan Herald leads with the story; The Hindu foregrounds the story. One story, two emphases.",
+        "split": "Where Deccan Herald sees the story, The Hindu sees the story.",
         "shared_facts": [
           {
             "fact": "Fifth is covered by deccan-herald, new-indian-express, the-hindu.",
@@ -261,138 +327,60 @@
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
-    "27590e1270d0b636122415ea": {
-      "created_at": "2026-12-31T06:32:57Z",
+    "db7b95b7bf568611ae3e1141": {
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
-        "headline": "Thane Police Sena UBT Leader Niece to Hospital",
-        "split": "Hindustan Times puts the political angle first; The Hindu puts the human angle first.",
+        "headline": "Drought Relief Moratorium Loans Tamil Nadu",
+        "split": "Where The New Indian Express sees the human angle, The Hindu sees the economic angle.",
         "shared_facts": [
           {
-            "fact": "Purnekar is covered by hindustan-times, the-hindu.",
+            "fact": "Nadu is covered by new-indian-express, the-hindu.",
             "sources": [
-              "hindustan-times",
+              "new-indian-express",
               "the-hindu"
             ]
           },
           {
-            "fact": "Sena is covered by hindustan-times, the-hindu.",
+            "fact": "Tamil is covered by new-indian-express, the-hindu.",
             "sources": [
-              "hindustan-times",
-              "the-hindu"
-            ]
-          },
-          {
-            "fact": "Thane is covered by hindustan-times, the-hindu.",
-            "sources": [
-              "hindustan-times",
-              "the-hindu"
-            ]
-          },
-          {
-            "fact": "Ubt is covered by hindustan-times, the-hindu.",
-            "sources": [
-              "hindustan-times",
+              "new-indian-express",
               "the-hindu"
             ]
           }
         ],
         "panels": [
-          {
-            "source_id": "hindustan-times",
-            "label": "The Political Angle",
-            "gist": "Hindustan Times foregrounds the political dimensions.",
-            "quote": "Thane police detain slain Shiv Sena UBT leaders' niece on hunger strike, admit her to a hospital in Mumbai",
-            "quote_from": "headline"
-          },
-          {
-            "source_id": "the-hindu",
-            "label": "The Human Angle",
-            "gist": "The Hindu foregrounds the human impact.",
-            "quote": "Thane police shift murdered Sena (UBT) leader’s niece to hospital on 10th day of her fast",
-            "quote_from": "headline"
-          }
-        ],
-        "method": "deterministic",
-        "model": "",
-        "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
-      }
-    },
-    "a6e66e48505004344ecac6fd": {
-      "created_at": "2026-12-31T06:32:57Z",
-      "analysis": {
-        "headline": "SMBC YES Bank",
-        "split": "The Hindu BusinessLine reads it as the economic angle. The New Indian Express reads it as the economic angle.",
-        "shared_facts": [
-          {
-            "fact": "Bank is covered by businessline, new-indian-express.",
-            "sources": [
-              "businessline",
-              "new-indian-express"
-            ]
-          },
-          {
-            "fact": "Smbc is covered by businessline, new-indian-express.",
-            "sources": [
-              "businessline",
-              "new-indian-express"
-            ]
-          },
-          {
-            "fact": "Yes is covered by businessline, new-indian-express.",
-            "sources": [
-              "businessline",
-              "new-indian-express"
-            ]
-          }
-        ],
-        "panels": [
-          {
-            "source_id": "businessline",
-            "label": "The Economic Angle",
-            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
-            "quote": "YES Bank shares drop over 8% as investors book profits after SMBC deal",
-            "quote_from": "headline"
-          },
           {
             "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Drought relief: 12-month moratorium on farm loans across Tamil Nadu",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
             "label": "The Economic Angle",
-            "gist": "The New Indian Express foregrounds the economic impact.",
-            "quote": "Japanese lender SMBC to take 62% in Yes Bank",
+            "gist": "The Hindu foregrounds the economic impact.",
+            "quote": "Tamil Nadu drought relief package: Farmers to get 12-month moratorium on agricultural loan repayment",
             "quote_from": "headline"
           }
         ],
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
-    "901b7d4494fb625659cb64a3": {
-      "created_at": "2026-12-31T06:32:57Z",
+    "4fd39929a1875b6241a438c9": {
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
-        "headline": "Choppers Rescue Civilians in Avalanche Hit Kashmir Ladakh",
-        "split": "The Hindu leads with the human angle; Deccan Herald foregrounds the human angle. One story, two emphases.",
+        "headline": "Sabarimala Pilgrim Dies of Cardiac Arrest",
+        "split": "The Hindu reads it as the story. Deccan Herald reads it as the story.",
         "shared_facts": [
           {
-            "fact": "Force is covered by deccan-herald, the-hindu.",
-            "sources": [
-              "deccan-herald",
-              "the-hindu"
-            ]
-          },
-          {
-            "fact": "Kashmir is covered by deccan-herald, the-hindu.",
-            "sources": [
-              "deccan-herald",
-              "the-hindu"
-            ]
-          },
-          {
-            "fact": "Ladakh is covered by deccan-herald, the-hindu.",
+            "fact": "Sabarimala is covered by deccan-herald, the-hindu.",
             "sources": [
               "deccan-herald",
               "the-hindu"
@@ -402,40 +390,183 @@
         "panels": [
           {
             "source_id": "the-hindu",
-            "label": "The Human Angle",
-            "gist": "The Hindu foregrounds the human impact.",
-            "quote": "IAF choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Sabarimala witnesses heavy rush as Makaravilakku season begins; pilgrim dies of cardiac arrest",
             "quote_from": "headline"
           },
           {
             "source_id": "deccan-herald",
-            "label": "The Human Angle",
-            "gist": "Deccan Herald foregrounds the human impact.",
-            "quote": "Indian Air Force choppers rescue 195 civilians in avalanche-hit Kashmir, Ladakh",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sabarimala pilgrim dies of cardiac arrest",
             "quote_from": "headline"
           }
         ],
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
-    "a8b263ed1b72738d83534b53": {
-      "created_at": "2026-12-31T06:32:57Z",
+    "4319f940389f8cc30bd60211": {
+      "created_at": "2026-12-31T06:47:11Z",
       "analysis": {
-        "headline": "Copper Trump Tariffs",
-        "split": "The Hindu BusinessLine puts the story first; The Economic Times puts the economic angle first.",
+        "headline": "Fishermen from Rameswaram Arrested by Sri Lankan Navy",
+        "split": "The Hindu reads it as the story. The New Indian Express reads it as the story.",
         "shared_facts": [
           {
-            "fact": "Copper is covered by businessline, economic-times.",
+            "fact": "Navy is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Rameswaram is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sri is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "16 Indian fishermen from Rameswaram arrested by Sri Lankan Navy",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "16 Rameswaram fishermen arrested by Sri Lankan Navy; two boats seized",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      }
+    },
+    "f207c237407f11cd7f02ccea": {
+      "created_at": "2026-12-31T06:47:11Z",
+      "analysis": {
+        "headline": "Kane Williamson Zealand",
+        "split": "The New Indian Express highlights the story. Times of India leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Kane is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Williamson is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Zealand is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "New Zealand great Kane Williamson knighted for services to cricket",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Sir Kane Williamson: Former New Zealand captain receives knighthood",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      }
+    },
+    "baa20047d7466537d801b191": {
+      "created_at": "2026-12-31T06:47:11Z",
+      "analysis": {
+        "headline": "Diplomacy Weathered Turbulent 2026",
+        "split": "The Hindu BusinessLine leads with the political angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on diplomacy.",
             "sources": [
               "businessline",
               "economic-times"
             ]
           },
           {
-            "fact": "January is covered by businessline, economic-times.",
+            "fact": "Multiple outlets report on turbulent.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on weathered.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "India’s diplomacy weathered a turbulent 2026",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India's diplomacy weathered a turbulent 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2026-12-31T06:47:11Z"
+      }
+    },
+    "c9840897a0aff775bf4507fc": {
+      "created_at": "2026-12-31T06:47:11Z",
+      "analysis": {
+        "headline": "Trump Orders Money Transfers to Somalia",
+        "split": "The Hindu BusinessLine leads with the community angle; The Economic Times foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Somalia is covered by businessline, economic-times.",
             "sources": [
               "businessline",
               "economic-times"
@@ -447,78 +578,28 @@
               "businessline",
               "economic-times"
             ]
-          },
-          {
-            "fact": "Wednesday is covered by businessline, economic-times.",
-            "sources": [
-              "businessline",
-              "economic-times"
-            ]
           }
         ],
         "panels": [
           {
             "source_id": "businessline",
-            "label": "The Story",
-            "gist": "The Hindu BusinessLine covers the event from its own angle.",
-            "quote": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
-            "quote_from": "headline"
-          },
-          {
-            "source_id": "economic-times",
-            "label": "The Economic Angle",
-            "gist": "The Economic Times foregrounds the economic impact.",
-            "quote": "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper imports",
-            "quote_from": "headline"
-          }
-        ],
-        "method": "deterministic",
-        "model": "",
-        "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
-      }
-    },
-    "16734d921f53a9abd1672da1": {
-      "created_at": "2026-12-31T06:32:57Z",
-      "analysis": {
-        "headline": "Trump Chinese Roads",
-        "split": "Times of India reads it as the legal angle. The Economic Times reads it as the story.",
-        "shared_facts": [
-          {
-            "fact": "Chinese is covered by economic-times, times-of-india.",
-            "sources": [
-              "economic-times",
-              "times-of-india"
-            ]
-          },
-          {
-            "fact": "Trump is covered by economic-times, times-of-india.",
-            "sources": [
-              "economic-times",
-              "times-of-india"
-            ]
-          }
-        ],
-        "panels": [
-          {
-            "source_id": "times-of-india",
-            "label": "The Legal Angle",
-            "gist": "Times of India foregrounds the legal and procedural angles.",
-            "quote": "Trump signs law to keep Chinese cars off US roads for at least 15 years",
+            "label": "The Community Angle",
+            "gist": "The Hindu BusinessLine foregrounds how the event affects communities.",
+            "quote": "Trump signs order to end money transfers to Somalia from US",
             "quote_from": "headline"
           },
           {
             "source_id": "economic-times",
             "label": "The Story",
             "gist": "The Economic Times covers the event from its own angle.",
-            "quote": "Trump keeps Chinese wheels off American roads",
+            "quote": "Trump orders halt to US money transfers to Somalia",
             "quote_from": "headline"
           }
         ],
         "method": "deterministic",
         "model": "",
         "prompt_version": "splitline-deterministic-v1",
-        "generated_at": "2026-12-31T06:32:57Z"
+        "generated_at": "2026-12-31T06:47:11Z"
       }
     },
     "83fa525cfe871df479b4c90c": {
