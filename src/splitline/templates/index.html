@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import splitbar, panel_card, headline_card, split_card %}
+{% from "_macros.html" import splitbar, split_card %}
 
 {% block content %}
 {% if lead %}
@@ -38,56 +38,6 @@
     <p class="rail__note">Each colour is one outlet. Faded bars carry syndicated copy.</p>
   </aside>
 </article>
-
-{% if lead.is_ai %}
-<section class="section" aria-labelledby="lead-split-heading">
-  <div class="section__head">
-    <h2 id="lead-split-heading">Where they split</h2>
-    <p class="section__note">How the lead story is framed across today's outlets. Every quote is checked word-for-word against the outlet's RSS text.</p>
-  </div>
-  <div class="panel-grid panel-grid--lead">
-    {% for panel in lead.panels %}
-    {{ panel_card(panel, now, loop.index) }}
-    {% endfor %}
-  </div>
-</section>
-{% if lead.facts %}
-<section class="section" aria-labelledby="lead-facts-heading">
-  <div class="section__head">
-    <h2 id="lead-facts-heading">What they agree on</h2>
-    <p class="section__note">Ground shared by at least two outlets in the lead story.</p>
-  </div>
-  <ol class="facts facts--compact">
-    {% for f in lead.facts %}
-    <li class="fact">
-      <p class="fact__text">{{ f.fact }}</p>
-      <p class="fact__cites">
-        {% for c in f.citations %}
-        {% if c.article %}
-        <a class="chip" href="{{ c.article.url }}" target="_blank" rel="noopener noreferrer nofollow"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}<span aria-hidden="true">↗</span></a>
-        {% else %}
-        <span class="chip"><span class="mark mark--sm {{ c.source.mark_class }}">{{ c.source.short }}</span>{{ c.source.name }}</span>
-        {% endif %}
-        {% endfor %}
-      </p>
-    </li>
-    {% endfor %}
-  </ol>
-</section>
-{% endif %}
-{% else %}
-<section class="section" aria-labelledby="lead-headlines-heading">
-  <div class="section__head">
-    <h2 id="lead-headlines-heading">Their headlines, side by side</h2>
-    <p class="section__note">No AI framing analysis is attached to the lead story yet. These are the outlets' original RSS headlines and excerpts.</p>
-  </div>
-  <div class="headline-grid">
-    {% for a in lead.articles %}
-    {{ headline_card(a, now) }}
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
 
 {% if more %}
 <section class="section" aria-labelledby="more-heading">

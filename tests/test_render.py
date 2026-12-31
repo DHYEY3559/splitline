@@ -107,7 +107,7 @@ def test_render_site_creates_pages_assets_and_machine_files(project, make_articl
     assert {path.relative_to(public).as_posix() for path in written} == expected
 
 
-def test_home_page_shows_lead_analysis_facts_and_more_stories(project, make_article):
+def test_home_page_teases_lead_then_lists_more_splits(project, make_article):
     settings = Settings.load(root=project)
     render_site(settings, [build_edition(make_article)], now=NOW)
     html = read(settings, "index.html")
@@ -115,12 +115,14 @@ def test_home_page_shows_lead_analysis_facts_and_more_stories(project, make_arti
     # Edition generated 12:00 UTC = 17:30 IST, no stored theme -> evening/general fallback.
     assert '<body class="slot-evening angle-general">' in html
     assert "Tamil Nadu Moves" in html
-    assert "Where they split" in html
-    assert "Community" in html and "Legal" in html
-    assert "scrapping quota for Christian communities" in html
-    assert "What they agree on" in html
-    assert "Tamil Nadu" in html and ("indian-express" in html or "the-hindu" in html)
+    # The lead comparison lives only on its story page — not duplicated here.
+    assert "Where they split" not in html
+    assert "What they agree on" not in html
+    assert "scrapping quota for Christian communities" not in html
+    assert "Tamil Nadu" in html and "The Hindu" in html and "Indian Express" in html
+    # "More splits today" sits immediately after the lead story block.
     assert "More splits today" in html
+    assert html.index("More splits today") > html.index("See how")
     assert f'href="./stories/{EXTRACTIVE_SLUG}/"' in html
     assert "headlines only" in html
 
