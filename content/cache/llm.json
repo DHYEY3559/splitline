@@ -1,6 +1,299 @@
 {
   "version": 1,
   "entries": {
+    "ff037c3170987a03681e7377": {
+      "created_at": "2027-01-01T07:26:08Z",
+      "analysis": {
+        "headline": "Gurez Avalanche Heavy Snowfall Hampering Rescue Efforts CM",
+        "split": "The Hindu BusinessLine highlights the human angle. The Hindu leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Abdullah is covered by businessline, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by businessline, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Heavy is covered by businessline, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "J-K is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J-K CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Heavy snowfall hampering rescue efforts in Gurez, says J-K CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:26:08Z"
+      }
+    },
+    "c1df07a0311f1c675a5fa8d0": {
+      "created_at": "2027-01-01T07:26:08Z",
+      "analysis": {
+        "headline": "BJP Leader Falls to Death from Ninth Floor of Commercial Gujarat Rajkot",
+        "split": "Where The New Indian Express sees the political angle, Hindustan Times sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Bjp is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Gujarat'S is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Rajkot is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "BJP leader falls to death from ninth floor in Gujarat's Rajkot",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:26:08Z"
+      }
+    },
+    "32d5b004bff33c2cde820f4a": {
+      "created_at": "2027-01-01T07:26:08Z",
+      "analysis": {
+        "headline": "Beijing Vows Countermeasures Bans Chinese Cars",
+        "split": "NDTV highlights the story. Times of India leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Beijing is covered by ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Chinese is covered by ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Beijing Vows \"Countermeasures\" After Trump Bans Chinese Cars For 15 Years",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Beijing warns of counter-steps after US bans Chinese cars",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:26:08Z"
+      }
+    },
+    "be311a25a9b298ea240f8baf": {
+      "created_at": "2027-01-01T07:26:08Z",
+      "analysis": {
+        "headline": "UPI Transactions Hit Record Lakh Crore in Dec",
+        "split": "Times of India highlights the economic angle. The Hindu BusinessLine leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Dec is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "December is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "October is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Upi is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "UPI transactions hit record Rs 32.4 lakh crore in Dec as year-end spending picks up",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "UPI transactions hit record high of ₹32.4 lakh crore in Dec",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:26:08Z"
+      }
+    },
+    "f50c65f33c95fa2fca8b6bca": {
+      "created_at": "2027-01-01T07:26:08Z",
+      "analysis": {
+        "headline": "Starc Hints Retirement Test",
+        "split": "The New Indian Express puts the story first; Times of India puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Cup is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Odi is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Starc is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Test is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Starc hints at ODI retirement after World Cup, keen to extend Test career",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Starc gives injury update ahead of fourth Test, hints at white-ball retirement",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:26:08Z"
+      }
+    },
     "1b33c9d932610c86b76b2455": {
       "created_at": "2027-01-01T07:06:06Z",
       "analysis": {
