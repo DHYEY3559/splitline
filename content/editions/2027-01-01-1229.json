@@ -1,0 +1,1803 @@
+{
+  "id": "2027-01-01-1229",
+  "generated_at": "2027-01-01T06:59:47Z",
+  "generated_at_ist": "2027-01-01T12:29+05:30",
+  "stories": [
+    {
+      "slug": "army-teams-reach-avalanche-hit-gurez-village-in-jammu-6de40959",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Army Teams Reach Avalanche Hit Gurez Village in Jammu Missing",
+        "split": "The Hindu reads it as the story. The Quint reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, economic-times, hindustan-times, new-indian-express, the-hindu, thequint, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu",
+              "thequint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Army is covered by deccan-herald, hindustan-times, new-indian-express, the-hindu, thequint, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu",
+              "thequint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "J&K is covered by ndtv, new-indian-express, the-hindu.",
+            "sources": [
+              "ndtv",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Avalanche is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "thequint",
+            "label": "The Human Angle",
+            "gist": "The Quint foregrounds the human impact.",
+            "quote": "31 Dead, 25 Missing in Gurez Avalanche; Army Teams Battle Challenges in Rescue",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Army teams rescue 107 avalanche hit Gurez in J&K; death toll reaches 30 as 26 still missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+          "excerpt": "At least 26 others are reported missing; avalanche warnings have been issued for 12 J&K districts",
+          "published_at": "2027-01-01T06:52:50Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "thequint",
+          "source_name": "The Quint",
+          "title": "31 Dead, 25 Missing in Gurez Avalanche; Army Teams Battle Challenges in Rescue",
+          "url": "https://www.thequint.com/news/breaking-news/gurez-avalanche-rescue-operations-continue-amid-missing",
+          "excerpt": "Eight Army teams reach avalanche-hit Gurez village after a 10-hour trek to aid rescue efforts.",
+          "published_at": "2027-01-01T06:51:14Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Army teams rescue 107 avalanche hit Gurez in J&K; death toll reaches 30 as 26 still missing",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/army-teams-rescue-107-avalanche-hit-gurez-in-jk-death-toll-reaches-30-as-26-still-missing",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:02:21Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+          "url": "https://www.hindustantimes.com/india-news/gurez-avalanche-army-teams-air-force-choppers-join-rescue-efforts-30-bodies-recovered-26-missing-101798781746552.html",
+          "excerpt": "Based on an initial assessment, the Indian Army said 163 people were in the area, out of whom 107 have been rescued.",
+          "published_at": "2027-01-01T05:55:36Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Watch: Army launches massive search & rescue op in avalanche-hit Gurez",
+          "url": "https://timesofindia.indiatimes.com/india/iaf-mobilises-helicopters-across-avalanche-hit-kashmir-and-ladakh-as-gurez-toll-mounts-videos/articleshow/137216781.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:52:04Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Gurez avalanche: 107 rescued, 30 dead",
+          "url": "https://economictimes.indiatimes.com/news/india/gurez-avalanche-rescue-107-rescued-30-bodies-recovered-and-26-missing-as-army-and-iaf-continue-operations/articleshow/137216461.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:31:23Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Eight Army teams reach avalanche-hit Gurez village in Jammu and Kashmir after 10-hour trek; death toll 31, 25 missing",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/eight-army-teams-reach-avalanche-hit-gurez-village-in-jammu-and-kashmir-after-10-hour-trek-death-toll-31-25-missing-4274101",
+          "excerpt": "",
+          "published_at": "2027-01-01T04:52:37Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: 30 Dead, 26 Missing, 107 Rescued From Avalanche-Hit J&K Village",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates",
+          "published_at": "2027-01-01T04:35:55Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "tamil-nadu-cm-seeks-crore-in-advance-aid-to-tackle-drought-a7bfc38e",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Tamil Nadu CM Seeks Crore in Advance Aid to Tackle Drought",
+        "split": "Deccan Herald highlights the human angle. The Hindu BusinessLine leads with the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Tamil is covered by deccan-herald, hindustan-times, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Vijay is covered by businessline, hindustan-times, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Chief is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Inter-Ministerial is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Tamil Nadu CM seeks over Rs 8,000 crore in advance central aid to tackle drought in all 38 districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "TN CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "CM Joseph Vijay seeks over Rs 8,000 crore in Central aid to tackle drought across Tamil Nadu",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Tamil Nadu CM seeks over Rs 8,000 crore in advance central aid to tackle drought in all 38 districts",
+          "url": "https://www.deccanherald.com/india/tamil-nadu/tamil-nadu-cm-seeks-over-rs-8000-crore-in-advance-central-aid-to-tackle-drought-in-all-38-districts-4274151",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:36:38Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "TN CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+          "url": "https://www.thehindubusinessline.com/news/national/tn-cm-seeks-over-8000-crore-advance-central-aid-to-tackle-drought-in-all-38-districts/article71879218.ece",
+          "excerpt": "In a letter addressed to Prime Minister Narendra Modi, Vijay seeks the initial advance to address the severe drought, including drinking water shortages, crop losses, and the impact on rural livelihoods in the state",
+          "published_at": "2027-01-01T06:18:28Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "CM Joseph Vijay seeks over Rs 8,000 crore in Central aid to tackle drought across Tamil Nadu",
+          "url": "https://www.newindianexpress.com/states/tamil-nadu/2027/Jan/01/cm-joseph-vijay-seeks-over-rs-8000-crore-in-central-aid-to-tackle-drought-across-tamil-nadu",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:01:11Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece",
+          "excerpt": "The Chief Minister also sought the immediate deputation of an Inter-Ministerial Central Team to Tamil Nadu to assess the impact and severity of the drought",
+          "published_at": "2027-01-01T05:55:24Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Tamil Nadu CM Vijay seeks ₹8,000 cr as financial assistance from Centre for drought relief",
+          "url": "https://www.hindustantimes.com/india-news/tamil-nadu-chief-minister-c-joseph-vijay-rupees-8000-crore-financial-from-centre-as-assistance-for-drought-relief-pm-narendra-modi-101798780267511.html",
+          "excerpt": "The Chief Minister has urged the Union Government to provide an additional 50 days of employment and depute an Inter-Ministerial Central Team.",
+          "published_at": "2027-01-01T05:31:21Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "seafarers-missing-after-projectile-oil-tanker-near-strait-b777b611",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Seafarers Missing after Projectile Oil Tanker Near Strait of Hormuz",
+        "split": "The Hindu highlights the human angle. The Hindu BusinessLine leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by businessline, hindustan-times, the-hindu, times-of-india.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Strait is covered by businessline, hindustan-times, the-hindu, times-of-india.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Faya is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Vlcc is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+          "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
+          "excerpt": "The consulate said search-and-rescue operations were underway and it was in contact with the authorities concerned and the ship management company to provide all possible assistance",
+          "published_at": "2027-01-01T06:01:47Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/two-indian-seafarers-missing-after-projectile-hits-vlcc-mt-al-faya-near-strait-of-hormuz/article71879113.ece",
+          "excerpt": "The Liberia-flagged tanker was carrying 13 Indian seafarers when it was struck while heading towards Fujairah; search and rescue operations are underway.",
+          "published_at": "2027-01-01T05:11:39Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+          "url": "https://timesofindia.indiatimes.com/india/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-near-strait-of-hormuz/articleshow/137214297.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T02:37:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+          "url": "https://www.hindustantimes.com/india-news/two-indian-seafarers-missing-after-liberia-flagged-tanker-hit-near-strait-of-hormuz-101798769540338.html",
+          "excerpt": "Sarbananda Sonowal said the incident involving the very large crude carrier (VLCC) MT AL FAYA occurred on Thursday.",
+          "published_at": "2027-01-01T02:17:12Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "bengal-blast-dewatering-exercise-resumes-after-halt-over-0aa836a8",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Bengal Blast Dewatering Exercise Resumes after Halt over Methane Gas Build",
+        "split": "Where The Hindu BusinessLine sees the economic angle, The Hindu sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Bengal is covered by businessline, deccan-herald, the-hindu.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Dewatering is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+          "url": "https://www.thehindubusinessline.com/news/bengal-mine-blast-dewatering-exercise-resumes-after-halt-over-methane-gas-build-up/article71879334.ece",
+          "excerpt": "Two heavy-duty pumps with 500 GPM capacity each, along with two feeder pumps, are operating to dewater the mine",
+          "published_at": "2027-01-01T06:56:02Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+          "url": "https://www.thehindu.com/news/national/west-bengal/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71879033.ece",
+          "excerpt": "Altogether 320 mine rescue team deployments have been undertaken since the December 13 explosion. At present, two rescue teams are working underground, while another two are on standby on the surface, another official said",
+          "published_at": "2027-01-01T06:54:15Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+          "url": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted-4274076",
+          "excerpt": "",
+          "published_at": "2027-01-01T04:01:15Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "delhi-greets-degrees-poor-air-at-aqi-996922e4",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Delhi Greets Degrees Poor Air at AQI",
+        "split": "The New Indian Express puts the story first; The Hindu puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by hindustan-times, new-indian-express, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Aqi is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Safdarjung is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Delhi greets new year with chilly morning, low of 6.4 degrees Celsius; air quality 'poor",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Delhi welcomes a chilly New Year's Day as Palam records 4.8°C; AQI remains ‘poor’",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Delhi greets New Year with 6.4 degrees chill, 'poor' air at AQI 283",
+          "url": "https://www.newindianexpress.com/cities/delhi/2027/Jan/01/delhi-greets-new-year-with-64-degrees-chill-poor-air-at-aqi-283",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:40:09Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Delhi greets new year with chilly morning, low of 6.4 degrees Celsius; air quality 'poor'",
+          "url": "https://www.thehindu.com/news/cities/Delhi/delhi-greets-new-year-with-chilly-morning-low-of-64-degrees-celsius-air-quality-poor/article71879156.ece",
+          "excerpt": "Safdarjung, the city's base weather station, recorded a minimum temperature of 6.4°C, 0.5 notch below normal, as of 8.30 a.m.",
+          "published_at": "2027-01-01T05:37:57Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Delhi welcomes a chilly New Year's Day as Palam records 4.8°C; AQI remains ‘poor’",
+          "url": "https://www.hindustantimes.com/india-news/delhi-welcomes-a-chilly-new-years-day-as-palam-records-4-8-c-aqi-remains-poor-weather-update-101798778157299.html",
+          "excerpt": "The maximum temperature on Thursday remained below normal across the city. Safdarjung recorded a maximum of 18.6°C, 1.8 degrees below normal",
+          "published_at": "2027-01-01T04:43:05Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "licence-of-malayalam-channel-reporter-cancelled-vijayan-3519c1d1",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Licence of Malayalam Channel Reporter Cancelled Vijayan",
+        "split": "Where Hindustan Times sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Licence is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Malayalam is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Reporter is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Vijayan is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power'",
+          "url": "https://www.newindianexpress.com/states/kerala/2027/Jan/01/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-calls-out-centre-for-abuse-of-power-2",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:46:58Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": true,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+          "url": "https://www.hindustantimes.com/india-news/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-condemns-centre-s-move-101798772759545.html",
+          "excerpt": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+          "published_at": "2027-01-01T03:05:59Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power'",
+          "url": "https://www.deccanherald.com/india/keralam/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-calls-out-centre-for-abuse-of-power-4273883",
+          "excerpt": "",
+          "published_at": "2026-12-31T18:25:24Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "gurez-heavy-snowfall-hampering-rescue-efforts-cm-dceb2423",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Gurez Heavy Snowfall Hampering Rescue Efforts CM",
+        "split": "The Hindu puts the human angle first; The New Indian Express puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Abdullah is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Heavy is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Omar is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Heavy snowfall hampering rescue efforts in Gurez, says J-K CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanche-jammu-and-kashmir-chief-minister-omar-abdullah-rescue-operations/article71879349.ece",
+          "excerpt": "Omar Abdullah said the government is trying to rescue the people buried under the snow avalanche and to shift the injured",
+          "published_at": "2027-01-01T06:49:32Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Heavy snowfall hampering rescue efforts in Gurez, says J-K CM Omar Abdullah",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/heavy-snowfall-hampering-rescue-efforts-in-gurez-says-j-k-cm-omar-abdullah",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:44:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "stock-market-sensex-points-82759186",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Stock Market Sensex Points",
+        "split": "The Hindu BusinessLine puts the economic angle first; NDTV puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Market is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Nifty is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Sensex is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Stock is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Sensex today | Stock Market Live Updates: Sensex falls 350 points, Nifty below 25,200 in early trade on first trading day of 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 200 Points Lower, Oil Prices Rise",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Sensex today | Stock Market Live Updates: Sensex gains 25 points to 82,274, Nifty slips 5 points to 25,305",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+          "excerpt": "Sensex, Nifty, Stock Price Live Updates: Sensex turns green, Nifty flat; markets trade mixed",
+          "published_at": "2027-01-01T06:49:06Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat, Oil Prices Rise",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-1-january-new-year-oil-price-12537010",
+          "excerpt": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+          "published_at": "2027-01-01T04:45:17Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "nishant-kumar-lead-future-party-chief-sanjay-jha-31ec223e",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Nishant Kumar Lead Future Party Chief Sanjay Jha",
+        "split": "The New Indian Express leads with the political angle; The Hindu foregrounds the political angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Jha is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Nishant is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sanjay is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Nishant Kumar will lead JD(U) in future, says party chief Sanjay Jha",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:55:26Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Nishant Kumar will lead JD(U) in future, says party chief Sanjay Jha",
+          "url": "https://www.newindianexpress.com/states/bihar/2027/Jan/01/nishant-kumar-will-lead-jdu-in-future-says-party-chief-sanjay-jha",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:36:01Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+          "url": "https://www.thehindu.com/news/national/bihar/nishant-kumar-doing-well-as-bihar-health-minister-will-lead-party-in-future-jdu-chief-sanjay-jha/article71879297.ece",
+          "excerpt": "The newly appointed JD(U) chief, however, added that the party will hold discussions and subsequently “things will move forward accordingly” in regard to the timing of his elevation and role",
+          "published_at": "2027-01-01T06:35:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "rupee-trading-dollar-1ca337e0",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Rupee Trading Dollar",
+        "split": "The Hindu BusinessLine puts the economic angle first; Times of India puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Rupee is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
+          "url": "https://www.thehindubusinessline.com/markets/forex/rupee-drifts-lower-in-muted-trading-oil-prices-and-surging-dollar-in-focus/article71879281.ece",
+          "excerpt": "Rupee ⁠trades at 93.6575 per dollar, down about 0.2% from its previous closing level",
+          "published_at": "2027-01-01T06:24:28Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/rupee-tumbles-44-paise-to-93-90-against-dollar-on-first-trading-day-of-2027-as-crude-jumps-7/articleshow/137216315.cms",
+          "excerpt": "The rupee fell 44 paise to 93.90 against the dollar as oil prices surged amid Iran concerns. Brent crude rose more than seven per cent, raising concerns about possible disruptions through the Strait of Hormuz. Higher import costs could pressure India's current account and increase dollar demand, while traders anticipated a calmer, range-bound currency market.",
+          "published_at": "2027-01-01T05:22:51Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "circular-against-ktr-wife-in-telangana-racket-case-1b822d60",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Circular against KTR Wife in Telangana Racket Case",
+        "split": "NDTV reads it as the story. The News Minute reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Telangana is covered by ndtv, the-news-minute.",
+            "sources": [
+              "ndtv",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Look Out Circular Against KTR's Wife In Telangana Human Egg Racket Case",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Telangana police issue out lookout circular for KTR’s wife Shailima in oocyte racket case",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Look Out Circular Against KTR's Wife In Telangana Human Egg Racket Case",
+          "url": "https://www.ndtv.com/india-news/look-out-circular-against-ktrs-wife-kalvakuntla-shailima-in-telangana-human-egg-racket-case-12537452",
+          "excerpt": "Surya Kiran and Gopikrishna are the other two individuals named in the alerts.",
+          "published_at": "2027-01-01T06:12:40Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Telangana police issue out lookout circular for KTR’s wife Shailima in oocyte racket case",
+          "url": "https://www.thenewsminute.com/telangana/telangana-police-issue-out-lookout-circular-for-ktrs-wife-shailima-in-oocyte-racket-case",
+          "excerpt": "KTR standing at a podium speaking into a mic with a photo of KCR behind him",
+          "published_at": "2027-01-01T06:03:36Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "gst-assent-arrest-powers-of-tax-officers-4542582c",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "GST Assent Arrest Powers of Tax Officers",
+        "split": "The Hindu puts the economic angle first; The New Indian Express puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Gst is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Economic Angle",
+            "gist": "The Hindu foregrounds the economic impact.",
+            "quote": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "President Murmu gives assent to three GST bills; tax officers' arrest powers scrapped",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+          "url": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece",
+          "excerpt": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+          "published_at": "2027-01-01T06:11:55Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "President Murmu gives assent to three GST bills; tax officers' arrest powers scrapped",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/president-murmu-gives-assent-to-three-gst-bills-tax-officers-arrest-powers-scrapped",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:56:26Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "beijing-bans-chinese-053d3cf3",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Beijing Bans Chinese",
+        "split": "Times of India leads with the story; The New Indian Express foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Beijing is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Chinese is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Beijing warns of counter-steps after US bans Chinese cars",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Beijing warns of counter-steps after US bans Chinese cars",
+          "url": "https://timesofindia.indiatimes.com/world/china/chinese-car-ban-beijing-warns-us-of-retaliatory-measures/articleshow/137216803.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T06:05:25Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Beijing vows 'countermeasures' after US bans Chinese car sales",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/01/beijing-vows-countermeasures-after-us-bans-chinese-car-sales",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:27:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "tmc-mamata-battles-congress-merger-buzz-grows-87301124",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "TMC Mamata Battles Congress Merger Buzz Grows",
+        "split": "The New Indian Express puts the political angle first; The Hindu puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Congress is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Mamata is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Tmc is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "TMC turns 29 as Mamata battles revolts, Congress merger buzz grows",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "TMC at 29 faces existential crisis as Mamata battles rebellions, Congress merger buzz grows",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "TMC turns 29 as Mamata battles revolts, Congress merger buzz grows",
+          "url": "https://www.newindianexpress.com/states/west-bengal/2027/Jan/01/tmc-turns-29-as-mamata-battles-revolts-congress-merger-buzz-grows",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:55:36Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "TMC at 29 faces existential crisis as Mamata battles rebellions, Congress merger buzz grows",
+          "url": "https://www.thehindu.com/news/national/west-bengal/tmc-at-29-faces-existential-crisis-as-mamata-battles-rebellions-congress-merger-buzz-grows/article71879151.ece",
+          "excerpt": "Twenty-nine years after its birth in rebellion against an established political order, the TMC finds itself battling an internal revolt that threatens its leadership, organisational unity and political identity",
+          "published_at": "2027-01-01T05:35:06Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "icici-bank-digital-banking-815d5b71",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "ICICI Bank Digital Banking",
+        "split": "Where The Economic Times sees the economic angle, Times of India sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by economic-times, times-of-india.",
+            "sources": [
+              "economic-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Icici is covered by economic-times, times-of-india.",
+            "sources": [
+              "economic-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "ICICI Bank restores digital banking services",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "ICICI Bank restores digital banking services",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/icici-bank-restores-digital-banking-services-after-technical-glitch-disrupts-access-on-new-years-eve/articleshow/137216579.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:37:14Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage",
+          "url": "https://timesofindia.indiatimes.com/technology/tech-news/icici-bank-says-digital-banking-fully-functional-after-hours-long-outage-that-left-many-customers-unable-to-access-imobile-app/articleshow/137215963.cms",
+          "excerpt": "ICICI Bank said its digital banking services were restored in phases and were fully functional following an outage on December 31. Customers reported trouble logging into iMobile, checking balances and completing transactions, with complaints climbing from 11:20 am to nearly 1,000 by 12:30 pm. Screenshots displayed DDoS attack errors, though the bank did not confirm the cause. It apologised and thanked customers for their patience.",
+          "published_at": "2027-01-01T04:53:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "hormuz-indians-missing-ae74fc2a",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Hormuz Indians Missing",
+        "split": "The New Indian Express highlights the story. The Economic Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Indians is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Two Indians among three missing after projectile strikes Liberia-flagged tanker near Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Fresh Hormuz attack leaves 2 Indians missing",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Two Indians among three missing after projectile strikes Liberia-flagged tanker near Hormuz",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/two-indians-among-three-missing-after-projectile-strikes-liberia-flagged-tanker-near-hormuz",
+          "excerpt": "",
+          "published_at": "2027-01-01T05:23:21Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Fresh Hormuz attack leaves 2 Indians missing",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/shipping-/-transport/two-indian-seafarers-missing-after-liberia-flagged-oil-tanker-attacked-near-strait-of-hormuz-shipping-minister-sonowal/articleshow/137213746.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T01:49:34Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "charges-for-email-address-aadhaar-mobile-app-till-december-1b0efdd9",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Charges for Email Address Aadhaar Mobile App Till December 2027",
+        "split": "The Hindu puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Aadhaar is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "December is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Uidai is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+          "url": "https://www.thehindu.com/news/national/no-charges-for-email-address-updates-through-aadhaar-mobile-app-till-december-2027-uidai/article71879105.ece",
+          "excerpt": "This charge was waived for updates carried out through the Aadhaar mobile app for the period from July 1, 2026, to December 31, 2026",
+          "published_at": "2027-01-01T05:18:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+          "url": "https://www.deccanherald.com/india/no-charges-for-email-address-updates-through-aadhaar-mobile-app-till-december-2027-uidai-4273830",
+          "excerpt": "",
+          "published_at": "2026-12-31T17:14:46Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "rupee-starts-2027-red-falls-paise-oil-surges-on-iran-caeb768a",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Rupee Starts 2027 Red Falls Paise Oil Surges on Iran",
+        "split": "Where The New Indian Express sees the economic angle, The Hindu BusinessLine sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Rupee is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+          "url": "https://www.newindianexpress.com/business/2027/Jan/01/rupee-starts-2027-in-the-red-falls-44-paise-to-9390-as-oil-surges-on-iran-tensions",
+          "excerpt": "",
+          "published_at": "2027-01-01T04:42:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+          "url": "https://www.thehindubusinessline.com/markets/forex/rupee-starts-2027-in-the-red-falls-44-paise-to-9390-as-oil-surges-on-iran-tensions/article71879018.ece",
+          "excerpt": "Forex traders said any renewed escalation around Iran and the Strait of Hormuz could disrupt shipments, raise insurance costs and delay supplies",
+          "published_at": "2027-01-01T04:40:34Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "happiness-success-and-good-health-pm-modi-19ac4084",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Happiness Success and Good Health PM Modi",
+        "split": "NDTV highlights the human angle. Hindustan Times leads with the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Happiness is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Modi is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Happiness, Success And Good Health\": PM Modi Extends New Year Wishes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Happiness, success, good health: PM Modi greets nation on New Year",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:19:41Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "\"Happiness, Success And Good Health\": PM Modi Extends New Year Wishes",
+          "url": "https://www.ndtv.com/india-news/happiness-success-and-good-health-pm-modi-extends-new-year-wishes-12536946",
+          "excerpt": "PM Modi extended New Year greetings to people.",
+          "published_at": "2027-01-01T04:41:07Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "'Happiness, success, good health: PM Modi greets nation on New Year",
+          "url": "https://www.hindustantimes.com/india-news/happiness-success-good-health-pm-modi-greets-nation-on-new-year-2027-101798771882491.html",
+          "excerpt": "Taking to social media on the first day of 2027, the Prime Minister said that he prays that everyone's life is filled with three things.",
+          "published_at": "2027-01-01T02:55:44Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    },
+    {
+      "slug": "army-teams-reach-avalanche-gurez-df9cf31b",
+      "edition": "2027-01-01-1229",
+      "analysis": {
+        "headline": "Army Teams Reach Avalanche Gurez",
+        "split": "Times of India reads it as the story. Hindustan Times reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Army is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 30, 26 missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche LIVE: Indian Army teams reach Gurez after 10-hour trek; New Year celebrations cancelled in Kashmir",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 30, 26 missing",
+          "url": "https://timesofindia.indiatimes.com/india/situation-really-bad-8-army-teams-reach-avalanche-hit-gurez-toll-30-26-missing/articleshow/137215375.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T04:33:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Gurez avalanche LIVE: Indian Army teams reach Gurez after 10-hour trek; New Year celebrations cancelled in Kashmir",
+          "url": "https://www.hindustantimes.com/india-news/jammu-and-kashmir-gurez-avalanche-live-j-k-weather-today-avalanche-death-toll-army-rescue-operation-latest-updates-101798773949733.html",
+          "excerpt": "J&K Gurez avalanche LIVE Updates: At least 30 people were killed and 26 are missing after an avalanche buried homes in a remote village in Kashmir’s Gurez valley. The incident came to light three days after the avalanche struck on the night of December 27-28.",
+          "published_at": "2027-01-01T04:09:35Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T06:59:47Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 15,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "newslaundry",
+        "name": "Newslaundry",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 326,
+    "articles_fresh": 303,
+    "clusters_found": 23,
+    "stories_published": 20,
+    "deterministic_stories": 5,
+    "cached_stories": 15,
+    "theme_slot": "evening",
+    "theme_angle": "general",
+    "stories_cap": 20,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403",
+      "Newslaundry: ValueError: No entries found in feed"
+    ]
+  }
+}

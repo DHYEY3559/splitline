@@ -1,6 +1,299 @@
 {
   "version": 1,
   "entries": {
+    "89b9883f23a7b6684007bacb": {
+      "created_at": "2027-01-01T06:59:47Z",
+      "analysis": {
+        "headline": "Army Teams Reach Avalanche Hit Gurez Village in Jammu Missing",
+        "split": "The Hindu reads it as the story. The Quint reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, economic-times, hindustan-times, new-indian-express, the-hindu, thequint, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu",
+              "thequint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Army is covered by deccan-herald, hindustan-times, new-indian-express, the-hindu, thequint, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu",
+              "thequint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "J&K is covered by ndtv, new-indian-express, the-hindu.",
+            "sources": [
+              "ndtv",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Avalanche is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "thequint",
+            "label": "The Human Angle",
+            "gist": "The Quint foregrounds the human impact.",
+            "quote": "31 Dead, 25 Missing in Gurez Avalanche; Army Teams Battle Challenges in Rescue",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Army teams rescue 107 avalanche hit Gurez in J&K; death toll reaches 30 as 26 still missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      }
+    },
+    "3ca6c533808fbb9fd9811bd7": {
+      "created_at": "2027-01-01T06:59:47Z",
+      "analysis": {
+        "headline": "Bengal Blast Dewatering Exercise Resumes after Halt over Methane Gas Build",
+        "split": "Where The Hindu BusinessLine sees the economic angle, The Hindu sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Bengal is covered by businessline, deccan-herald, the-hindu.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Dewatering is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Bengal mine blast: Dewatering exercise resumes after halt over methane gas build-up",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      }
+    },
+    "229e7b82d54a2b6f95d975e5": {
+      "created_at": "2027-01-01T06:59:47Z",
+      "analysis": {
+        "headline": "Licence of Malayalam Channel Reporter Cancelled Vijayan",
+        "split": "Where Hindustan Times sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Licence is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Malayalam is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Reporter is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Vijayan is covered by deccan-herald, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      }
+    },
+    "4a8db00256679fdd9d8b1872": {
+      "created_at": "2027-01-01T06:59:47Z",
+      "analysis": {
+        "headline": "Gurez Heavy Snowfall Hampering Rescue Efforts CM",
+        "split": "The Hindu puts the human angle first; The New Indian Express puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Abdullah is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Heavy is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Omar is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Heavy snowfall hampering rescue efforts in Gurez, says J-K CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      }
+    },
+    "f4bfecdaf99cb95ecbc78676": {
+      "created_at": "2027-01-01T06:59:47Z",
+      "analysis": {
+        "headline": "Army Teams Reach Avalanche Gurez",
+        "split": "Times of India reads it as the story. Hindustan Times reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Army is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 30, 26 missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche LIVE: Indian Army teams reach Gurez after 10-hour trek; New Year celebrations cancelled in Kashmir",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:59:47Z"
+      }
+    },
     "96d170a921182274d83e71cd": {
       "created_at": "2027-01-01T06:55:26Z",
       "analysis": {
