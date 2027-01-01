@@ -1,6 +1,123 @@
 {
   "version": 1,
   "entries": {
+    "d8f326eda22d3f30acf54858": {
+      "created_at": "2027-01-01T07:03:25Z",
+      "analysis": {
+        "headline": "Avalanche Army Teams Reach Gurez Heavy Snowfall Rescue Efforts",
+        "split": "The Hindu puts the human angle first; The New Indian Express puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by hindustan-times, new-indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Army is covered by hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "J&K is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Gurez avalanche: Heavy snowfall hampering rescue efforts, says J&K CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "J&K avalanche LIVE updates | Army teams reach Gurez village; heavy snowfall hampers rescue efforts, says CM",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 30, 26 missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche LIVE: Indian Army teams reach Gurez after 10-hour trek; New Year celebrations cancelled in Kashmir",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:03:25Z"
+      }
+    },
+    "aae1595f5856541388d27ea9": {
+      "created_at": "2027-01-01T07:03:25Z",
+      "analysis": {
+        "headline": "BJP Leader Falls to Death from Ninth Floor of Commercial Building in Gujarat",
+        "split": "Hindustan Times puts the human angle first; Deccan Herald puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Bjp is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Gujarat'S is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Rajkot is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "BJP leader falls to death from ninth floor of commercial building in Gujarat's Rajkot",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:03:25Z"
+      }
+    },
     "89b9883f23a7b6684007bacb": {
       "created_at": "2027-01-01T06:59:47Z",
       "analysis": {
