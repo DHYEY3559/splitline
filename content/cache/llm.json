@@ -1,6 +1,660 @@
 {
   "version": 1,
   "entries": {
+    "4abedca226ccae034b823849": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Avalanche Warning Sounded Districts of Jammu and Kashmir",
+        "split": "The New Indian Express highlights the story. The Hindu leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Avalanche is covered by deccan-herald, economic-times, indian-express, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "indian-express",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by deccan-herald, hindustan-times, indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "J&K is covered by indian-express, new-indian-express, the-hindu.",
+            "sources": [
+              "indian-express",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Avalanche warning issued for 12 J&K districts amid rising fatalities from snow-related incidents",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of Jammu and Kashmir",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of J-K",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "c24d46405129ca9d03b8e7de": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Seafarers Missing after Oil Tanker Attacked Near Strait of Hormuz",
+        "split": "Indian Express reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by hindustan-times, indian-express, ndtv, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "indian-express",
+              "ndtv",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Strait is covered by hindustan-times, indian-express, ndtv, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "indian-express",
+              "ndtv",
+              "the-hindu",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "4fcbb809df06cb03fa87ddc9": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Trump Raises Tariffs on Canadian Cars Escalating Trade",
+        "split": "Where NDTV sees the legal angle, Times of India sees the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Canadian is covered by businessline, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mark is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Legal Angle",
+            "gist": "NDTV foregrounds the legal and procedural angles.",
+            "quote": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Trump hikes tariffs on Canadian cars to 35% amid escalating trade tensions",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "e682325fc359c0aa4e9caeeb": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "2026 Hottest 1901 Record IMD",
+        "split": "Hindustan Times reads it as the story. Indian Express reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Imd is covered by deccan-herald, hindustan-times, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "2026 was warmest year on record in India since 1901: IMD",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "2026 hottest year for India since 1901, breaks 2024 record: IMD",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "2026 was India's hottest year since 1901, says IMD; January to remain warmer than normal",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "4dfc4708f05628e613619708": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "President Muizzu Accuses Neighbour Control Maldives",
+        "split": "Times of India highlights the political angle. Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Maldives is covered by indian-express, scroll, times-of-india.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Muizzu is covered by indian-express, scroll, times-of-india.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Neighbour wants puppet govt': Maldives President Muizzu jabs India",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Muizzu accuses ‘neighbour’ of bid to control Maldives, faces Opposition ire",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Political Angle",
+            "gist": "Scroll.in foregrounds the political dimensions.",
+            "quote": "In apparent swipe at India, President Muizzu accuses ‘neighbour’ of trying to control Maldives",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "64a8bb1319326f3c2e1f0c64": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Email Aadhaar Mobile App Till December 2027 UIDAI",
+        "split": "Where The Hindu BusinessLine sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Aadhaar is covered by businessline, deccan-herald, indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "December is covered by businessline, deccan-herald, indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Uidai is covered by deccan-herald, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Aadhaar email update remains free through mobile app until December 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "550bafd08c60ead57db246af": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Stock Market Sensex Points",
+        "split": "The Hindu BusinessLine puts the economic angle first; NDTV puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Market is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Nifty is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Sensex is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Stock is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Sensex today | Stock Market Live Updates: Sensex falls 350 points, Nifty below 25,200 in early trade on first trading day of 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 200 Points Lower, Oil Prices Rise",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "b67948893f2e67c020a1ab40": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Blast Rescue Efforts Hit Fresh Hurdle as Dewatering Exercise Halted",
+        "split": "Deccan Herald puts the human angle first; The Hindu BusinessLine puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Rescue is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "WB mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "f71150c7d6f232819ffcc48c": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Imminent Iran Strikes Trump",
+        "split": "The Economic Times puts the story first; The Hindu BusinessLine puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "No imminent Iran strikes: Trump",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "6d959693c6deecf37e1aecc0": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche Omar Abdullah",
+        "split": "NDTV leads with the story; Mint foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Abdullah is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Omar is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "bd74d6cf7479f6c8ac8cc007": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "Licence of Malayalam Channel Reporter Cancelled Vijayan",
+        "split": "Hindustan Times puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Licence is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Malayalam is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Reporter is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Vijayan is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
+    "2c255cb61c3034adf4c9e155": {
+      "created_at": "2027-01-01T04:21:09Z",
+      "analysis": {
+        "headline": "USTR Greer Lists Trade Deal Concrete Wins in 2026",
+        "split": "Where The Hindu sees the political angle, The Hindu BusinessLine sees the policy angle.",
+        "shared_facts": [
+          {
+            "fact": "Greer is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Ustr is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "USTR Greer lists trade deal with India among concrete wins in 2026",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Policy Angle",
+            "gist": "The Hindu BusinessLine foregrounds the policy implications.",
+            "quote": "USTR Greer lists trade deal with India among concrete wins in 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      }
+    },
     "b9608cb4aef50546571f84ca": {
       "created_at": "2026-12-31T14:35:51Z",
       "analysis": {

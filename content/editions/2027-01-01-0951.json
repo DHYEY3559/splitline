@@ -1,0 +1,1165 @@
+{
+  "id": "2027-01-01-0951",
+  "generated_at": "2027-01-01T04:21:09Z",
+  "generated_at_ist": "2027-01-01T09:51+05:30",
+  "stories": [
+    {
+      "slug": "avalanche-warning-sounded-districts-of-jammu-and-kashmir-dfffc87a",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Avalanche Warning Sounded Districts of Jammu and Kashmir",
+        "split": "The New Indian Express highlights the story. The Hindu leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Avalanche is covered by deccan-herald, economic-times, indian-express, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "indian-express",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by deccan-herald, hindustan-times, indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "J&K is covered by indian-express, new-indian-express, the-hindu.",
+            "sources": [
+              "indian-express",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Avalanche warning issued for 12 J&K districts amid rising fatalities from snow-related incidents",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of Jammu and Kashmir",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of J-K",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Avalanche warning issued for 12 J&K districts amid rising fatalities from snow-related incidents",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/avalanche-warning-issued-for-12-jk-districts-amid-rising-fatalities-from-snow-related-incidents",
+          "excerpt": "",
+          "published_at": "2027-01-01T03:50:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 J&K districts",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+          "excerpt": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
+          "published_at": "2027-01-01T03:45:00Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Avalanche warning sounded for 12 districts of Jammu and Kashmir",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/avalanche-warning-sounded-for-12-districts-of-jammu-and-kashmir-4274046",
+          "excerpt": "",
+          "published_at": "2027-01-01T03:11:53Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Avalanche warning sounded for 12 districts of J-K",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/jammu-and-kashmir-avalanche-warning-12-districts-on-high-medium-and-low-alert-imd-predicts-more-snowfall-from-january-1-to-8-check-district-wise-details/articleshow/137213866.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T02:51:24Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
+          "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
+          "excerpt": "Police said 31 bodies had been recovered and one boy, Suhail, was pulled out alive.",
+          "published_at": "2026-12-31T17:44:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Kashmir Gurez Avalanche LIVE Updates: Avalanche warning for 12 J&K districts, 65 feared dead",
+          "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-live-updates-deaths-omar-abdullah-mehbooba-mufti-11028170/",
+          "excerpt": "",
+          "published_at": "2026-12-31T09:06:12Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "seafarers-missing-after-oil-tanker-attacked-near-strait-of-7055c84f",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Seafarers Missing after Oil Tanker Attacked Near Strait of Hormuz",
+        "split": "Indian Express reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by hindustan-times, indian-express, ndtv, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "indian-express",
+              "ndtv",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Strait is covered by hindustan-times, indian-express, ndtv, the-hindu, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "indian-express",
+              "ndtv",
+              "the-hindu",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Two Indian seafarers missing after oil tanker attacked near Strait of Hormuz",
+          "url": "https://indianexpress.com/article/india/two-indian-seafarers-missing-oil-tanker-attack-strait-of-hormuz-mt-al-faya-11029082/",
+          "excerpt": "",
+          "published_at": "2027-01-01T03:51:54Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "2 Indian Sailors Missing After Oil Tanker Attacked In Strait Of Hormuz",
+          "url": "https://www.ndtv.com/india-news/2-indian-sailors-missing-after-oil-tanker-attacked-in-strait-of-hormuz-12536339",
+          "excerpt": "A Liberia-flagged oil tanker carrying 13 Indians was attacked in the Strait of Hormuz",
+          "published_at": "2027-01-01T02:39:38Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+          "url": "https://timesofindia.indiatimes.com/india/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-near-strait-of-hormuz/articleshow/137214297.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T02:37:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+          "url": "https://www.hindustantimes.com/india-news/two-indian-seafarers-missing-after-liberia-flagged-tanker-hit-near-strait-of-hormuz-101798769540338.html",
+          "excerpt": "Sarbananda Sonowal said the incident involving the very large crude carrier (VLCC) MT AL FAYA occurred on Thursday.",
+          "published_at": "2027-01-01T02:17:12Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+          "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece",
+          "excerpt": "The consulate said search-and-rescue operations were underway and it was in contact with the authorities concerned and the ship management company to provide all possible assistance",
+          "published_at": "2026-12-31T23:45:04Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "trump-raises-tariffs-on-canadian-cars-escalating-trade-fd116fd9",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Trump Raises Tariffs on Canadian Cars Escalating Trade",
+        "split": "Where NDTV sees the legal angle, Times of India sees the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Canadian is covered by businessline, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mark is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Legal Angle",
+            "gist": "NDTV foregrounds the legal and procedural angles.",
+            "quote": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Trump hikes tariffs on Canadian cars to 35% amid escalating trade tensions",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Trump Raises Tariffs On Canadian Cars To 35%, Mark Carney Vows To Retaliate",
+          "url": "https://www.ndtv.com/world-news/us-says-tariffs-on-canadian-vehicles-auto-parts-to-rise-to-35-12536618",
+          "excerpt": "The new tariffs will be imposed under Section 232 of the Trade Expansion Act.",
+          "published_at": "2027-01-01T02:25:49Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, escalating trade war",
+          "url": "https://timesofindia.indiatimes.com/business/international-business/trump-raises-tariffs-on-canadian-cars-and-auto-parts-to-35-escalating-trade-war-carney-reacts/articleshow/137213542.cms",
+          "excerpt": "Trump’s decision to raise tariffs on cars and parts imported from Canada to 35% drew condemnation from Ottawa. The duties target non-US content in USMCA-covered vehicles and take effect after federal publication. Prime Minister Mark Carney warned of possible retaliation, while Ontario Premier Doug Ford called for matching tariffs on US vehicles amid stalled talks and deeply integrated cross-border supply chains.",
+          "published_at": "2027-01-01T01:19:33Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Trump hikes tariffs on Canadian cars to 35% amid escalating trade tensions",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-hikes-tariffs-on-canadian-cars-to-35-amid-escalating-trade-tensions/article71878022.ece",
+          "excerpt": "The latest tariff increase comes amid stalled trade negotiations and threatens to disrupt a deeply integrated North American automotive manufacturing network",
+          "published_at": "2026-12-31T23:50:14Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "2026-hottest-1901-record-imd-5b832e02",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "2026 Hottest 1901 Record IMD",
+        "split": "Hindustan Times reads it as the story. Indian Express reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Imd is covered by deccan-herald, hindustan-times, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "2026 was warmest year on record in India since 1901: IMD",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "2026 hottest year for India since 1901, breaks 2024 record: IMD",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "2026 was India's hottest year since 1901, says IMD; January to remain warmer than normal",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "2026 was warmest year on record in India since 1901: IMD",
+          "url": "https://www.hindustantimes.com/india-news/2026-was-warmest-year-on-record-in-india-since-1901-imd-101798769294940.html",
+          "excerpt": "Above-normal minimum and maximum temperatures are likely across most of the country, despite isolated cooler areas.",
+          "published_at": "2027-01-01T02:12:55Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "2026 hottest year for India since 1901, breaks 2024 record: IMD",
+          "url": "https://indianexpress.com/article/india/india-hottest-year-2026-imd-report-11028959/",
+          "excerpt": "",
+          "published_at": "2027-01-01T01:30:38Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "2026 was India's hottest year since 1901, says IMD; January to remain warmer than normal",
+          "url": "https://www.deccanherald.com/india/2026-was-indias-hottest-year-since-1901-says-imd-january-to-remain-warmer-than-normal-4273778",
+          "excerpt": "",
+          "published_at": "2026-12-31T16:07:27Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "president-muizzu-accuses-neighbour-control-maldives-4a13fa2f",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "President Muizzu Accuses Neighbour Control Maldives",
+        "split": "Times of India highlights the political angle. Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Maldives is covered by indian-express, scroll, times-of-india.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Muizzu is covered by indian-express, scroll, times-of-india.",
+            "sources": [
+              "indian-express",
+              "scroll",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Neighbour wants puppet govt': Maldives President Muizzu jabs India",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Muizzu accuses ‘neighbour’ of bid to control Maldives, faces Opposition ire",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Political Angle",
+            "gist": "Scroll.in foregrounds the political dimensions.",
+            "quote": "In apparent swipe at India, President Muizzu accuses ‘neighbour’ of trying to control Maldives",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Neighbour wants puppet govt': Maldives President Muizzu jabs India",
+          "url": "https://timesofindia.indiatimes.com/india/neighbour-wants-puppet-govt-maldives-president-muizzu-jabs-india/articleshow/137213439.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T00:52:09Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Muizzu accuses ‘neighbour’ of bid to control Maldives, faces Opposition ire",
+          "url": "https://indianexpress.com/article/india/muizzu-india-maldives-diplomatic-row-11028902/",
+          "excerpt": "",
+          "published_at": "2027-01-01T00:15:02Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "In apparent swipe at India, President Muizzu accuses ‘neighbour’ of trying to control Maldives",
+          "url": "https://scroll.in/latest/1098127/in-apparent-swipe-at-india-president-muizzu-accuses-neighbour-of-trying-to-control-maldives",
+          "excerpt": "The remarks came amid reports that a Maldivian presidential aide was denied entry into India on Sunday while on a private visit.",
+          "published_at": "2026-12-31T11:54:15Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "email-aadhaar-mobile-app-till-december-2027-uidai-11a03571",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Email Aadhaar Mobile App Till December 2027 UIDAI",
+        "split": "Where The Hindu BusinessLine sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Aadhaar is covered by businessline, deccan-herald, indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "December is covered by businessline, deccan-herald, indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "indian-express"
+            ]
+          },
+          {
+            "fact": "Uidai is covered by deccan-herald, indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Aadhaar email update remains free through mobile app until December 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Aadhaar email update remains free through mobile app until December 2027",
+          "url": "https://www.thehindubusinessline.com/news/aadhaar-email-update-remains-free-through-mobile-app-until-december-2027/article71878326.ece",
+          "excerpt": "The extension follows an encouraging response to the earlier waiver, which allowed Aadhaar holders to update registered email details without charges",
+          "published_at": "2027-01-01T00:24:08Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+          "url": "https://www.deccanherald.com/india/no-charges-for-email-address-updates-through-aadhaar-mobile-app-till-december-2027-uidai-4273830",
+          "excerpt": "",
+          "published_at": "2026-12-31T17:14:46Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver",
+          "url": "https://indianexpress.com/article/india/aadhaar-email-update-free-till-december-2027-uidai-11028482/",
+          "excerpt": "",
+          "published_at": "2026-12-31T13:13:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "stock-market-sensex-points-82759186",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Stock Market Sensex Points",
+        "split": "The Hindu BusinessLine puts the economic angle first; NDTV puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Market is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Nifty is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Sensex is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Stock is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Sensex today | Stock Market Live Updates: Sensex falls 350 points, Nifty below 25,200 in early trade on first trading day of 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Economic Angle",
+            "gist": "NDTV foregrounds the economic impact.",
+            "quote": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 200 Points Lower, Oil Prices Rise",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Sensex today | Stock Market Live Updates: Sensex falls 350 points, Nifty below 25,200 in early trade on first trading day of 2027",
+          "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-1st-january-2027/article71877680.ece",
+          "excerpt": "Sensex, Nifty, Stock Price Live Updates: Shares set for weak start to 2027 as Brent tops $90 amid Iran war fears",
+          "published_at": "2027-01-01T04:08:59Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Stock Market LIVE Updates, Sensex Today: Sensex Opens 200 Points Lower, Oil Prices Rise",
+          "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-1-january-new-year-oil-price-12537010",
+          "excerpt": "Sensex Today, Stock Market, Nifty, Share Market Live News Updates",
+          "published_at": "2027-01-01T03:37:42Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-8ecab365",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Blast Rescue Efforts Hit Fresh Hurdle as Dewatering Exercise Halted",
+        "split": "Deccan Herald puts the human angle first; The Hindu BusinessLine puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Rescue is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "WB mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+          "url": "https://www.deccanherald.com/india/west-bengal/bengal-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted-4274076",
+          "excerpt": "",
+          "published_at": "2027-01-01T04:01:15Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "WB mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+          "url": "https://www.thehindubusinessline.com/news/national/wb-mine-blast-rescue-efforts-hit-fresh-hurdle-as-dewatering-exercise-halted/article71878968.ece",
+          "excerpt": "Experts from oil and gas companies, including Reliance, ONGC and Essar, have also been approached for technical assistance in exploring other rescue strategies, ECL chairman Satish Jha had said",
+          "published_at": "2027-01-01T03:43:55Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "imminent-iran-strikes-trump-0d148a0d",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Imminent Iran Strikes Trump",
+        "split": "The Economic Times puts the story first; The Hindu BusinessLine puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "No imminent Iran strikes: Trump",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "No imminent Iran strikes: Trump",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/trump-says-iran-strikes-are-not-imminent-but-warns-tehran-is-misbehaving/articleshow/137214885.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T03:32:06Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Trump says ‘nothing imminent’ on Iran strikes as Tehran seeks regional talks",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-says-nothing-imminent-planned-for-iran/article71878854.ece",
+          "excerpt": "Iran signaled readiness to fight but left a diplomatic path open, with its foreign ministry announcing plans to host a regional meeting to show seriousness and good faith in pursuing dialogue",
+          "published_at": "2027-01-01T03:17:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "jammu-kashmir-avalanche-omar-abdullah-7269b0bc",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche Omar Abdullah",
+        "split": "NDTV leads with the story; Mint foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Abdullah is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Omar is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates",
+          "published_at": "2027-01-01T03:26:52Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Jammu and Kashmir avalanche: 60 feared dead in Gurez, NDRF teams being mobilised, says CM Omar Abdullah",
+          "url": "https://www.livemint.com/news/india/jammu-and-kashmir-avalanche-60-feared-dead-in-gurez-ndrf-teams-being-mobilised-says-cm-omar-abdullah-11798703258257.html",
+          "excerpt": "Jammu and Kashmir Chief Minister Omar Abdullah said the death toll from an avalanche in Gurez’s GG Sheikh village remains unconfirmed, though early indications suggest it could be around 60. Relief efforts are being coordinated at the site, with NDRF teams mobilising to reach the area.",
+          "published_at": "2026-12-31T08:23:13Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "licence-of-malayalam-channel-reporter-cancelled-vijayan-3519c1d1",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "Licence of Malayalam Channel Reporter Cancelled Vijayan",
+        "split": "Hindustan Times puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Licence is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Malayalam is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Reporter is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Vijayan is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+          "url": "https://www.hindustantimes.com/india-news/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-condemns-centre-s-move-101798772759545.html",
+          "excerpt": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan condemns Centre's move",
+          "published_at": "2027-01-01T03:05:59Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Licence of Malayalam news channel 'Reporter' cancelled; Vijayan calls out Centre for 'abuse of power'",
+          "url": "https://www.deccanherald.com/india/keralam/licence-of-malayalam-news-channel-reporter-cancelled-vijayan-calls-out-centre-for-abuse-of-power-4273883",
+          "excerpt": "",
+          "published_at": "2026-12-31T18:25:24Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    },
+    {
+      "slug": "ustr-greer-lists-trade-deal-concrete-wins-in-2026-4c0cf059",
+      "edition": "2027-01-01-0951",
+      "analysis": {
+        "headline": "USTR Greer Lists Trade Deal Concrete Wins in 2026",
+        "split": "Where The Hindu sees the political angle, The Hindu BusinessLine sees the policy angle.",
+        "shared_facts": [
+          {
+            "fact": "Greer is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Ustr is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "USTR Greer lists trade deal with India among concrete wins in 2026",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Policy Angle",
+            "gist": "The Hindu BusinessLine foregrounds the policy implications.",
+            "quote": "USTR Greer lists trade deal with India among concrete wins in 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T04:21:09Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+          "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+          "excerpt": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+          "published_at": "2027-01-01T02:34:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+          "url": "https://www.thehindubusinessline.com/news/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878838.ece",
+          "excerpt": "Greer called the deals with 10 countries, major trade talks with India, Vietnam, and Thailand, and new frameworks with North Macedonia and Colombia “concrete wins” for Trump’s America First policy",
+          "published_at": "2027-01-01T01:33:40Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T04:21:09Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 14,
+    "sources_failed": [
+      {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "error": "ValueError: No entries found in feed"
+      },
+      {
+        "id": "thequint",
+        "name": "The Quint",
+        "error": "ValueError: No entries found in feed"
+      },
+      {
+        "id": "newslaundry",
+        "name": "Newslaundry",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 350,
+    "articles_fresh": 327,
+    "clusters_found": 27,
+    "stories_published": 12,
+    "deterministic_stories": 12,
+    "cached_stories": 0,
+    "theme_slot": "morning",
+    "theme_angle": "general",
+    "stories_cap": 12,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "The News Minute: ValueError: No entries found in feed",
+      "The Quint: ValueError: No entries found in feed",
+      "Newslaundry: ValueError: No entries found in feed"
+    ]
+  }
+}
