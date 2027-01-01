@@ -1,6 +1,63 @@
 {
   "version": 1,
   "entries": {
+    "96d170a921182274d83e71cd": {
+      "created_at": "2027-01-01T06:55:26Z",
+      "analysis": {
+        "headline": "Nishant Kumar Lead Future Party Chief Sanjay Jha",
+        "split": "The New Indian Express leads with the political angle; The Hindu foregrounds the political angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Jha is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Kumar is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Nishant is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sanjay is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Nishant Kumar will lead JD(U) in future, says party chief Sanjay Jha",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Nishant Kumar doing well as Bihar Health Minister, will lead party in future: JDU chief Sanjay Jha",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:55:26Z"
+      }
+    },
     "85740a86b27a9fa861f0b592": {
       "created_at": "2027-01-01T06:47:41Z",
       "analysis": {
