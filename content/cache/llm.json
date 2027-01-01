@@ -1,6 +1,216 @@
 {
   "version": 1,
   "entries": {
+    "e530880e0a075575f701214f": {
+      "created_at": "2027-01-01T14:43:21Z",
+      "analysis": {
+        "headline": "Village Hit by Avalanche Gurez Bodies Recovered",
+        "split": "The Hindu leads with the story; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, the-hindu, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No contact since last six days, another avalanche-hit village found in Gurez; 13 bodies recovered so far",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Another village hit by avalanche in J&K's Gurez; at least 13 bodies recovered",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:43:21Z"
+      }
+    },
+    "aed13a13487fba143de7cdf5": {
+      "created_at": "2027-01-01T14:43:21Z",
+      "analysis": {
+        "headline": "Bank of Maharashtra Fraud Cops Chinese Link Woman",
+        "split": "Deccan Herald puts the economic angle first; The Economic Times puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by deccan-herald, economic-times, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Maharashtra is covered by deccan-herald, economic-times, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Chinese is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Cops is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Economic Angle",
+            "gist": "Deccan Herald foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Cops find China link",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Economic Angle",
+            "gist": "Hindustan Times foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Woman allegedly used Telegram to share accounts with Chinese nationals",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:43:21Z"
+      }
+    },
+    "ca93125fb3fd31f562104d09": {
+      "created_at": "2027-01-01T14:43:21Z",
+      "analysis": {
+        "headline": "Committed to Strengthening Maldives Ties after Muizzu Neighbour",
+        "split": "Where Deccan Herald sees the story, The New Indian Express sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Committed is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Maldives is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Committed to strengthening 'friendly and longstanding' relations with Maldives: India",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "India says committed to strengthening Maldives ties after Muizzu accuses neighbour of interference",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Committed to friendly ties': MEA responds to Muizzu's 'neighbour' remarks",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:43:21Z"
+      }
+    },
+    "a23b733396444b3bf5492768": {
+      "created_at": "2027-01-01T14:43:21Z",
+      "analysis": {
+        "headline": "Assam Rare Earth Mineral Hub Himanta Biswa Sarma",
+        "split": "The New Indian Express puts the story first; Hindustan Times puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Assam is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Himanta is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Sarma is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Assam could emerge as rare earth mineral hub in a decade, says Himanta Biswa Sarma",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:43:21Z"
+      }
+    },
     "39e6d7dec1050730568a5721": {
       "created_at": "2027-01-01T14:35:31Z",
       "analysis": {
