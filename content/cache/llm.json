@@ -1,6 +1,534 @@
 {
   "version": 1,
   "entries": {
+    "85740a86b27a9fa861f0b592": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Army Teams Reach Avalanche Hit Gurez Village in Jammu Missing",
+        "split": "Where The Hindu sees the story, The New Indian Express sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, economic-times, hindustan-times, mint, new-indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "mint",
+              "new-indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Army is covered by deccan-herald, hindustan-times, mint, new-indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "mint",
+              "new-indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "J&K is covered by mint, ndtv, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "ndtv",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates: Eight Army teams reach avalanche-hit Gurez village after 10-hour trek; 107 rescued",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Army teams rescue 107 avalanche hit Gurez in J&K; death toll reaches 30 as 26 still missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche: Army teams, Air Force choppers join rescue efforts; 30 bodies recovered, 26 missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "Watch: Army launches massive search & rescue op in avalanche-hit Gurez",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "40cfacad8e363fc7cf4428bf": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Tamil Nadu CM Seeks Crore in Advance Aid to Tackle Drought",
+        "split": "Deccan Herald highlights the human angle. The Hindu BusinessLine leads with the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Tamil is covered by deccan-herald, hindustan-times, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Vijay is covered by businessline, hindustan-times, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Chief is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Inter-Ministerial is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Tamil Nadu CM seeks over Rs 8,000 crore in advance central aid to tackle drought in all 38 districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "TN CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "CM Joseph Vijay seeks over Rs 8,000 crore in Central aid to tackle drought across Tamil Nadu",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "4c9db219692397469dbb99be": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Seafarers Missing after Projectile Oil Tanker Near Strait of Hormuz",
+        "split": "The Hindu highlights the human angle. The Hindu BusinessLine leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by businessline, hindustan-times, the-hindu, times-of-india.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Strait is covered by businessline, hindustan-times, the-hindu, times-of-india.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Faya is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Vlcc is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after projectile strikes oil tanker near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "e140b23edcebb5bf85b03e05": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Avalanche Army Teams Reach Gurez Hour Trek",
+        "split": "The New Indian Express reads it as the story. Times of India reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Army is covered by hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates | Eight Army teams reach Gurez village after 10-hour trek",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Situation really bad': 8 Army teams reach avalanche-hit Gurez; toll 30, 26 missing",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Gurez avalanche LIVE: Indian Army teams reach Gurez after 10-hour trek; New Year celebrations cancelled in Kashmir",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "318c6d5a280ea5542e5fc5ee": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Bengal Blast Rescue Efforts Hit Fresh Hurdle as Dewatering Exercise",
+        "split": "Where The New Indian Express sees the human angle, Deccan Herald sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Rescue is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Methane build-up halts dewatering at Bengal's blast-hit mine, rescue operation faces fresh setback",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Bengal mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "WB mine blast: Rescue efforts hit fresh hurdle as dewatering exercise halted",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "6c6433491aa226fab05eced4": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Rupee Trading Dollar",
+        "split": "The Hindu BusinessLine puts the economic angle first; Times of India puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Rupee is covered by businessline, times-of-india.",
+            "sources": [
+              "businessline",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Rupee drifts lower in muted trading, oil prices and surging dollar in focus",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "Rupee tumbles 44 paise against dollar on first trading day of 2027 as crude jumps 7%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "58b8cfc6370823b4e6c111e6": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Circular against KTR Wife in Telangana Racket Case",
+        "split": "NDTV reads it as the story. The News Minute reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Telangana is covered by ndtv, the-news-minute.",
+            "sources": [
+              "ndtv",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Look Out Circular Against KTR's Wife In Telangana Human Egg Racket Case",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Telangana police issue out lookout circular for KTR’s wife Shailima in oocyte racket case",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "397de8d7e4d534724f768c59": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "ICICI Bank Digital Banking",
+        "split": "Where The Economic Times sees the economic angle, Times of India sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by economic-times, times-of-india.",
+            "sources": [
+              "economic-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Icici is covered by economic-times, times-of-india.",
+            "sources": [
+              "economic-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "ICICI Bank restores digital banking services",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "ICICI Bank says digital banking ‘fully functional’ after hours-long outage",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "c2fee86ddcf613e1bef03eaf": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Charges for Email Address Aadhaar Mobile App Till December 2027",
+        "split": "The Hindu puts the story first; Deccan Herald puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Aadhaar is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "December is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Uidai is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No charges for email address updates through Aadhaar mobile app till December 2027: UIDAI",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
+    "5b4bd6c128bae6ead29311e1": {
+      "created_at": "2027-01-01T06:47:41Z",
+      "analysis": {
+        "headline": "Avalanche Warning Sounded Districts",
+        "split": "Deccan Herald reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Avalanche is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of Jammu and Kashmir",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Avalanche warning sounded for 12 districts of J-K",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T06:47:41Z"
+      }
+    },
     "38eb92dfb7117e4d72e3677d": {
       "created_at": "2027-01-01T06:19:41Z",
       "analysis": {

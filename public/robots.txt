@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://splitline-seven.vercel.app/sitemap.xml
