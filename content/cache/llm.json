@@ -1,6 +1,759 @@
 {
   "version": 1,
   "entries": {
+    "39e6d7dec1050730568a5721": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Delimitation Panel Chief Writes to Speakers of Lok Sabha Associate Members",
+        "split": "The Hindu highlights the political angle. Hindustan Times leads with the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Delimitation is covered by deccan-herald, hindustan-times, ndtv, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Commission is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Lok is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Mlas is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Delimitation panel chief writes to Speakers of Lok Sabha, Assemblies to nominate associate members",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Delimitation panel chief seeks nomination of MPs, MLAs as associate members",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "DH Evening Brief | 13 bodies recovered from another avalanche-hit village in J&K; Delimitation panel chief writes to speakers of LS, states to nominate associate members",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "Delimitation Panel Begins Work, Seeks Names Of Associate Members",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "b7627f3e2bfe573504961187": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Village Hit by Avalanche Gurez Bodies Recovered",
+        "split": "The Hindu highlights the story. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "J&K avalanche LIVE updates: Army team finds another avalanche-hit village in Gurez, 13 bodies found",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "No contact since last six days, another avalanche-hit village found in Gurez; 13 bodies recovered so far",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "13 died in another avalanche in Gurez, officials say",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Another village hit by avalanche in J&K's Gurez; at least 13 bodies recovered",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "82d249b24c61b044d9ff7349": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Bank of Maharashtra Fraud Cops Chinese Link Woman Accused Converted",
+        "split": "Where Deccan Herald sees the economic angle, The Hindu BusinessLine sees the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Bank is covered by businessline, deccan-herald, economic-times, hindustan-times.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Maharashtra is covered by businessline, deccan-herald, economic-times, hindustan-times.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Chinese is covered by businessline, deccan-herald, hindustan-times.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Cops is covered by businessline, deccan-herald, economic-times.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Economic Angle",
+            "gist": "Deccan Herald foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Cops find Chinese link; woman accused ‘converted’ crypto into cash",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Cops find China link",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Economic Angle",
+            "gist": "Hindustan Times foregrounds the economic impact.",
+            "quote": "Bank of Maharashtra fraud: Woman allegedly used Telegram to share accounts with Chinese nationals",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "1c78762f16b9f4ed4eec26eb": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Bangladesh PM Calls for Reset Ties Modi",
+        "split": "Where The New Indian Express sees the story, Hindustan Times sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Bangladesh is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Modi is covered by hindustan-times, ndtv, new-indian-express, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, ndtv, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Rahman is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "After Bangladesh PM's New Year 'reset' call, PM Modi backs peace and prosperity for both nations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Bangladesh PM calls for reset ties with India in new year message, PM Modi responds",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "In New Year Wish To PM Modi, Bangladesh PM Seeks Reset In Ties With India",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "cf0f34121da598b8f994b746": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Committed to Strengthening Maldives Ties after Muizzu Accuses Neighbour",
+        "split": "Deccan Herald leads with the story; The New Indian Express foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Maldives is covered by deccan-herald, indian-express, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "indian-express",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Committed is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Muizzu is covered by indian-express, new-indian-express.",
+            "sources": [
+              "indian-express",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Committed to strengthening 'friendly and longstanding' relations with Maldives: India",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "India says committed to strengthening Maldives ties after Muizzu accuses neighbour of interference",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Committed to friendly ties': MEA responds to Muizzu's 'neighbour' remarks",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Muizzu accuses ‘neighbour’ of bid to control Maldives, faces Opposition ire",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "98681464c5276068f88875f8": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "RBI Appoints Reeny Ajith as Executive Director",
+        "split": "Where The Hindu sees the economic angle, The Hindu BusinessLine sees the policy angle.",
+        "shared_facts": [
+          {
+            "fact": "Ajith is covered by businessline, hindustan-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Reeny is covered by businessline, hindustan-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Department is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Financial is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Economic Angle",
+            "gist": "The Hindu foregrounds the economic impact.",
+            "quote": "RBI appoints Reeny Ajith as executive director",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Policy Angle",
+            "gist": "The Hindu BusinessLine foregrounds the policy implications.",
+            "quote": "RBI appoints Reeny Ajith as Executive Director with effect from January 1, 2027",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Reeny Ajith appointed as RBI's executive director, to look after two departments",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "045f0ee0b58f0115bf2c4d66": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Cheetah Cubs Born at Kuno Park",
+        "split": "Times of India reads it as the story. Deccan Herald reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Kuno is covered by deccan-herald, ndtv, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Park is covered by deccan-herald, ndtv, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Cheetah is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "India'S is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "New Year gift from Kuno: Veera gives birth to 5 cubs, India's cheetah count rises to 68",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Five cheetah cubs born at Kuno National Park on New Year's Day",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "5 Cheetah Cubs Born At Kuno Park On New Year's Day, India's Tally Hits 68",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "b79e47beac4dda6fd927dc31": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Sunil Kumar Singh Takes Charge as CBDT Chairman",
+        "split": "Mint puts the economic angle first; The Economic Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Cbdt is covered by deccan-herald, economic-times, mint.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Singh is covered by deccan-herald, economic-times, mint.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Sunil is covered by deccan-herald, economic-times, mint.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chair",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chairman",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "11e1ddbd00d1aadd4c90c5a8": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Bangladesh PM Tarique Rahman Reset in Ties Modi",
+        "split": "The Quint leads with the story; The New Indian Express foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by hindustan-times, new-indian-express, thequint.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Rahman is covered by hindustan-times, new-indian-express, thequint.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, new-indian-express, thequint.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "India-Bangladesh is covered by new-indian-express, thequint.",
+            "sources": [
+              "new-indian-express",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Story",
+            "gist": "The Quint covers the event from its own angle.",
+            "quote": "Tarique Rahman Sends Greetings To PM Modi Amid Diplomatic Strain",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Tarique Rahman seeks reset in India-Bangladesh ties, wishes Modi on New Year",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "a4c3458bc648fe15cb2f3a30": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Telangana Look Circular against KTR Wife Shailima Oocyte Extraction Racket",
+        "split": "NDTV reads it as the story. Deccan Herald reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Circular is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Ktr'S is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Look is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Shailima is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Will Be Dealt With Appropriately\": KTR On Look Out Circular Against Wife",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Telangana police issue Look Out Circular against KTR's wife K Shailima in illegal oocyte extraction racket case",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "KTR's wife Shailima faces lookout notice in Telangana oocyte extraction racket",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "d3004772c52f1e432a82592a": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "RBI Banknotes Notes on Anvil",
+        "split": "Deccan Herald leads with the economic angle; The New Indian Express foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Rbi is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Economic Angle",
+            "gist": "Deccan Herald foregrounds the economic impact.",
+            "quote": "RBI to give Rs 100 banknotes shiny makeover; new Rs 10, Rs 20 notes on anvil",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "RBI to issue Rs 100 banknotes with transparent coating; new Rs 10, Rs 20 notes on anvil",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
+    "14b2f621d884d72a53851470": {
+      "created_at": "2027-01-01T14:35:31Z",
+      "analysis": {
+        "headline": "Avalanche in Jammu Kashmir Gurez",
+        "split": "NDTV highlights the story. Scroll.in leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: Gurez Put On Highest Avalanche Alert For 2 Days",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      }
+    },
     "ff037c3170987a03681e7377": {
       "created_at": "2027-01-01T07:26:08Z",
       "analysis": {
