@@ -1,0 +1,966 @@
+{
+  "id": "2027-01-01-2308",
+  "generated_at": "2027-01-01T17:38:49Z",
+  "generated_at_ist": "2027-01-01T23:08+05:30",
+  "stories": [
+    {
+      "slug": "bangladesh-pm-reset-call-modi-backs-peace-and-prosperity-393f523c",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Bangladesh PM Reset Call Modi Backs Peace and Prosperity",
+        "split": "Where Deccan Herald sees the story, The New Indian Express sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Bangladesh is covered by deccan-herald, hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Modi is covered by deccan-herald, hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Rahman'S is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Hours after Bangladesh PM urges 'reset', Modi backs peace and prosperity of both nations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "After Bangladesh PM's New Year 'reset' call, PM Modi backs peace and prosperity for both nations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Bangladesh PM calls for ties reset with India in new year message, PM Modi responds",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Hours after Bangladesh PM urges 'reset', Modi backs peace and prosperity of both nations",
+          "url": "https://www.deccanherald.com/india/hours-after-bangladesh-pm-urges-reset-modi-backs-peace-and-prosperity-of-both-nations-4274565",
+          "excerpt": "",
+          "published_at": "2027-01-01T15:29:46Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "After Bangladesh PM's New Year 'reset' call, PM Modi backs peace and prosperity for both nations",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/01/hours-after-bangladesh-pm-urges-reset-pm-modi-backs-peace-and-prosperity-of-both-nations",
+          "excerpt": "",
+          "published_at": "2027-01-01T13:27:00Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace'",
+          "url": "https://www.hindustantimes.com/india-news/look-forward-to-advancing-shared-aspirations-for-peace-modi-on-bangladesh-pm-s-new-year-wish-101798809161579.html",
+          "excerpt": "The Bangladesh PM on Friday called for a reset of relations with India in a New Year’s message to Modi, against the backdrop of fresh strains in ties.",
+          "published_at": "2027-01-01T13:18:32Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Bangladesh PM calls for ties reset with India in new year message, PM Modi responds",
+          "url": "https://timesofindia.indiatimes.com/india/pm-modi-responds-to-tarique-rahmans-new-year-greetings-calls-for-stronger-india-bangladesh-ties-amid-hasina-return-row/articleshow/137224864.cms",
+          "excerpt": "Prime Minister Narendra Modi reciprocated Tarique Rahman's New Year greetings, expressing interest in advancing peace, progress and prosperity. Rahman had called for a reset in Bangladesh-India relations, seeking stronger bilateral ties and cooperation between both peoples. The exchanges followed tensions over Sheikh Hasina's attempted return, as Dhaka and New Delhi differed on her route home.",
+          "published_at": "2027-01-01T13:18:14Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "discounts-on-motor-insurance-premiums-for-safe-ca5149ad",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Discounts on Motor Insurance Premiums for Safe",
+        "split": "The Hindu reads it as the political angle. Hindustan Times reads it as the policy angle.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on premiums.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on traffic.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on discount.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on draft.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Centre proposes discounts on motor insurance premiums for safe driving",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Policy Angle",
+            "gist": "Hindustan Times foregrounds the policy implications.",
+            "quote": "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "Drive safe, pay less: Centre links third-party motor premiums to traffic record, offers up to 2% discount",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Centre proposes discounts on motor insurance premiums for safe driving",
+          "url": "https://www.thehindu.com/news/national/centre-proposes-discounts-on-motor-insurance-premiums-for-safe-driving/article71880947.ece",
+          "excerpt": "Under the draft amendments, vehicles with no recorded traffic violations in the preceding year will be eligible for a 1% discount on the base third-party insurance premium, while repeat offenders will pay more",
+          "published_at": "2027-01-01T16:54:37Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules",
+          "url": "https://www.hindustantimes.com/india-news/traffic-violations-may-raise-car-bike-insurance-premiums-under-centre-s-new-draft-rules-101798817376308.html",
+          "excerpt": "Centre proposes a 1-2% surcharge for vehicles with traffic offences and discounts of up to 2% for those with a clean driving record.",
+          "published_at": "2027-01-01T15:29:35Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Drive safe, pay less: Centre links third-party motor premiums to traffic record, offers up to 2% discount",
+          "url": "https://www.deccanherald.com/india/drive-safe-pay-less-centre-links-third-party-motor-premiums-to-traffic-record-offers-up-to-2-discount-4274616",
+          "excerpt": "",
+          "published_at": "2027-01-01T14:07:43Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "khamenei-plan-called-code-c7bca158",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Khamenei Plan Called Code",
+        "split": "Times of India leads with the policy angle; NDTV foregrounds the policy angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Code is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Khamenei is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Policy Angle",
+            "gist": "Times of India foregrounds the policy implications.",
+            "quote": "He knew he could be killed. Khamenei had a secret plan called Code 110",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Policy Angle",
+            "gist": "NDTV foregrounds the policy implications.",
+            "quote": "Ayatollah Ali Khamenei Had A Plan For His Own Assassination. It Was Called Code 110",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "He knew he could be killed. Khamenei had a secret plan called Code 110",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/he-knew-he-could-be-killed-khamenei-had-a-secret-plan-called-code-110/articleshow/137229636.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T17:10:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Ayatollah Ali Khamenei Had A Plan For His Own Assassination. It Was Called Code 110",
+          "url": "https://www.ndtv.com/world-news/ayatollah-ali-khamenei-had-a-plan-for-his-own-assassination-it-was-called-code-110-12539145",
+          "excerpt": "Iran prepared for war by mapping out aggressive, escalating retaliation for over two dozen scenarios",
+          "published_at": "2027-01-01T14:13:57Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "gurez-avalanches-iaf-rescues-army-970fe839",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Gurez Avalanches IAF Rescues Army",
+        "split": "Deccan Herald puts the human angle first; Mint puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Army is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Iaf is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Gurez avalanches: IAF rescues 889 people; Army mobilises rescue teams, dogs",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "J&K avalanche tragedy: 31 killed, over 25 trapped in Gurez; Army, IAF step up rescue operations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Gurez avalanches: IAF rescues 889 people; Army mobilises rescue teams, dogs",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/gurez-avalanches-iaf-rescues-889-people-army-mobilises-rescue-teams-dogs-4274818",
+          "excerpt": "",
+          "published_at": "2027-01-01T16:59:56Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "J&K avalanche tragedy: 31 killed, over 25 trapped in Gurez; Army, IAF step up rescue operations",
+          "url": "https://www.livemint.com/news/india/jk-avalanche-tragedy-31-killed-over-25-trapped-in-gurez-village-army-iaf-step-up-rescue-operations-11798739170150.html",
+          "excerpt": "On Thursday morning, soldiers were the first responders on the ground, digging through the mounds of snow to pull out as many people as they could, officials said.",
+          "published_at": "2026-12-31T17:53:41Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "gst-collections-rise-december-b153866f",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "The Hindu BusinessLine leads with the economic angle; Mint foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+          "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+          "excerpt": "Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027",
+          "published_at": "2027-01-01T16:28:47Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+          "url": "https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html",
+          "excerpt": "Gross GST collections reached ₹19.1 trillion in April-December, with December revenue rising 24% to ₹2.16 trillion on strong import-related receipts.",
+          "published_at": "2027-01-01T08:10:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "rbi-cyber-threats-4284ff3e",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "RBI Cyber Threats",
+        "split": "The Hindu BusinessLine reads it as the economic angle. The Economic Times reads it as the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Rbi is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "RBI backs banks' resilience amid rising cyber threats",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/article71881108.ece",
+          "excerpt": "All the positions will be based in Mumbai. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector",
+          "published_at": "2027-01-01T16:09:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "RBI backs banks' resilience amid rising cyber threats",
+          "url": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T12:14:57Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "railways-c91c6e7e",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Railways",
+        "split": "Deccan Herald highlights the story. The Economic Times leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Railways is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "1.5 lakh tickets per minute? Indian Railways to upgrade booking system by May 15",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "Railways to roll out next-gen ticketing system",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "1.5 lakh tickets per minute? Indian Railways to upgrade booking system by May 15",
+          "url": "https://www.deccanherald.com/india/15-lakh-tickets-per-minute-indian-railways-to-upgrade-booking-system-by-may-15-4274776",
+          "excerpt": "",
+          "published_at": "2027-01-01T16:02:05Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Railways to roll out next-gen ticketing system",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/indian-railways-to-roll-out-next-gen-ticketing-system-booking-capacity-to-jump-fivefold/articleshow/137228828.cms",
+          "excerpt": "Indian Railways is gearing up for a major technology upgrade to make train ticket bookings faster and more reliable, with plans to replace its existing Passenger Reservation System (PRS) with a next-generation platform capable of handling significantly higher traffic.The revamped system is expected to bring relief to millions of passengers who face long waiting times, slowdowns and booking failures during peak hours, festival rush and Tatkal reservations.The existing PRS can process around 25,000 ticket bookings per minute and handle nearly four lakh enquiries per minute. The new system will…",
+          "published_at": "2027-01-01T15:59:04Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "delhi-howrah-amrit-bharat-c3f4505e",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Delhi Howrah Amrit Bharat",
+        "split": "Deccan Herald highlights the story. The Economic Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Bharat is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "New Amrit Bharat trains to link Delhi and Howrah from January 1: Ashwini Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Delhi-Howrah Amrit Bharat: 19.5-hr journey, low fare",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "New Amrit Bharat trains to link Delhi and Howrah from January 1: Ashwini Vaishnaw",
+          "url": "https://www.deccanherald.com/india/new-amrit-bharat-trains-to-link-delhi-and-howrah-from-january-1-ashwini-vaishnaw-4274777",
+          "excerpt": "",
+          "published_at": "2027-01-01T16:01:30Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Delhi-Howrah Amrit Bharat: 19.5-hr journey, low fare",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-howrah-amrit-bharat-express-daily-train-to-cover-journey-in-19-5-hours-at-one-third-rajdhani-fare-check-timings-route-and-details/articleshow/137219925.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T08:47:27Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "murder-accused-death-on-court-nanded-d6463422",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Murder Accused Death on Court Nanded",
+        "split": "Deccan Herald puts the legal angle first; Times of India puts the legal angle first.",
+        "shared_facts": [
+          {
+            "fact": "Nanded is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Legal Angle",
+            "gist": "Deccan Herald foregrounds the legal and procedural angles.",
+            "quote": "Murder accused hacked to death on court premises in Maharashtra's Nanded; seven held",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Legal Angle",
+            "gist": "Times of India foregrounds the legal and procedural angles.",
+            "quote": "Caught on cam: Sword-wielding attackers storm Nanded court, hack murder accused to death",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Murder accused hacked to death on court premises in Maharashtra's Nanded; seven held",
+          "url": "https://www.deccanherald.com/india/maharashtra/murder-accused-hacked-to-death-on-court-premises-in-maharashtras-nanded-seven-held-4274731",
+          "excerpt": "",
+          "published_at": "2027-01-01T15:33:52Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Caught on cam: Sword-wielding attackers storm Nanded court, hack murder accused to death",
+          "url": "https://timesofindia.indiatimes.com/city/aurangabad/watch-attackers-storm-nanded-court-through-main-gate-hack-murder-accused-to-death-with-swords-and-daggers-while-he-is-being-escorted-for-hearing/articleshow/137226754.cms",
+          "excerpt": "Dilip Dakore, accused in a murder case, was hacked to death on Nanded district court premises during a hearing. Police said attackers armed with swords and daggers entered through the main gate and assaulted him around 1pm Friday. Investigators suspected gang rivalry, identified some suspects, and collected forensic evidence as Dakore's body was taken for post-mortem examination.",
+          "published_at": "2027-01-01T14:40:37Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "akhilesh-bjp-allies-sp-e3933acb",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Akhilesh BJP Allies SP",
+        "split": "The New Indian Express puts the political angle first; Times of India puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Akhilesh is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bjp is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Those who left us are looking back': Akhilesh claims BJP allies 'looking’ to side with SP ahead of UP polls",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "‘They want to return’: Akhilesh takes dig at BJP allies, says SP won't invite them",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "'Those who left us are looking back': Akhilesh claims BJP allies 'looking’ to side with SP ahead of UP polls",
+          "url": "https://www.newindianexpress.com/states/uttar-pradesh/2027/Jan/01/akhilesh-claims-bjp-allies-looking-to-side-with-sp-says-winnability-key-factor-in-seat-sharing-talks-with-cong-2",
+          "excerpt": "",
+          "published_at": "2027-01-01T15:23:23Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "‘They want to return’: Akhilesh takes dig at BJP allies, says SP won't invite them",
+          "url": "https://timesofindia.indiatimes.com/india/they-want-to-return-akhilesh-takes-dig-at-bjp-allies-says-sp-wont-invite-them-back/articleshow/137227849.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T15:03:56Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "mobile-brand-2027-vaishnaw-2f3de9de",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Mobile Brand 2027 Vaishnaw",
+        "split": "The Hindu BusinessLine reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Vaishnaw is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "India’s own mobile brand will come in 2027: Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India to get its own mobile brand in 2027: Vaishnaw",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "India’s own mobile brand will come in 2027: Vaishnaw",
+          "url": "https://www.thehindubusinessline.com/info-tech/indias-own-mobile-brand-will-come-in-2027-vaishnaw/article71880890.ece",
+          "excerpt": "The plans underscore the country’s growing ambitions in electronics and semiconductor manufacturing",
+          "published_at": "2027-01-01T15:15:49Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "India to get its own mobile brand in 2027: Vaishnaw",
+          "url": "https://economictimes.indiatimes.com/industry/cons-products/electronics/india-to-get-own-mobile-brand-in-2027-asias-largest-atmp-chip-plant-in-assam-in-h1-ashwini-vaishnaw/articleshow/137221287.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T10:16:02Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    },
+    {
+      "slug": "assam-rare-earth-mineral-hub-himanta-biswa-sarma-9f053632",
+      "edition": "2027-01-01-2308",
+      "analysis": {
+        "headline": "Assam Rare Earth Mineral Hub Himanta Biswa Sarma",
+        "split": "The New Indian Express puts the story first; Hindustan Times puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Assam is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Himanta is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Sarma is covered by hindustan-times, new-indian-express.",
+            "sources": [
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Assam could emerge as rare earth mineral hub in a decade, says Himanta Biswa Sarma",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:43:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Assam could emerge as rare earth mineral hub in a decade, says Himanta Biswa Sarma",
+          "url": "https://www.newindianexpress.com/states/assam/2027/Jan/01/assam-could-emerge-as-rare-earth-mineral-hub-in-a-decade-says-himanta-biswa-sarma",
+          "excerpt": "",
+          "published_at": "2027-01-01T14:35:51Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+          "url": "https://www.hindustantimes.com/india-news/assam-could-become-rare-earth-minerals-hub-in-5-10-years-says-cm-himanta-biswa-sarma-101798806274717.html",
+          "excerpt": "Assam chief minister Himanta Biswa Sarma said GSI surveys are under way at 16 locations, with the Joshora site in West Karbi Anglong nearing auction.",
+          "published_at": "2027-01-01T12:24:34Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-01T17:38:49Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 15,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "thequint",
+        "name": "The Quint",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 323,
+    "articles_fresh": 306,
+    "clusters_found": 14,
+    "stories_published": 12,
+    "deterministic_stories": 11,
+    "cached_stories": 1,
+    "theme_slot": "night",
+    "theme_angle": "general",
+    "stories_cap": 12,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403",
+      "The Quint: ValueError: No entries found in feed"
+    ]
+  }
+}

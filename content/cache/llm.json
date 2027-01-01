@@ -1,6 +1,513 @@
 {
   "version": 1,
   "entries": {
+    "8cbff298eab62ce6b7f485bf": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Bangladesh PM Reset Call Modi Backs Peace and Prosperity",
+        "split": "Where Deccan Herald sees the story, The New Indian Express sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Bangladesh is covered by deccan-herald, hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Modi is covered by deccan-herald, hindustan-times, new-indian-express, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Rahman'S is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Hours after Bangladesh PM urges 'reset', Modi backs peace and prosperity of both nations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "After Bangladesh PM's New Year 'reset' call, PM Modi backs peace and prosperity for both nations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Bangladesh PM calls for ties reset with India in new year message, PM Modi responds",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "425011b2a42402e841c1a707": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Discounts on Motor Insurance Premiums for Safe",
+        "split": "The Hindu reads it as the political angle. Hindustan Times reads it as the policy angle.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on premiums.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on traffic.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on discount.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on draft.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Centre proposes discounts on motor insurance premiums for safe driving",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Policy Angle",
+            "gist": "Hindustan Times foregrounds the policy implications.",
+            "quote": "Traffic violations may raise car, bike insurance premiums under Centre’s new draft rules",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "Drive safe, pay less: Centre links third-party motor premiums to traffic record, offers up to 2% discount",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "c89752c772eeb79be63efab7": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Khamenei Plan Called Code",
+        "split": "Times of India leads with the policy angle; NDTV foregrounds the policy angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Code is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Khamenei is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Policy Angle",
+            "gist": "Times of India foregrounds the policy implications.",
+            "quote": "He knew he could be killed. Khamenei had a secret plan called Code 110",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Policy Angle",
+            "gist": "NDTV foregrounds the policy implications.",
+            "quote": "Ayatollah Ali Khamenei Had A Plan For His Own Assassination. It Was Called Code 110",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "029d2b932a3e74d683e3e6e7": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Gurez Avalanches IAF Rescues Army",
+        "split": "Deccan Herald puts the human angle first; Mint puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Army is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gurez is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Iaf is covered by deccan-herald, mint.",
+            "sources": [
+              "deccan-herald",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Gurez avalanches: IAF rescues 889 people; Army mobilises rescue teams, dogs",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "J&K avalanche tragedy: 31 killed, over 25 trapped in Gurez; Army, IAF step up rescue operations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "2aa5070dc659b19974f156bc": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "The Hindu BusinessLine leads with the economic angle; Mint foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "85900cfe89e3f7dff6aa450a": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "RBI Cyber Threats",
+        "split": "The Hindu BusinessLine reads it as the economic angle. The Economic Times reads it as the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Rbi is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "RBI backs banks' resilience amid rising cyber threats",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "a3aaed32cc6965170d6cc0e8": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Railways",
+        "split": "Deccan Herald highlights the story. The Economic Times leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Railways is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "1.5 lakh tickets per minute? Indian Railways to upgrade booking system by May 15",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "Railways to roll out next-gen ticketing system",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "553dbe41146c9a7fc6ae0894": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Delhi Howrah Amrit Bharat",
+        "split": "Deccan Herald highlights the story. The Economic Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Bharat is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "New Amrit Bharat trains to link Delhi and Howrah from January 1: Ashwini Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Delhi-Howrah Amrit Bharat: 19.5-hr journey, low fare",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "a87d68df172cb1b5c6bb7ac7": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Murder Accused Death on Court Nanded",
+        "split": "Deccan Herald puts the legal angle first; Times of India puts the legal angle first.",
+        "shared_facts": [
+          {
+            "fact": "Nanded is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Legal Angle",
+            "gist": "Deccan Herald foregrounds the legal and procedural angles.",
+            "quote": "Murder accused hacked to death on court premises in Maharashtra's Nanded; seven held",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Legal Angle",
+            "gist": "Times of India foregrounds the legal and procedural angles.",
+            "quote": "Caught on cam: Sword-wielding attackers storm Nanded court, hack murder accused to death",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "bfe2a4b96248d4829719a3a8": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Akhilesh BJP Allies SP",
+        "split": "The New Indian Express puts the political angle first; Times of India puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Akhilesh is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bjp is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Those who left us are looking back': Akhilesh claims BJP allies 'looking’ to side with SP ahead of UP polls",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "‘They want to return’: Akhilesh takes dig at BJP allies, says SP won't invite them",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
+    "2821dd5fd8884974ac55701b": {
+      "created_at": "2027-01-01T17:38:49Z",
+      "analysis": {
+        "headline": "Mobile Brand 2027 Vaishnaw",
+        "split": "The Hindu BusinessLine reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Vaishnaw is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "India’s own mobile brand will come in 2027: Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India to get its own mobile brand in 2027: Vaishnaw",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      }
+    },
     "e530880e0a075575f701214f": {
       "created_at": "2027-01-01T14:43:21Z",
       "analysis": {
