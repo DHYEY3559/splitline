@@ -1,6 +1,72 @@
 {
   "version": 1,
   "entries": {
+    "1b33c9d932610c86b76b2455": {
+      "created_at": "2027-01-01T07:06:06Z",
+      "analysis": {
+        "headline": "Seafarers Missing after Oil Tanker Near Strait of Hormuz",
+        "split": "The Hindu leads with the human angle; The Hindu BusinessLine foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by businessline, hindustan-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Strait is covered by businessline, hindustan-times, the-hindu.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Faya is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          },
+          {
+            "fact": "Vlcc is covered by businessline, hindustan-times.",
+            "sources": [
+              "businessline",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after oil tanker attacked in Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Two Indian seafarers missing after projectile hits VLCC MT AL FAYA near Strait of Hormuz",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Two Indian seafarers missing after oil tanker hit near Strait of Hormuz",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T07:06:06Z"
+      }
+    },
     "d8f326eda22d3f30acf54858": {
       "created_at": "2027-01-01T07:03:25Z",
       "analysis": {
