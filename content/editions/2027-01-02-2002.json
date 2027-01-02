@@ -1,0 +1,1220 @@
+{
+  "id": "2027-01-02-2002",
+  "generated_at": "2027-01-02T14:32:23Z",
+  "generated_at_ist": "2027-01-02T20:02+05:30",
+  "stories": [
+    {
+      "slug": "foreign-secretary-vikram-misri-appointed-as-additional-9e725006",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Foreign Secretary Vikram Misri Appointed as Additional National Security Advisor",
+        "split": "The Hindu BusinessLine highlights the story. The New Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Additional is covered by businessline, deccan-herald, hindustan-times, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "hindustan-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Misri is covered by businessline, deccan-herald, hindustan-times, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "hindustan-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Vikram is covered by businessline, deccan-herald, hindustan-times, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "hindustan-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Foreign is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Former Foreign Secretary Vikram Misri appointed Additional National Security Advisor for two years",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Ex-foreign secretary Vikram Misri appointed Additional NSA for two years",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "Meet Vikram Misri, former Foreign Secretary who served three PMs joins Ajit Doval’s team as Additional NSA",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Former Foreign Secretary Vikram Misri appointed as Additional National Security Advisor",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Former Foreign Secretary Vikram Misri appointed Additional National Security Advisor for two years",
+          "url": "https://www.thehindubusinessline.com/news/national/former-foreign-secretary-vikram-misri-appointed-additional-national-security-advisor-for-two-years/article71883511.ece",
+          "excerpt": "The appointment brings Misri back to the national security establishment, where he had earlier served as Deputy National Security Advisor from January 2022 to June 2024, under National Security Advisor Ajit Doval",
+          "published_at": "2027-01-02T13:25:50Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Ex-foreign secretary Vikram Misri appointed Additional NSA for two years",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/ex-foreign-secretary-vikram-misri-appointed-additional-nsa-for-two-years",
+          "excerpt": "",
+          "published_at": "2027-01-02T12:02:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Meet Vikram Misri, former Foreign Secretary who served three PMs joins Ajit Doval’s team as Additional NSA",
+          "url": "https://www.livemint.com/news/india/meet-vikram-misri-former-foreign-secretary-who-served-three-pms-joins-ajit-doval-s-team-as-additional-nsa-11798890100620.html",
+          "excerpt": "Vikram Misri is a retired 1989-batch IFS officer who recently finished his term as India’s Foreign Secretary and has now moved into a senior role in the country’s national security establishment.",
+          "published_at": "2027-01-02T11:55:28Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Former Foreign Secretary Vikram Misri appointed as Additional National Security Advisor",
+          "url": "https://www.deccanherald.com/india/former-foreign-secretary-vikram-misri-appointed-as-additional-national-security-advisor-4275337",
+          "excerpt": "",
+          "published_at": "2027-01-02T10:12:50Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Former foreign secretary Vikram Misri appointed additional NSA for 2-year term",
+          "url": "https://www.hindustantimes.com/india-news/vikram-misri-appointed-additional-nsa-for-2-year-term-national-security-advisor-101798884040229.html",
+          "excerpt": "Vikram Misri will serve as Additional NSA for two years from the date he assumes charge, or until further orders, whichever is earlier.",
+          "published_at": "2027-01-02T10:02:48Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "israel-iran-war-killed-in-dubai-as-missile-debris-building-c403a8d0",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Israel Iran War Killed in Dubai as Missile Debris Building",
+        "split": "Where Scroll.in sees the human angle, The Quint sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by deccan-herald, mint, scroll, thequint.",
+            "sources": [
+              "deccan-herald",
+              "mint",
+              "scroll",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "thequint",
+            "label": "The Human Angle",
+            "gist": "The Quint foregrounds the human impact.",
+            "quote": "US-Israel-Iran War: Indian Killed In Dubai As Missile Debris Hits Building",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Indian national killed, 12 injured after missile debris fall on building in Dubai",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+          "url": "https://scroll.in/latest/1098134/updates-us-israel-resume-strikes-on-iran",
+          "excerpt": "Tehran targeted American diplomatic missions in Saudi Arabia, Qatar, Kuwait, Bahrain and Iraq.",
+          "published_at": "2027-01-02T14:21:15Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "thequint",
+          "source_name": "The Quint",
+          "title": "US-Israel-Iran War: Indian Killed In Dubai As Missile Debris Hits Building",
+          "url": "https://www.thequint.com/news/breaking-news/indian-national-killed-dubai-missile-debris-incident",
+          "excerpt": "<p>Indian national killed in Dubai after missile debris falls amid West Asia conflict.</p>",
+          "published_at": "2027-01-02T12:11:25Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Indian national killed, 12 injured after missile debris fall on building in Dubai",
+          "url": "https://www.deccanherald.com/world/west-asia/indian-national-killed-12-injured-after-missile-debris-fall-on-building-in-dubai-4275277",
+          "excerpt": "",
+          "published_at": "2027-01-02T09:38:46Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+          "url": "https://www.livemint.com/news/world/indian-national-killed-in-dubai-in-nad-al-sheba-area-in-us-iran-war-as-debris-falls-who-was-he-still-not-known-11798869420608.html",
+          "excerpt": "An Indian national was killed and two others injured in Dubai after debris from an air defence interception struck a building in the Nad Al Sheba area, according to the Dubai Media Office. The incident occurred amid escalating regional tensions following Iranian retaliatory strikes.",
+          "published_at": "2027-01-02T06:02:33Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "congress-forms-member-national-task-force-on-delimitation-52bda045",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Congress Forms Member National Task Force on Delimitation",
+        "split": "NDTV leads with the political angle; Hindustan Times foregrounds the political angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Congress is covered by deccan-herald, hindustan-times, ndtv, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Force is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Task is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "Congress Forms Task Force To Monitor Delimitation Exercise, Priyanka Gandhi Named Member",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Congress sets up seven-member task force to track delimitation exercise",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "Congress sets up national task force on delimitation, Ajay Maken to convene panel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "Congress forms 7-member 'National Level Task Force on Delimitation",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Congress Forms Task Force To Monitor Delimitation Exercise, Priyanka Gandhi Named Member",
+          "url": "https://www.ndtv.com/india-news/congress-forms-task-force-to-monitor-delimitation-exercise-priyanka-gandhi-named-member-12542655",
+          "excerpt": "Congress president Mallikarjun Kharge constituted the task force.",
+          "published_at": "2027-01-02T13:44:30Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Congress sets up seven-member task force to track delimitation exercise",
+          "url": "https://www.hindustantimes.com/india-news/congress-sets-up-seven-member-task-force-to-track-delimitation-exercise-101798895573786.html",
+          "excerpt": "The Lok Sabha Speaker will nominate five MPs representing the state or Union territory concerned, while the speaker of legislative assemblies will nominate five MLAs",
+          "published_at": "2027-01-02T13:12:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Congress sets up national task force on delimitation, Ajay Maken to convene panel",
+          "url": "https://timesofindia.indiatimes.com/india/congress-sets-up-national-task-force-on-delimitation-ajay-maken-to-convene-panel/articleshow/137246979.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T11:20:51Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Congress forms 7-member 'National Level Task Force on Delimitation'",
+          "url": "https://www.deccanherald.com/india/congress-forms-7-member-national-level-task-force-on-delimitation-4275392",
+          "excerpt": "",
+          "published_at": "2027-01-02T11:19:34Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "veteran-congress-leader-karan-singh-resigns-from-party-fe4b930f",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Veteran Congress Leader Karan Singh Resigns from Party",
+        "split": "The New Indian Express highlights the political angle. Deccan Herald leads with the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Congress is covered by deccan-herald, economic-times, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Karan is covered by deccan-herald, economic-times, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Singh is covered by deccan-herald, economic-times, hindustan-times, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "economic-times",
+              "hindustan-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Veteran is covered by deccan-herald, hindustan-times.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Ex-Union minister Karan Singh resigns from Congress, says wants to focus on philosophy, spirituality",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "Veteran Congress leader Karan Singh resigns from party",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Political Angle",
+            "gist": "The Economic Times foregrounds the political dimensions.",
+            "quote": "Karan Singh resigns from Congress membership",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Ex-Union minister Karan Singh resigns from Congress, says wants to focus on philosophy, spirituality",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/ex-union-minister-karan-singh-resigns-from-congress-says-wants-to-focus-on-philosophy-spirituality",
+          "excerpt": "",
+          "published_at": "2027-01-02T11:41:47Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Veteran Congress leader Karan Singh resigns from party",
+          "url": "https://www.deccanherald.com/india/veteran-congress-leader-karan-singh-resigns-from-party-4275319",
+          "excerpt": "",
+          "published_at": "2027-01-02T09:50:47Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Veteran Congress leader Karan Singh resigns from party, says ‘no personal grievance or political ambition’ behind decision",
+          "url": "https://www.hindustantimes.com/india-news/veteran-congress-leader-karan-singh-resigns-from-party-says-no-personal-grievance-behind-decision-101798880778132.html",
+          "excerpt": "A longtime politician, scholar, and diplomat, Singh has served as a Member of Parliament in both the Lok Sabha and the Rajya Sabha.",
+          "published_at": "2027-01-02T09:32:24Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Karan Singh resigns from Congress membership",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/karan-singh-resigns-from-congress-primary-membership/articleshow/137243860.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:56:59Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "keralam-suspends-row-over-ayodhya-calendar-e176a77f",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Keralam Suspends Row over Ayodhya Calendar",
+        "split": "Scroll.in highlights the political angle. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Keralam is covered by deccan-herald, scroll, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "scroll",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Ayodhya is covered by scroll, the-news-minute.",
+            "sources": [
+              "scroll",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "scroll",
+            "label": "The Political Angle",
+            "gist": "Scroll.in foregrounds the political dimensions.",
+            "quote": "Keralam suspends 3 officials after row over Ayodhya temple consecration featuring in state calendar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Keralam calendar row: Government orders suspension of three officials, probe into conspiracy",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Political Angle",
+            "gist": "The News Minute foregrounds the political dimensions.",
+            "quote": "Keralam to suspend 3 officials over Ayodhya reconsecration day in govt calendar",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Keralam suspends 3 officials after row over Ayodhya temple consecration featuring in state calendar",
+          "url": "https://scroll.in/latest/1098141/keralam-suspends-3-officials-after-row-over-ayodhya-temple-consecration-featuring-in-state-calendar",
+          "excerpt": "Preliminary inquiry had found that there was a ‘conspiracy and deliberate attempt to tarnish the image of the government’, claimed the chief minister’s office.",
+          "published_at": "2027-01-02T14:00:26Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Keralam calendar row: Government orders suspension of three officials, probe into conspiracy",
+          "url": "https://www.deccanherald.com/india/keralam/keralam-calendar-row-escalates-as-government-orders-suspension-of-three-officials-probe-into-conspiracy-4275367",
+          "excerpt": "",
+          "published_at": "2027-01-02T12:04:36Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Keralam to suspend 3 officials over Ayodhya reconsecration day in govt calendar",
+          "url": "https://www.thenewsminute.com/kerala/keralam-to-suspend-3-officials-over-ayodhya-reconsecration-day-in-govt-calendar",
+          "excerpt": "Image featuring Kerala Chief Minister VD Satheesan in a white shirt, seated in a chair covered in a white towel with green stripes.",
+          "published_at": "2027-01-02T11:23:01Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "jammu-kashmir-avalanche-governor-orders-24x7-rescue-gurez-e4ef4519",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche Governor Orders 24x7 Rescue Gurez",
+        "split": "The Hindu puts the political angle first; NDTV puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by ndtv, scroll, the-hindu.",
+            "sources": [
+              "ndtv",
+              "scroll",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Governor is covered by ndtv, the-hindu.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "J&K is covered by ndtv, the-hindu.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Gurez avalanches: J&K Lieutenant Governor orders 24x7 joint operations centre to coordinate rescue efforts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Jammu & Kashmir Avalanche Updates: J&K Lt Governor Orders 24x7 Rescue Coordination Centre After Gurez Avalanches",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Gurez avalanches: J&K Lieutenant Governor orders 24x7 joint operations centre to coordinate rescue efforts",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gurez-avalanches-jk-lieutenant-governor-orders-24x7-joint-operations-centre-to-coordinate-rescue-efforts/article71883690.ece",
+          "excerpt": "",
+          "published_at": "2027-01-02T13:59:23Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: J&K Lt Governor Orders 24x7 Rescue Coordination Centre After Gurez Avalanches",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates: The Army said the Indian Air Force's Chinook helicopter is being employed to induct NDRF team from Sonarwain to Gund Gul Sheikh village to reinforce search and rescue efforts",
+          "published_at": "2027-01-02T08:47:49Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+          "url": "https://scroll.in/latest/1098131/another-avalanche-in-jammu-kashmirs-gurez-13-killed",
+          "excerpt": "While contact with the Abdulahan had been cut off since December 25, it remains unclear when the avalanche struck the village.",
+          "published_at": "2027-01-01T13:09:21Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "indigo-air-ai-akasa-cancel-flights-amid-west-asia-424b323b",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Indigo Air AI Akasa Cancel Flights amid West Asia",
+        "split": "The Hindu BusinessLine leads with the story; Mint foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Akasa is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Asia is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by businessline, deccan-herald, mint.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "IndiGo, Air India, AI Express, Akasa Air cancel 186 flights amid West Asia turmoil",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "US-Iran conflict: Air India diverts 19 flights, cancels Europe, Dubai; IndiGo, Akasa Air halt West Asia ops | Full list",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "IndiGo, Air India, AI Express and Akasa Air cancel 174 flights amid West Asia tensions",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "IndiGo, Air India, AI Express, Akasa Air cancel 186 flights amid West Asia turmoil",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-akasa-air-cancel-107-flights-amid-west-asia-turmoil/article71883025.ece",
+          "excerpt": "Many flights were also diverted, and disruptions impacted the travel plans of a large number of travellers",
+          "published_at": "2027-01-02T11:18:16Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "US-Iran conflict: Air India diverts 19 flights, cancels Europe, Dubai; IndiGo, Akasa Air halt West Asia ops | Full list",
+          "url": "https://www.livemint.com/news/world/usiran-conflict-air-india-diverts-19-flights-cancels-europe-dubai-indigo-akasa-air-halt-west-asia-ops-full-list-11798885702124.html",
+          "excerpt": "All three airlines are offering refunds or free rescheduling for cancelled flights and have urged flyers to check official updates before leaving for the airport.",
+          "published_at": "2027-01-02T10:53:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "IndiGo, Air India, AI Express and Akasa Air cancel 174 flights amid West Asia tensions",
+          "url": "https://www.deccanherald.com/india/indigo-air-india-ai-express-and-akasa-air-cancel-174-flights-amid-west-asia-tensions-4275268",
+          "excerpt": "",
+          "published_at": "2027-01-02T09:19:42Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "mumbai-local-train-russian-e46e9bad",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Mumbai Local Train Russian",
+        "split": "Deccan Herald highlights the story. Times of India leads with the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Mumbai is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Russian is covered by deccan-herald, times-of-india.",
+            "sources": [
+              "deccan-herald",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Mumbai local train stunt: Russian duo apprehended for risking lives with dangerous acts",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Legal Angle",
+            "gist": "Times of India foregrounds the legal and procedural angles.",
+            "quote": "Watch: Russian couple hangs from moving Mumbai local train buffers 'for fun'; detained",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Mumbai local train stunt: Russian duo apprehended for risking lives with dangerous acts",
+          "url": "https://www.deccanherald.com/india/maharashtra/mumbai-local-train-stunt-russian-duo-apprehended-for-risking-lives-with-dangerous-acts-4275581",
+          "excerpt": "",
+          "published_at": "2027-01-02T14:26:13Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Watch: Russian couple hangs from moving Mumbai local train buffers 'for fun'; detained",
+          "url": "https://timesofindia.indiatimes.com/city/mumbai/watch-russian-couple-hangs-from-moving-mumbai-local-train-buffers-for-fun-rpf-detains-both-at-dadar-station/articleshow/137244969.cms",
+          "excerpt": "Two Russian nationals were detained after performing stunts while hanging from a Western Railway train, police said. Train manager MA Sheikh alerted authorities, and RPF personnel apprehended the couple at Dadar station. They faced action under railway and criminal-law provisions, and officials will present them before a railway magistrate court. The couple told RPF officers they had done it for fun, while authorities investigate possible filming for social media.",
+          "published_at": "2027-01-02T09:52:15Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "bihar-reverses-women-quota-men-b1400e8b",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Bihar Reverses Women Quota Men",
+        "split": "Where Times of India sees the human angle, The New Indian Express sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Bihar is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Human Angle",
+            "gist": "Times of India foregrounds the human impact.",
+            "quote": "Bihar reverses order to fill women's quota vacancies with men, retains 35% reservation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Bihar CM reverses move to fill women’s quota posts with men",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Bihar reverses order to fill women's quota vacancies with men, retains 35% reservation",
+          "url": "https://timesofindia.indiatimes.com/india/bihar-reverses-order-to-fill-womens-quota-vacancies-with-men-retains-35-reservation/articleshow/137247738.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T14:13:44Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Bihar CM reverses move to fill women’s quota posts with men",
+          "url": "https://www.newindianexpress.com/states/bihar/2027/Jan/02/bihar-cm-reverses-move-to-fill-womens-quota-posts-with-men",
+          "excerpt": "",
+          "published_at": "2027-01-02T13:12:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "lawyers-body-justice-sharma-delimitation-commission-e6631cd3",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Lawyers Body Justice Sharma Delimitation Commission",
+        "split": "Where The Hindu sees the legal angle, Hindustan Times sees the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Association is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Commission is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Constitution is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Legal Angle",
+            "gist": "The Hindu foregrounds the legal and procedural angles.",
+            "quote": "Lawyers’ body opposes Justice Sharma heading Delimitation Commission, seeks cooling-off period for judges",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Lawyers’ body opposes Justice Sharma heading Delimitation Commission, seeks cooling-off period for judges",
+          "url": "https://www.thehindu.com/news/national/lawyers-body-opposes-justice-sharma-heading-delimitation-commission-seeks-cooling-off-period-for-judges/article71883595.ece",
+          "excerpt": "A representation by the Lawyers’ Association for Constitution says Justice Sharma’s acceptance of the post a month after he demitted office has dented public confidence in the judiciary",
+          "published_at": "2027-01-02T14:10:58Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson",
+          "url": "https://www.hindustantimes.com/india-news/lawyers-body-objects-to-justice-sharma-s-appointment-as-delimitation-commission-chairperson-101798872706623.html",
+          "excerpt": "The Lawyers Association for Constitution has urged CJI Surya Kant to oppose Justice Sharma’s appointment and impose a two-year bar on post-retirement government jobs.",
+          "published_at": "2027-01-02T06:51:46Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "rozgar-mela-hands-job-letters-97ff4bcb",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Rozgar Mela Hands Job Letters",
+        "split": "The Hindu puts the story first; The Hindu BusinessLine puts the policy angle first.",
+        "shared_facts": [
+          {
+            "fact": "Mela is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Pm-Vbry is covered by businessline, the-hindu.",
+            "sources": [
+              "businessline",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Mysuru Rozgar Mela hands out 261 Central govt. job letters",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Policy Angle",
+            "gist": "The Hindu BusinessLine foregrounds the policy implications.",
+            "quote": "Rozgar Mela: Modi hands out 71,000 job letters, disburses ₹3,900 crore under PM-VBRY",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Mysuru Rozgar Mela hands out 261 Central govt. job letters",
+          "url": "https://www.thehindu.com/news/national/karnataka/mysuru-rozgar-mela-hands-out-261-central-govt-job-letters/article71883722.ece",
+          "excerpt": "Postal Department accounts for 197 appointments; ₹4 crore disbursed as employment incentives to 5,464 employees and 65 employers under PM-VBRY",
+          "published_at": "2027-01-02T14:09:59Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Rozgar Mela: Modi hands out 71,000 job letters, disburses ₹3,900 crore under PM-VBRY",
+          "url": "https://www.thehindubusinessline.com/economy/rozgar-mela-modi-hands-out-71000-job-letters-disburses-3900-crore-under-pm-vbry/article71883394.ece",
+          "excerpt": "The latest initiative combines government recruitment with incentives for private employers, aiming to expand formal workforce participation and strengthen social security coverage",
+          "published_at": "2027-01-02T12:36:30Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    },
+    {
+      "slug": "implement-uniform-civil-code-from-makar-sankranti-cm-yadav-f8b7ce80",
+      "edition": "2027-01-02-2002",
+      "analysis": {
+        "headline": "Implement Uniform Civil Code from Makar Sankranti CM Yadav",
+        "split": "The New Indian Express highlights the story. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Code is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Makar is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Sankranti is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Uniform is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "MP to implement Uniform Civil Code from Makar Sankranti: CM Yadav",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Madhya Pradesh to implement Uniform Civil Code from Makar Sankranti: CM Yadav",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T14:32:23Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "MP to implement Uniform Civil Code from Makar Sankranti: CM Yadav",
+          "url": "https://www.newindianexpress.com/states/madhya-pradesh/2027/Jan/02/mp-to-implement-uniform-civil-code-from-makar-sankranti-cm-yadav-2",
+          "excerpt": "",
+          "published_at": "2027-01-02T14:03:05Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Madhya Pradesh to implement Uniform Civil Code from Makar Sankranti: CM Yadav",
+          "url": "https://www.deccanherald.com/india/madhya-pradesh/madhya-pradesh-to-implement-uniform-civil-code-from-makar-sankranti-cm-yadav-4275554",
+          "excerpt": "",
+          "published_at": "2027-01-02T13:55:06Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T14:32:23Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 15,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "newslaundry",
+        "name": "Newslaundry",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 325,
+    "articles_fresh": 308,
+    "clusters_found": 25,
+    "stories_published": 12,
+    "deterministic_stories": 12,
+    "cached_stories": 0,
+    "theme_slot": "night",
+    "theme_angle": "general",
+    "stories_cap": 12,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403",
+      "Newslaundry: ValueError: No entries found in feed"
+    ]
+  }
+}
