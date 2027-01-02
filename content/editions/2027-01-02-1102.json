@@ -1,0 +1,1676 @@
+{
+  "id": "2027-01-02-1102",
+  "generated_at": "2027-01-02T05:32:24Z",
+  "generated_at_ist": "2027-01-02T11:02+05:30",
+  "stories": [
+    {
+      "slug": "mother-bombs-used-against-iran-93077abf",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Mother Bombs Used against Iran",
+        "split": "Where Mint sees the story, The Economic Times sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times, mint, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mother is covered by businessline, economic-times, mint, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bombs is covered by businessline, economic-times, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Moab is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "What's 'Mother of All Bombs', US used against Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+          "url": "https://www.livemint.com/news/world/what-is-mother-of-all-bombs-all-about-the-powerful-non-nuclear-weapon-reportedly-used-by-us-against-iran-11798866735350.html",
+          "excerpt": "The United States has reportedly used its Massive Ordnance Air Blast (MOAB), also known as the Mother of All Bombs, in renewed strikes against Iran.",
+          "published_at": "2027-01-02T05:27:58Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "What's 'Mother of All Bombs', US used against Iran?",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/us-drops-mother-of-all-bombs-on-iran-whats-moab-is-it-a-nuclear-bomb-its-destruction-power-and-how-it-differs-from-father-of-all-bombs/articleshow/137239008.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:34:50Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+          "url": "https://timesofindia.indiatimes.com/defence/international/us-deploys-mother-of-all-bombs-against-iran-what-is-the-moab/articleshow/137238599.cms",
+          "excerpt": "The United States used a MOAB against an IRGC target on an island in Hormuz. CENTCOM said renewed Operation Epic Fury opened with strikes on facilities threatening commercial shipping routes. The bomb creates an above-ground blast, damaging exposed structures, but cannot penetrate deeply buried facilities. Officials said a C-130 delivered it, while reports identified an MC-130, suggesting US flight-route control.",
+          "published_at": "2027-01-02T03:47:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+          "url": "https://www.thehindubusinessline.com/news/world/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report/article71882571.ece",
+          "excerpt": "The MOAB, which is the largest non-nuclear bomb in the US arsenal, has not been used in 10 years since operations in Afghanistan",
+          "published_at": "2027-01-02T03:41:39Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294",
+          "excerpt": "The fresh US, Israel strikes on Iran has escalated the Middle East war, which began last year (File)",
+          "published_at": "2027-01-02T03:13:32Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "iran-nuclear-negotiator-saeed-jalili-killed-israel-strikes-63e43f62",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Iran Nuclear Negotiator Saeed Jalili Killed Israel Strikes",
+        "split": "The New Indian Express puts the human angle first; Mint puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Jalili is covered by economic-times, mint, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Us-Israel is covered by economic-times, mint, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Iran is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Saeed is covered by mint, new-indian-express.",
+            "sources": [
+              "mint",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Political Angle",
+            "gist": "Mint foregrounds the political dimensions.",
+            "quote": "Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "Senior Iran leader Jalili killed in US-Israel strike",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/02/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:18:42Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran",
+          "url": "https://www.livemint.com/news/world/who-was-saeed-jalili-irans-hardliner-and-former-chief-nuclear-negotiator-killed-in-us-israel-joint-strikes-in-tehran-11798861737243.html",
+          "excerpt": "Former nuclear negotiator Saeed Jalili was killed alongside his wife and son in US-Israeli strikes, Iranian media reported. A prominent hardliner and former presidential candidate, Jalili played a key role in Tehran's nuclear diplomacy and security establishment.",
+          "published_at": "2027-01-02T03:58:02Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Senior Iran leader Jalili killed in US-Israel strike",
+          "url": "https://economictimes.indiatimes.com/news/defence/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei/articleshow/137238144.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T03:16:21Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "bengal-blast-dewatering-exercise-underway-feared-trapped-08ca46ed",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Bengal Blast Dewatering Exercise Underway Feared Trapped",
+        "split": "The New Indian Express leads with the story; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bengal is covered by businessline, deccan-herald, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Dewatering is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Dewatering exercise underway at blast-hit Bengal mine; 19 still feared trapped",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Bengal mine blast: 19 feared trapped as dewatering continues",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Bengal mine blast: Dewatering exercise underway, 19 still feared trapped",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Dewatering exercise underway at blast-hit Bengal mine; 19 still feared trapped",
+          "url": "https://www.newindianexpress.com/states/west-bengal/2027/Jan/02/dewatering-exercise-underway-at-blast-hit-bengal-mine-19-still-feared-trapped",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:14:30Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Bengal mine blast: 19 feared trapped as dewatering continues",
+          "url": "https://www.deccanherald.com/india/bengal-mine-blast-19-feared-trapped-as-dewatering-continues-4275137",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:03:06Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Bengal mine blast: Dewatering exercise underway, 19 still feared trapped",
+          "url": "https://www.thehindubusinessline.com/news/bengal-mine-blast-dewatering-exercise-underway-19-still-feared-trapped/article71882593.ece",
+          "excerpt": "Three mine rescue teams are currently deployed underground, while two others remain on standby, according to the latest bulletin issued by Eastern Coalfields Ltd (ECL)",
+          "published_at": "2027-01-02T03:57:16Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "keralam-calendar-ayodhya-consecration-cm-orders-probe-b4317b60",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Keralam Calendar Ayodhya Consecration CM Orders Probe",
+        "split": "The Hindu leads with the political angle; The News Minute foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Ayodhya is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Satheesan is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Kerala is covered by deccan-herald, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Keralam is covered by the-hindu, the-news-minute.",
+            "sources": [
+              "the-hindu",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Keralam govt calendar lists Ayodhya consecration day, RSS leader’s birth anniversary; CM orders probe",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+          "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+          "excerpt": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar",
+          "published_at": "2027-01-02T05:13:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Keralam govt calendar lists Ayodhya consecration day, RSS leader’s birth anniversary; CM orders probe",
+          "url": "https://www.thenewsminute.com/kerala/keralam-govt-calendar-lists-ayodhya-consecration-day-rss-leaders-birth-anniversary-cm-orders-probe",
+          "excerpt": "The Kerala government calendar and VD Satheesan during the release",
+          "published_at": "2027-01-02T03:51:47Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+          "url": "https://www.deccanherald.com/india/keralam/row-over-ayodhya-consecration-day-in-keralas-2027-calendar-cm-satheesan-orders-probe-4274836",
+          "excerpt": "",
+          "published_at": "2027-01-01T17:32:03Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "issues-advisory-israel-iran-avoid-travel-86859638",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Issues Advisory Israel Iran Avoid Travel",
+        "split": "Where The Economic Times sees the story, NDTV sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Israel is covered by economic-times, hindustan-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Indians is covered by economic-times, hindustan-times.",
+            "sources": [
+              "economic-times",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India issues travel advisory for Indians in Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US, Israel-Iran War Live Updates: \"Avoid Travel, Airspace Closed\", India Issues Advisory For Citizens In Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "India issues advisory for nationals in Israel, Iran: ‘Remain indoors, avoid unnecessary travel’",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "India issues travel advisory for Indians in Israel",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-india-issues-advisory-for-indians-in-israel-urges-caution-and-warns-against-non-essential-travel/articleshow/137239169.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:38:43Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US, Israel-Iran War Live Updates: \"Avoid Travel, Airspace Closed\", India Issues Advisory For Citizens In Israel",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168",
+          "excerpt": "US, Israel-Iran War Live Updates: Rocket trails seen over Israeli city of Netanya",
+          "published_at": "2027-01-02T04:18:13Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "India issues advisory for nationals in Israel, Iran: ‘Remain indoors, avoid unnecessary travel’",
+          "url": "https://www.hindustantimes.com/india-news/india-issues-advisory-for-nationals-in-israel-stay-near-shelters-do-not-proceed-to-ben-gurion-airport-101798862133980.html",
+          "excerpt": "The embassy of India in Israel issued a travel advisory for Indians travelling to Israel on January 2",
+          "published_at": "2027-01-02T04:08:13Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "gst-collections-rise-december-b153866f",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "The New Indian Express leads with the economic angle; The Hindu BusinessLine foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Import revenues give December GST collections a 24% lift",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Import revenues give December GST collections a 24% lift",
+          "url": "https://www.newindianexpress.com/business/2027/Jan/02/import-revenues-give-december-gst-collections-a-24-lift",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:17:33Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+          "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+          "excerpt": "Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027",
+          "published_at": "2027-01-01T16:28:47Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+          "url": "https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html",
+          "excerpt": "Gross GST collections reached ₹19.1 trillion in April-December, with December revenue rising 24% to ₹2.16 trillion on strong import-related receipts.",
+          "published_at": "2027-01-01T08:10:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "air-indigo-international-flights-face-9d035ad2",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Air Indigo International Flights Face",
+        "split": "The Hindu leads with the story; Mint foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Asia is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "West is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+          "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+          "excerpt": "Air India Express, which has significant operations to Gulf countries, said in a post on X that some of its flights to and from the region may be delayed, rerouted or cancelled",
+          "published_at": "2027-01-02T05:21:54Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+          "url": "https://www.livemint.com/news/india/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions-international-flights-may-face-delays-cancellations-11798860025180.html",
+          "excerpt": "Amid rising tensions in West Asia, Air India issued a travel advisory warning of possible disruptions to international flights. The airline advised passengers to check its website for updates.",
+          "published_at": "2027-01-02T03:23:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "dubai-airport-flights-1b99b104",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Dubai Airport Flights",
+        "split": "The Hindu BusinessLine reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Dubai airport says some flights are delayed or cancelled",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Dubai Airport closed? What's the status of flights?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Dubai airport says some flights are delayed or cancelled",
+          "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+          "excerpt": "The US and Israel launched airstrikes on Iran ‌on Friday, marking a major ‌resumption ⁠of military hostilities in the 10-month-old ⁠war after months of deadlocked talks",
+          "published_at": "2027-01-02T05:06:33Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Dubai Airport closed? What's the status of flights?",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/dubai-airport-closed-whats-the-status-of-emirates-flights-heres-what-we-know-so-far/articleshow/137238740.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:06:25Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "chance-khamenei-killed-trump-6c1a6348",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Chance Khamenei Killed Trump",
+        "split": "NDTV puts the political angle first; The Economic Times puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Khamenei is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Trump is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "50-50 Or 70-30 Chance Mojtaba Khamenei, IRGC Chief Killed In Attack': Trump",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "70-30 chance that Khamenei has been killed: Trump",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "'50-50 Or 70-30 Chance Mojtaba Khamenei, IRGC Chief Killed In Attack': Trump",
+          "url": "https://www.ndtv.com/world-news/50-50-trump-on-chances-of-mojtaba-khamenei-irgc-chief-ahmad-vahidi-being-killed-in-strike-12540523",
+          "excerpt": "Israel's Channel 12 also reported that Khamenei and Vahidi were targeted in the latest strikes.",
+          "published_at": "2027-01-02T04:57:42Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "70-30 chance that Khamenei has been killed: Trump",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/70-30-chance-that-iranian-leader-mojtaba-khamenei-has-been-killed-in-us-israel-strikes-claims-trump/articleshow/137238912.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:13:56Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "meghalaya-coal-blast-rescue-called-3fe16aa9",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Meghalaya Coal Blast Rescue Called",
+        "split": "NDTV leads with the human angle; Hindustan Times foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Meghalaya is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Meghalaya Coal Mine Blast Rescue Ops Called Off After Over A Week",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Meghalaya Coal Mine Blast Rescue Ops Called Off After Over A Week",
+          "url": "https://www.ndtv.com/india-news/meghalaya-coal-mine-blast-rescue-ops-called-off-after-over-a-week-12540772",
+          "excerpt": "Even as the rescue operation has ended, the police investigation into the blast continues.",
+          "published_at": "2027-01-02T04:57:16Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+          "url": "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
+          "excerpt": "Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.",
+          "published_at": "2027-01-01T16:12:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "sabarimala-pilgrim-from-andhra-dies-of-cardiac-arrest-48396884",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Sabarimala Pilgrim from Andhra Dies of Cardiac Arrest",
+        "split": "Deccan Herald leads with the story; The Hindu foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Andhra is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sabarimala is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sabarimala: Pilgrim from Andhra dies of cardiac arrest",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Sabarimala: Pilgrim from Andhra dies of cardiac arrest",
+          "url": "https://www.deccanherald.com/india/keralam/kl-sabarimala-death-4275106",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:42:37Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+          "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-from-andhra-pradesh-dies-of-cardiac-arrest-at-pampa/article71882596.ece",
+          "excerpt": "The deceased was identified as Polisetti Giri Babu of Krishna district",
+          "published_at": "2027-01-02T04:13:54Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "israel-launch-strikes-on-iran-11f74a55",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Israel Launch Strikes on Iran",
+        "split": "The Quint reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Israel is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Strikes is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Story",
+            "gist": "The Quint covers the event from its own angle.",
+            "quote": "US-Israel Launch Strikes On Iran, Iran Retaliates Regionally",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "thequint",
+          "source_name": "The Quint",
+          "title": "US-Israel Launch Strikes On Iran, Iran Retaliates Regionally",
+          "url": "https://www.thequint.com/news/breaking-news/us-israel-strikes-iran-iran-retaliates-regionally",
+          "excerpt": "US and Israel launch major strikes on Iran; Iran retaliates with missile attacks across Middle East.",
+          "published_at": "2027-01-02T04:26:30Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes",
+          "url": "https://www.ndtv.com/world-news/explosions-heard-in-tehran-isfahan-amid-growing-tensions-with-us-12540109",
+          "excerpt": "Iranian state media reported explosions across the nation, early Saturday. (File)",
+          "published_at": "2027-01-02T01:05:06Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "trump-iran-supreme-leader-30846412",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Trump Iran Supreme Leader",
+        "split": "Where The New Indian Express sees the legal angle, Times of India sees the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Trump is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Legal Angle",
+            "gist": "The New Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Trump tells NYT new US attacks may have hit Iran's supreme leader",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Legal Angle",
+            "gist": "Times of India foregrounds the legal and procedural angles.",
+            "quote": "Supreme Leader and IRGC squandered chances': Trump after fresh US strikes on Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Trump tells NYT new US attacks may have hit Iran's supreme leader",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/02/trump-tells-nyt-new-us-attacks-may-have-hit-irans-supreme-leader",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:15:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Supreme Leader and IRGC squandered chances': Trump after fresh US strikes on Iran",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/fresh-blasts-reported-across-iran-after-trump-warns-tehran-against-misbehaving/articleshow/137236088.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T23:13:13Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "iran-material-to-arm-chemical-weapon-ccf35de5",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Iran Material to Arm Chemical Weapon",
+        "split": "NDTV leads with the story; The Hindu BusinessLine foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US Claims Iran Was Weeks Away From Material To Arm Chemical Weapon",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US suggests Iran was weeks from having material to arm chemical weapon",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US Claims Iran Was Weeks Away From Material To Arm Chemical Weapon",
+          "url": "https://www.ndtv.com/world-news/us-iran-israel-war-us-claims-iran-was-weeks-away-from-material-to-arm-chemical-weapon-12540650",
+          "excerpt": "The strikes marked a major escalation in a conflict that has already rattled the global economy",
+          "published_at": "2027-01-02T04:11:53Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "US suggests Iran was weeks from having material to arm chemical weapon",
+          "url": "https://www.thehindubusinessline.com/news/world/us-suggests-iran-was-weeks-from-having-material-to-arm-chemical-weapon/article71882592.ece",
+          "excerpt": "Iran has long denied having chemical weapons",
+          "published_at": "2027-01-02T04:09:00Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "drops-mother-bombs-on-iran-2cce7fc1",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Drops Mother Bombs on Iran",
+        "split": "NDTV puts the story first; The Economic Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Mother is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Double Epic Fury\": Trump As US Drops 'Mother Of All Bombs' On Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "America drops 'Mother of all bombs' on Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "\"Double Epic Fury\": Trump As US Drops 'Mother Of All Bombs' On Iran",
+          "url": "https://www.ndtv.com/world-news/us-iran-isreal-war-long-wait-is-over-us-president-donald-trump-on-renewed-attacks-on-iran-mojtana-khamenei-target-12540334",
+          "excerpt": "Donald Trump posted a lengthy statement on social media platform Truth Social",
+          "published_at": "2027-01-02T04:00:24Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "America drops 'Mother of all bombs' on Iran",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T00:42:19Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "avalanche-in-jammu-kashmir-gurez-e4ef4519",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Avalanche in Jammu Kashmir Gurez",
+        "split": "NDTV highlights the story. Scroll.in leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: Gurez Put On Highest Avalanche Alert For 2 Days",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates",
+          "published_at": "2027-01-02T03:16:19Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+          "url": "https://scroll.in/latest/1098131/another-avalanche-in-jammu-kashmirs-gurez-13-killed",
+          "excerpt": "While contact with the Abdulahan had been cut off since December 25, it remains unclear when the avalanche struck the village.",
+          "published_at": "2027-01-01T13:09:21Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "israel-iran-mojtaba-khamenei-strikes-9ecd8962",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Israel Iran Mojtaba Khamenei Strikes",
+        "split": "NDTV reads it as the human angle. Times of India reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran'S is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Khamenei is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Israel tried to assassinate Iran's Mojtaba Khamenei during fresh strikes: Report",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report",
+          "url": "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-other-top-leaders-targeted-in-new-us-israel-strikes-report-12540343",
+          "excerpt": "Mojtaba Khamenei has not appeared on camera since the attacks killed his father, Ali Khamenei.",
+          "published_at": "2027-01-02T01:57:16Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Israel tried to assassinate Iran's Mojtaba Khamenei during fresh strikes: Report",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/israel-tries-to-assassinate-mojtaba-khamenei-as-us-iran-war-intensifies-report/articleshow/137237121.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T01:45:39Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "1988-case-against-rajasthan-bjp-president-58aa74ea",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "1988 Case against Rajasthan BJP President",
+        "split": "The Hindu leads with the political angle; Hindustan Times foregrounds the legal angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bjp is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Court is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "High is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Pali is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+          "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+          "excerpt": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+          "published_at": "2027-01-01T20:48:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+          "url": "https://www.hindustantimes.com/india-news/change-of-govt-can-t-end-trial-rajasthan-hc-reopens-1988-case-against-bjp-state-president-ex-mla-101798822977667.html",
+          "excerpt": "The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.",
+          "published_at": "2027-01-01T17:36:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "rbi-cyber-threats-4284ff3e",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "RBI Cyber Threats",
+        "split": "The Hindu BusinessLine reads it as the economic angle. The Economic Times reads it as the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Rbi is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "RBI backs banks' resilience amid rising cyber threats",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/article71881108.ece",
+          "excerpt": "All the positions will be based in Mumbai. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector",
+          "published_at": "2027-01-01T16:09:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "RBI backs banks' resilience amid rising cyber threats",
+          "url": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T12:14:57Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    },
+    {
+      "slug": "sunil-kumar-singh-takes-charge-as-cbdt-6f09af5b",
+      "edition": "2027-01-02-1102",
+      "analysis": {
+        "headline": "Sunil Kumar Singh Takes Charge as CBDT",
+        "split": "Where Mint sees the economic angle, The Economic Times sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Cbdt is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Singh is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Sunil is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chair",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
+          "url": "https://www.livemint.com/news/sunil-kumar-singh-takes-charge-as-cbdt-chairman-ahead-of-union-budget-11798804358626.html",
+          "excerpt": "Singh takes charge a month before the FY28 Union budget, with implementing the new Income Tax Act, advancing direct tax reforms, and strengthening technology-led tax administration among the department’s key priorities.",
+          "published_at": "2027-01-01T14:03:55Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Sunil Kumar Singh takes charge as CBDT chair",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/sunil-kumar-singh-takes-charge-as-cbdt-chairman-succeeds-agrawal/articleshow/137222941.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T11:18:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T05:32:24Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 16,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      }
+    ],
+    "articles_fetched": 326,
+    "articles_fresh": 308,
+    "clusters_found": 20,
+    "stories_published": 20,
+    "deterministic_stories": 17,
+    "cached_stories": 3,
+    "theme_slot": "evening",
+    "theme_angle": "general",
+    "stories_cap": 20,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403"
+    ]
+  }
+}

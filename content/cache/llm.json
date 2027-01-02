@@ -1,6 +1,852 @@
 {
   "version": 1,
   "entries": {
+    "d62abd80f2043482820cda93": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Mother Bombs Used against Iran",
+        "split": "Where Mint sees the story, The Economic Times sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times, mint, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mother is covered by businessline, economic-times, mint, ndtv, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bombs is covered by businessline, economic-times, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Moab is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "What's 'Mother of All Bombs', US used against Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "a59b531c05574b19ef35508f": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Iran Nuclear Negotiator Saeed Jalili Killed Israel Strikes",
+        "split": "The New Indian Express puts the human angle first; Mint puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Jalili is covered by economic-times, mint, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Us-Israel is covered by economic-times, mint, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Iran is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Saeed is covered by mint, new-indian-express.",
+            "sources": [
+              "mint",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Political Angle",
+            "gist": "Mint foregrounds the political dimensions.",
+            "quote": "Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "Senior Iran leader Jalili killed in US-Israel strike",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "9acdd22e58f11753e5b9124a": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Bengal Blast Dewatering Exercise Underway Feared Trapped",
+        "split": "The New Indian Express leads with the story; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bengal is covered by businessline, deccan-herald, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Dewatering is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Dewatering exercise underway at blast-hit Bengal mine; 19 still feared trapped",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Bengal mine blast: 19 feared trapped as dewatering continues",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Bengal mine blast: Dewatering exercise underway, 19 still feared trapped",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "be063453ee1a2171ae50f29e": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Keralam Calendar Ayodhya Consecration CM Orders Probe",
+        "split": "The Hindu leads with the political angle; The News Minute foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Ayodhya is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Satheesan is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Kerala is covered by deccan-herald, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Keralam is covered by the-hindu, the-news-minute.",
+            "sources": [
+              "the-hindu",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Keralam govt calendar lists Ayodhya consecration day, RSS leader’s birth anniversary; CM orders probe",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "cbac8c645743201375d83377": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Issues Advisory Israel Iran Avoid Travel",
+        "split": "Where The Economic Times sees the story, NDTV sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Israel is covered by economic-times, hindustan-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Indians is covered by economic-times, hindustan-times.",
+            "sources": [
+              "economic-times",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India issues travel advisory for Indians in Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US, Israel-Iran War Live Updates: \"Avoid Travel, Airspace Closed\", India Issues Advisory For Citizens In Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "India issues advisory for nationals in Israel, Iran: ‘Remain indoors, avoid unnecessary travel’",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "a525cd12b942d8ddc64e404b": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "The New Indian Express leads with the economic angle; The Hindu BusinessLine foregrounds the economic angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint, new-indian-express.",
+            "sources": [
+              "businessline",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Economic Angle",
+            "gist": "The New Indian Express foregrounds the economic impact.",
+            "quote": "Import revenues give December GST collections a 24% lift",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "274e3be0a3aeff8f9f2c2c25": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Air Indigo International Flights Face",
+        "split": "The Hindu leads with the story; Mint foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Asia is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "West is covered by mint, the-hindu.",
+            "sources": [
+              "mint",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "70e1c33587b5d988fc7b7f74": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Dubai Airport Flights",
+        "split": "The Hindu BusinessLine reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Dubai airport says some flights are delayed or cancelled",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Dubai Airport closed? What's the status of flights?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "9a456b49717f7e1e006e5cc4": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Chance Khamenei Killed Trump",
+        "split": "NDTV puts the political angle first; The Economic Times puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Khamenei is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Trump is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "50-50 Or 70-30 Chance Mojtaba Khamenei, IRGC Chief Killed In Attack': Trump",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "70-30 chance that Khamenei has been killed: Trump",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "c392f3dd55e371fbb3f71d5c": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Meghalaya Coal Blast Rescue Called",
+        "split": "NDTV leads with the human angle; Hindustan Times foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Meghalaya is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Meghalaya Coal Mine Blast Rescue Ops Called Off After Over A Week",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "2383ad838eb10c7142068f43": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Sabarimala Pilgrim from Andhra Dies of Cardiac Arrest",
+        "split": "Deccan Herald leads with the story; The Hindu foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Andhra is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sabarimala is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sabarimala: Pilgrim from Andhra dies of cardiac arrest",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "9bf9b240da9bd9cbdb4d3393": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Israel Launch Strikes on Iran",
+        "split": "The Quint reads it as the story. NDTV reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Israel is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Strikes is covered by ndtv, thequint.",
+            "sources": [
+              "ndtv",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "thequint",
+            "label": "The Story",
+            "gist": "The Quint covers the event from its own angle.",
+            "quote": "US-Israel Launch Strikes On Iran, Iran Retaliates Regionally",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Multiple Explosions Heard Across Iran As US, Israel Launch New Strikes",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "61c70374215ca26790001217": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Trump Iran Supreme Leader",
+        "split": "Where The New Indian Express sees the legal angle, Times of India sees the legal angle.",
+        "shared_facts": [
+          {
+            "fact": "Trump is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Legal Angle",
+            "gist": "The New Indian Express foregrounds the legal and procedural angles.",
+            "quote": "Trump tells NYT new US attacks may have hit Iran's supreme leader",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Legal Angle",
+            "gist": "Times of India foregrounds the legal and procedural angles.",
+            "quote": "Supreme Leader and IRGC squandered chances': Trump after fresh US strikes on Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "5d6af63a7bb03c874ebcb52e": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Iran Material to Arm Chemical Weapon",
+        "split": "NDTV leads with the story; The Hindu BusinessLine foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US Claims Iran Was Weeks Away From Material To Arm Chemical Weapon",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US suggests Iran was weeks from having material to arm chemical weapon",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "20d55102a4798ebcfc76f2a0": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Drops Mother Bombs on Iran",
+        "split": "NDTV puts the story first; The Economic Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Mother is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Double Epic Fury\": Trump As US Drops 'Mother Of All Bombs' On Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "America drops 'Mother of all bombs' on Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "0dc5f2a94392ae4c53653a80": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Israel Iran Mojtaba Khamenei Strikes",
+        "split": "NDTV reads it as the human angle. Times of India reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran'S is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Khamenei is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Iran's Mojtaba Khamenei, Other Top Leaders Targeted In New US-Israel Strikes: Report",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Israel tried to assassinate Iran's Mojtaba Khamenei during fresh strikes: Report",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
+    "2a1b4c33043e8182c30beb34": {
+      "created_at": "2027-01-02T05:32:24Z",
+      "analysis": {
+        "headline": "Sunil Kumar Singh Takes Charge as CBDT",
+        "split": "Where Mint sees the economic angle, The Economic Times sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Cbdt is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Singh is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Sunil is covered by economic-times, mint.",
+            "sources": [
+              "economic-times",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chairman ahead of Union budget",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Sunil Kumar Singh takes charge as CBDT chair",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      }
+    },
     "08faf751294a350afacb1ab4": {
       "created_at": "2027-01-02T00:32:21Z",
       "analysis": {
