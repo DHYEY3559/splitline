@@ -1,0 +1,1896 @@
+{
+  "id": "2027-01-02-1502",
+  "generated_at": "2027-01-02T09:32:45Z",
+  "generated_at_ist": "2027-01-02T15:02+05:30",
+  "stories": [
+    {
+      "slug": "trade-deals-open-markets-abroad-jobs-at-home-pm-modi-53e3d928",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Trade Deals Open Markets Abroad Jobs at Home PM Modi",
+        "split": "Times of India highlights the story. NDTV leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by businessline, ndtv, new-indian-express, the-hindu, times-of-india.",
+            "sources": [
+              "businessline",
+              "ndtv",
+              "new-indian-express",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "India'S is covered by businessline, new-indian-express, the-hindu.",
+            "sources": [
+              "businessline",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Policy Angle",
+            "gist": "The Hindu foregrounds the policy implications.",
+            "quote": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
+          "url": "https://timesofindia.indiatimes.com/india/markets-abroad-jobs-at-home-pm-modi-hails-mega-trade-deals-at-rozgar-mela/articleshow/137242576.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T07:50:40Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
+          "url": "https://www.ndtv.com/india-news/trade-deals-will-open-markets-abroad-create-jobs-at-home-pm-narendra-modi-at-rozgar-mela-12541221",
+          "excerpt": "PM Modi said the government had taken several steps to simplify recruitment procedures",
+          "published_at": "2027-01-02T07:26:02Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+          "url": "https://www.thehindubusinessline.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882823.ece",
+          "excerpt": "He said the country's development journey was gathering pace and the latest economic figures reflected India's growing capabilities",
+          "published_at": "2027-01-02T06:59:34Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+          "url": "https://www.thehindu.com/news/national/indias-trade-deals-mean-markets-abroad-jobs-at-home-pm-modi/article71882824.ece",
+          "excerpt": "The Prime Minister disbursed employment incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY)",
+          "published_at": "2027-01-02T06:52:57Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "India's trade agreements open up markets abroad, create jobs at home: PM Modi",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/indias-trade-agreements-open-up-markets-abroad-create-jobs-at-home-pm-modi",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:38:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "mother-bombs-non-nuclear-used-on-iran-283261d7",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Mother Bombs Non Nuclear Used on Iran",
+        "split": "The Hindu BusinessLine highlights the story. Mint leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bombs is covered by economic-times, mint, times-of-india.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mother is covered by economic-times, mint, times-of-india.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Moab is covered by mint, times-of-india.",
+            "sources": [
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "What is ‘mother of all bombs’, the deadliest non-nuclear bomb US used on Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "What's 'Mother of All Bombs', US used against Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "What is ‘mother of all bombs’, the deadliest non-nuclear bomb US used on Iran?",
+          "url": "https://www.thehindubusinessline.com/news/world/what-is-mother-of-all-bombs-the-deadliest-non-nuclear-bomb-us-used-on-iran/article71882687.ece",
+          "excerpt": "The 21,000-pound munition is considered to be the most powerful non-nuclear bomb in the US military arsenal",
+          "published_at": "2027-01-02T09:07:26Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+          "url": "https://www.livemint.com/news/world/what-is-mother-of-all-bombs-all-about-the-powerful-non-nuclear-weapon-reportedly-used-by-us-against-iran-11798866735350.html",
+          "excerpt": "The United States has reportedly used its Massive Ordnance Air Blast (MOAB), also known as the Mother of All Bombs, in renewed strikes against Iran.",
+          "published_at": "2027-01-02T05:27:58Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "What's 'Mother of All Bombs', US used against Iran?",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/us-drops-mother-of-all-bombs-on-iran-whats-moab-is-it-a-nuclear-bomb-its-destruction-power-and-how-it-differs-from-father-of-all-bombs/articleshow/137239008.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:34:50Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+          "url": "https://timesofindia.indiatimes.com/defence/international/us-deploys-mother-of-all-bombs-against-iran-what-is-the-moab/articleshow/137238599.cms",
+          "excerpt": "The United States used a MOAB against an IRGC target on an island in Hormuz. CENTCOM said renewed Operation Epic Fury opened with strikes on facilities threatening commercial shipping routes. The bomb creates an above-ground blast, damaging exposed structures, but cannot penetrate deeply buried facilities. Officials said a C-130 delivered it, while reports identified an MC-130, suggesting US flight-route control.",
+          "published_at": "2027-01-02T03:47:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "west-asia-war-pm-modi-urges-restraint-risk-ec0dcd84",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "West Asia War PM Modi Urges Restraint Risk",
+        "split": "Scroll.in reads it as the story. The Hindu BusinessLine reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Asia is covered by businessline, hindustan-times, indian-express, scroll.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "indian-express",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Modi is covered by businessline, hindustan-times, indian-express, scroll.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "indian-express",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "West is covered by businessline, hindustan-times, indian-express, scroll.",
+            "sources": [
+              "businessline",
+              "hindustan-times",
+              "indian-express",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Indians is covered by businessline, indian-express.",
+            "sources": [
+              "businessline",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "scroll",
+            "label": "The Story",
+            "gist": "Scroll.in covers the event from its own angle.",
+            "quote": "West Asia war: PM Modi urges restraint, says fresh strikes put global energy security at risk",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Renewed attacks in West Asia: PM Modi urges all to exercise restraint, prevent further escalation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Safety of Indians, seafarers top priority, says PM Modi as West Asia war resumes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "‘Stability at risk’: Modi urges restraint amid West Asia tension, says India ready to help restore peace",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "West Asia war: PM Modi urges restraint, says fresh strikes put global energy security at risk",
+          "url": "https://scroll.in/latest/1098139/west-asia-war-pm-modi-urges-restraint-says-fresh-strikes-put-global-energy-security-at-risk",
+          "excerpt": "After the United States and Israel struck Iran, Tehran targeted Washington’s allies, including the United Arab Emirates, Saudi Arabia, Qatar and Kuwait.",
+          "published_at": "2027-01-02T09:03:59Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Renewed attacks in West Asia: PM Modi urges all to exercise restraint, prevent further escalation",
+          "url": "https://www.thehindubusinessline.com/news/renewed-attacks-in-west-asia-pm-modi-urges-all-to-exercise-restraint-prevent-further-escalation/article71882868.ece",
+          "excerpt": "PM reiterates the safety and security of Indians across the region, including our seafarers, remain India’s highest priority",
+          "published_at": "2027-01-02T07:14:35Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Safety of Indians, seafarers top priority, says PM Modi as West Asia war resumes",
+          "url": "https://indianexpress.com/article/india/pm-modi-on-indians-sailors-safety-cabinet-security-meeting-west-asia-war-11030469/",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:55:53Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "‘Stability at risk’: Modi urges restraint amid West Asia tension, says India ready to help restore peace",
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-deeply-concerned-by-west-asia-tensions-says-safety-of-indians-highest-priority-us-iran-war-101798872603631.html",
+          "excerpt": "PM Modi said the safety and security of Indian citizens across the region, including seafarers, remained the government’s highest priority.",
+          "published_at": "2027-01-02T06:53:26Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "national-killed-in-dubai-after-missile-debris-fall-nad-c403a8d0",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "National Killed in Dubai after Missile Debris Fall Nad Sheba Area",
+        "split": "Hindustan Times reads it as the human angle. Scroll.in reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by hindustan-times, mint, new-indian-express, scroll.",
+            "sources": [
+              "hindustan-times",
+              "mint",
+              "new-indian-express",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Iran is covered by hindustan-times, scroll.",
+            "sources": [
+              "hindustan-times",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Nad is covered by mint, new-indian-express.",
+            "sources": [
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Sheba is covered by mint, new-indian-express.",
+            "sources": [
+              "mint",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Dubai attack news LIVE: Indian killed in UAE city amid fresh US-Israel strikes on Iran; PM Modi to chair security meet",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Indian national killed in Dubai after missile debris fall on building in Nad Al Sheba area",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Dubai attack news LIVE: Indian killed in UAE city amid fresh US-Israel strikes on Iran; PM Modi to chair security meet",
+          "url": "https://www.hindustantimes.com/india-news/dubai-attack-news-live-updates-nad-al-sheba-kuwait-dubai-war-uae-missiles-india-advisory-flights-airspace-iran-war-101798878913655.html",
+          "excerpt": "Dubai attack news LIVE: The attack comes nearly a year after the city, considered one of the safest in the world, saw unprecedented threats due to Iran's retaliation to the US-Israeli Feb 2026 strikes that sparked war that has since then not stopped despite intermittent efforts for peace.",
+          "published_at": "2027-01-02T08:43:58Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+          "url": "https://scroll.in/latest/1098134/updates-us-israel-resume-strikes-on-iran",
+          "excerpt": "Tehran targeted Washington’s allies in West Asia, including the UAE, Saudi Arabia, Qatar and Kuwait.",
+          "published_at": "2027-01-02T08:28:43Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Indian national killed in Dubai after missile debris fall on building in Nad Al Sheba area",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/indian-national-killed-in-dubai-after-missile-debris-fall-on-building-in-nad-al-sheba-area",
+          "excerpt": "",
+          "published_at": "2027-01-02T07:22:55Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+          "url": "https://www.livemint.com/news/world/indian-national-killed-in-dubai-in-nad-al-sheba-area-in-us-iran-war-as-debris-falls-who-was-he-still-not-known-11798869420608.html",
+          "excerpt": "An Indian national was killed and two others injured in Dubai after debris from an air defence interception struck a building in the Nad Al Sheba area, according to the Dubai Media Office. The incident occurred amid escalating regional tensions following Iranian retaliatory strikes.",
+          "published_at": "2027-01-02T06:02:33Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "indigo-air-ai-express-and-akasa-cancel-flights-amid-west-95cc53b9",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Indigo Air AI Express and Akasa Cancel Flights amid West",
+        "split": "Deccan Herald highlights the story. The Hindu BusinessLine leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by businessline, deccan-herald, ndtv.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Akasa is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          },
+          {
+            "fact": "Asia is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          },
+          {
+            "fact": "Express is covered by businessline, deccan-herald.",
+            "sources": [
+              "businessline",
+              "deccan-herald"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "IndiGo, Air India, AI Express and Akasa Air cancel 174 flights amid West Asia tensions",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Air India, AI Express, Akasa Air cancel 107 flights amid West Asia turmoil",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "IndiGo, Air India, AI Express and Akasa Air cancel 174 flights amid West Asia tensions",
+          "url": "https://www.deccanherald.com/india/indigo-air-india-ai-express-and-akasa-air-cancel-174-flights-amid-west-asia-tensions-4275268",
+          "excerpt": "",
+          "published_at": "2027-01-02T09:19:42Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Air India, AI Express, Akasa Air cancel 107 flights amid West Asia turmoil",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/air-india-ai-express-akasa-air-cancel-107-flights-amid-west-asia-turmoil/article71883025.ece",
+          "excerpt": "Many flights were also diverted, and disruptions impacted the travel plans of a large number of travellers",
+          "published_at": "2027-01-02T09:14:28Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746",
+          "excerpt": "Flightradar24 data showed no civilian air traffic over Iran, Iraq and Syria",
+          "published_at": "2027-01-02T07:37:05Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "karan-singh-resigns-from-congress-membership-0a35d1f4",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Karan Singh Resigns from Congress Membership",
+        "split": "The Hindu reads it as the political angle. The Economic Times reads it as the political angle.",
+        "shared_facts": [
+          {
+            "fact": "Congress is covered by economic-times, the-hindu, times-of-india.",
+            "sources": [
+              "economic-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Karan is covered by economic-times, the-hindu, times-of-india.",
+            "sources": [
+              "economic-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Singh is covered by economic-times, the-hindu, times-of-india.",
+            "sources": [
+              "economic-times",
+              "the-hindu",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Karan Singh resigns from Congress primary membership",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Political Angle",
+            "gist": "The Economic Times foregrounds the political dimensions.",
+            "quote": "Karan Singh resigns from Congress membership",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "No personal grievance': Ex-Union minister Karan Singh resigns from Congress",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Karan Singh resigns from Congress primary membership",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
+          "excerpt": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
+          "published_at": "2027-01-02T09:15:43Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Karan Singh resigns from Congress membership",
+          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/karan-singh-resigns-from-congress-primary-membership/articleshow/137243860.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:56:59Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'No personal grievance': Ex-Union minister Karan Singh resigns from Congress",
+          "url": "https://timesofindia.indiatimes.com/india/no-personal-grievance-ex-union-minister-karan-singh-resigns-from-congress/articleshow/137243662.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:46:35Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "iran-air-indigo-warn-of-flight-delays-cancellations-9d035ad2",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Iran Air Indigo Warn of Flight Delays Cancellations",
+        "split": "The Hindu BusinessLine highlights the economic angle. Indian Express leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by businessline, indian-express, mint.",
+            "sources": [
+              "businessline",
+              "indian-express",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by indian-express, mint.",
+            "sources": [
+              "indian-express",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Iran is covered by businessline, indian-express.",
+            "sources": [
+              "businessline",
+              "indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "indian-express",
+            "label": "The Story",
+            "gist": "Indian Express covers the event from its own angle.",
+            "quote": "Iran war escalation: Air India, IndiGo warn of flight delays, cancellations",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "US strikes on Iran disrupts flights, Air India warns of delays and cancellations",
+          "url": "https://www.thehindubusinessline.com/economy/logistics/us-strikes-on-iran-disrupts-flights-air-india-warns-of-delays-and-cancellations/article71882567.ece",
+          "excerpt": "“The safety of our guests and crew remains our highest priority. We are closely monitoring the situation in the region and will share updates as it evolves,” Air India said",
+          "published_at": "2027-01-02T09:08:19Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "indian-express",
+          "source_name": "Indian Express",
+          "title": "Iran war escalation: Air India, IndiGo warn of flight delays, cancellations",
+          "url": "https://indianexpress.com/article/india/iran-war-air-india-indigo-flight-delays-cancellations-passenger-advisory-11030223/",
+          "excerpt": "",
+          "published_at": "2027-01-02T03:33:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 1
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+          "url": "https://www.livemint.com/news/india/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions-international-flights-may-face-delays-cancellations-11798860025180.html",
+          "excerpt": "Amid rising tensions in West Asia, Air India issued a travel advisory warning of possible disruptions to international flights. The airline advised passengers to check its website for updates.",
+          "published_at": "2027-01-02T03:23:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "lawyers-body-seeks-justice-sharma-resignation-over-6b139805",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Lawyers Body Seeks Justice Sharma Resignation over Delimitation Commission Appointment",
+        "split": "The News Minute leads with the legal angle; Hindustan Times foregrounds the legal angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Commission is covered by deccan-herald, hindustan-times, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Delimitation is covered by deccan-herald, hindustan-times, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Justice is covered by deccan-herald, hindustan-times, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Lawyers is covered by deccan-herald, hindustan-times, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "hindustan-times",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-news-minute",
+            "label": "The Legal Angle",
+            "gist": "The News Minute foregrounds the legal and procedural angles.",
+            "quote": "Lawyers' assn urges CJI to seek Justice Sharma’s resignation as Delimitation Commission chief",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Legal Angle",
+            "gist": "Deccan Herald foregrounds the legal and procedural angles.",
+            "quote": "Lawyers’ body seeks Justice Satish Chandra Sharma’s resignation over Delimitation Commission appointment",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Lawyers' assn urges CJI to seek Justice Sharma’s resignation as Delimitation Commission chief",
+          "url": "https://www.thenewsminute.com/news/lawyers-assn-urges-cji-to-seek-justice-sharmas-resignation-as-delimitation-commission-chief",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:47:04Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Lawyers’ body objects to Justice Sharma’s appointment as Delimitation Commission chairperson",
+          "url": "https://www.hindustantimes.com/india-news/lawyers-body-objects-to-justice-sharma-s-appointment-as-delimitation-commission-chairperson-101798872706623.html",
+          "excerpt": "The Lawyers Association for Constitution has urged CJI Surya Kant to oppose Justice Sharma’s appointment and impose a two-year bar on post-retirement government jobs.",
+          "published_at": "2027-01-02T06:51:46Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Lawyers’ body seeks Justice Satish Chandra Sharma’s resignation over Delimitation Commission appointment",
+          "url": "https://www.deccanherald.com/india/lawyers-body-seeks-justice-satish-chandra-sharmas-resignation-over-delimitation-commission-appointment-4275191",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:37:58Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "army-intensifies-rescue-operations-in-avalanche-hit-gurez-b7b5a599",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Army Intensifies Rescue Operations in Avalanche Hit Gurez Valley",
+        "split": "Where The Hindu sees the human angle, The New Indian Express sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Army is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Valley is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Army intensifies relief operations in J&K's avalanche-hit Gurez Valley; IAF continues evacuation sorties",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Indian Army's rescue teams focus on tracing 10 missing people amid ongoing operations in avalanche-hit Gurez",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+          "excerpt": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
+          "published_at": "2027-01-02T08:43:45Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Army intensifies relief operations in J&K's avalanche-hit Gurez Valley; IAF continues evacuation sorties",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/army-intensifies-relief-operations-in-jks-avalanche-hit-gurez-valley-iaf-continues-evacuation-sorties",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:55:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Indian Army's rescue teams focus on tracing 10 missing people amid ongoing operations in avalanche-hit Gurez",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/indian-armys-rescue-teams-focus-on-tracing-10-missing-people-amid-ongoing-operations-in-avalanche-hit-gurez-4275135",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:10:58Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "party-remain-aligned-with-congress-ideology-rohit-pawar-888cf791",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Party Remain Aligned with Congress Ideology Rohit Pawar",
+        "split": "Deccan Herald puts the political angle first; The Hindu puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Pawar is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Rohit is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Congress is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "No third front or new party, NCP (SP) leaders who quit posts will remain aligned with Cong ideology: Rohit Pawar",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+          "url": "https://www.deccanherald.com/india/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar-4275174",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:40:38Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+          "url": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece",
+          "excerpt": "Rohit Pawar criticised the BJP-led governments at the Centre and in Maharashtra over their handling of farmers' distress, drought, women's microfinance debt and problems faced by shepherds, fishermen, students and youth",
+          "published_at": "2027-01-02T06:39:05Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "No third front or new party, NCP (SP) leaders who quit posts will remain aligned with Cong ideology: Rohit Pawar",
+          "url": "https://www.newindianexpress.com/states/maharashtra/2027/Jan/02/no-third-front-or-new-party-ncp-sp-leaders-who-quit-posts-will-remain-aligned-with-cong-ideology-rohit-pawar",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:30:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "travel-indians-in-israel-3ee3b4bd",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Travel Indians in Israel",
+        "split": "The New Indian Express reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Indians is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Israel is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Indians in Israel, Iran and UAE advised to exercise caution, avoid unnecessary travel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India issues travel advisory for Indians in Israel",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Indians in Israel, Iran and UAE advised to exercise caution, avoid unnecessary travel",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/02/calendar-row-govt-suspects-conspiracy-suspends-three-officials-opposition-targets-cm-vd-satheesan",
+          "excerpt": "",
+          "published_at": "2027-01-02T09:01:54Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "India issues travel advisory for Indians in Israel",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-india-issues-advisory-for-indians-in-israel-urges-caution-and-warns-against-non-essential-travel/articleshow/137239169.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:38:43Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "iran-suspends-hormuz-transit-support-936a0185",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Iran Suspends Hormuz Transit Support",
+        "split": "The Hindu BusinessLine puts the story first; The Economic Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Hormuz is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Iran is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US suspends Hormuz transit support as Iran conflict reignites",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Iran war: US suspends Hormuz transit support",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "US suspends Hormuz transit support as Iran conflict reignites",
+          "url": "https://www.thehindubusinessline.com/news/world/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/article71882963.ece",
+          "excerpt": "The US says it cannot guarantee crew or vessel safety for Hormuz oil and gas shipments and does not recommend transit, with no timeline for resumption",
+          "published_at": "2027-01-02T08:50:32Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Iran war: US suspends Hormuz transit support",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/us-suspends-hormuz-transit-support-as-iran-conflict-reignites/articleshow/137243054.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:15:17Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "avalanche-in-jammu-kashmir-gurez-e4ef4519",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Avalanche in Jammu Kashmir Gurez",
+        "split": "NDTV highlights the story. Scroll.in leads with the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Jammu & Kashmir Avalanche Updates: Gurez Put On Highest Avalanche Alert For 2 Days",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T14:35:31Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: J&K Lt Governor Orders 24x7 Rescue Coordination Centre After Gurez Avalanches",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates: The Army said the Indian Air Force's Chinook helicopter is being employed to induct NDRF team from Sonarwain to Gund Gul Sheikh village to reinforce search and rescue efforts",
+          "published_at": "2027-01-02T08:47:49Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+          "url": "https://scroll.in/latest/1098131/another-avalanche-in-jammu-kashmirs-gurez-13-killed",
+          "excerpt": "While contact with the Abdulahan had been cut off since December 25, it remains unclear when the avalanche struck the village.",
+          "published_at": "2027-01-01T13:09:21Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "pm-security-meet-to-review-war-a8cf236e",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "PM Security Meet to Review War",
+        "split": "NDTV reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on meet.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on review.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on security.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on war.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "PM Modi Holds Key Meet To Review Iran War With India's Security On Agenda",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "PM to chair urgent security meet to review war impact",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "PM Modi Holds Key Meet To Review Iran War With India's Security On Agenda",
+          "url": "https://www.ndtv.com/india-news/pm-modi-to-hold-key-meet-to-review-iran-war-today-indias-security-on-agenda-us-iran-war-us-israel-iran-war-12541055",
+          "excerpt": "The CCS meeting was attended by senior ministers (File photo)",
+          "published_at": "2027-01-02T08:45:38Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "PM to chair urgent security meet to review war impact",
+          "url": "https://economictimes.indiatimes.com/news/india/pm-modi-to-chair-cabinet-committee-on-security-meeting-to-review-us-iran-war-assess-impact-on-india/articleshow/137241371.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:41:11Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "pm-west-asia-chair-cabinet-committee-c883064f",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "PM West Asia Chair Cabinet Committee",
+        "split": "The Hindu puts the story first; Hindustan Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Asia is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Cabinet is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Modi is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "West is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "PM expresses concern over renewed West Asia attacks, to chair Cabinet committee meeting",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi to chair high-level Cabinet Committee meet amid escalating West Asia conflict today",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "PM expresses concern over renewed West Asia attacks, to chair Cabinet committee meeting",
+          "url": "https://www.thehindu.com/news/national/modi-review-meet-west-war-updates/article71882889.ece",
+          "excerpt": "In a post on X, Narendra Modi said the safety and security of Indian citizens across the region, including seafarers, remained the government's highest priority",
+          "published_at": "2027-01-02T08:17:52Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "PM Modi to chair high-level Cabinet Committee meet amid escalating West Asia conflict today",
+          "url": "https://www.hindustantimes.com/india-news/pm-modi-to-chair-high-level-cabinet-committee-meet-amid-escalating-west-asia-conflict-today-101798871458175.html",
+          "excerpt": "This comes after the US and Israel launched fresh airstrikes across Iran, plunging the region back into turmoil.",
+          "published_at": "2027-01-02T06:34:50Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "punjab-amit-shah-e23d2d59",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Punjab Amit Shah",
+        "split": "Times of India puts the story first; The New Indian Express puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Amit is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Punjab is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Shah is covered by new-indian-express, times-of-india.",
+            "sources": [
+              "new-indian-express",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Kejriwal's corruption ended in Delhi, now he has gone to Punjab': Amit Shah",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "Amit Shah says Punjab CM Mann intoxicated by power, but will get a jolt from state poll results",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Kejriwal's corruption ended in Delhi, now he has gone to Punjab': Amit Shah",
+          "url": "https://timesofindia.indiatimes.com/india/kejriwals-corruption-ended-in-delhi-now-he-has-gone-to-punjab-amit-shah-targets-aap-chief/articleshow/137242572.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:16:18Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Amit Shah says Punjab CM Mann intoxicated by power, but will get a jolt from state poll results",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/amit-shah-says-punjab-cm-mann-intoxicated-by-power-but-will-get-a-jolt-from-state-poll-results",
+          "excerpt": "",
+          "published_at": "2027-01-02T08:11:57Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "injured-in-explosion-patna-520c44cb",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Injured in Explosion Patna",
+        "split": "The New Indian Express reads it as the human angle. The Hindu reads it as the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Patna is covered by new-indian-express, the-hindu.",
+            "sources": [
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Three injured in explosion near Akashvani building in Patna",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "2 security guards injured in 'explosion' at cultural institute in Patna",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Three injured in explosion near Akashvani building in Patna",
+          "url": "https://www.newindianexpress.com/states/bihar/2027/Jan/02/three-injured-in-explosion-near-akashvani-building-in-patna",
+          "excerpt": "",
+          "published_at": "2027-01-02T07:59:26Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "2 security guards injured in 'explosion' at cultural institute in Patna",
+          "url": "https://www.thehindu.com/news/national/bihar/2-security-guards-injured-in-explosion-at-cultural-institute-in-patna/article71882857.ece",
+          "excerpt": "Preliminary investigation suggests that leftover materials, including empty paint containers, may have been thrown into the fire, triggering a minor explosion, says City SP (Central), Patna, Chandra Prakash",
+          "published_at": "2027-01-02T07:05:36Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "alternative-to-whatsapp-telegram-ashwini-vaishnaw-76616ac5",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Alternative to Whatsapp Telegram Ashwini Vaishnaw",
+        "split": "NDTV highlights the story. The Hindu BusinessLine leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Ashwini is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Telegram is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Vaishnaw is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Whatsapp is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "India Could Get Domestic Alternative To WhatsApp, Telegram This Year: Ashwini Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "India Could Get Domestic Alternative To WhatsApp, Telegram This Year: Ashwini Vaishnaw",
+          "url": "https://www.ndtv.com/india-news/india-could-get-domestic-alternative-to-whatsapp-telegram-in-2027-ashwini-vaishnaw-12541271",
+          "excerpt": "Ashwini Vaishnaw acknowledged that the Indian IT sector built a strong foundation",
+          "published_at": "2027-01-02T07:46:38Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Indian alternative to WhatsApp and Telegram could emerge in 2027: Ashwini Vaishnaw",
+          "url": "https://www.thehindubusinessline.com/info-tech/indian-alternative-to-whatsapp-and-telegram-could-emerge-in-2027-ashwini-vaishnaw/article71882814.ece",
+          "excerpt": "Vaishnaw also emphasises need to build sovereign digital stacks across artificial intelligence and basic IT infrastructure",
+          "published_at": "2027-01-02T07:07:30Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "israel-iran-israeli-7f9aea00",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Israel Iran Israeli",
+        "split": "Where The Economic Times sees the story, The New Indian Express sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Israel is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Israel & Iran close airspace after US-Israeli strikes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Israeli military says Iran fires new missiles at Israel",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Israel & Iran close airspace after US-Israeli strikes",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/israel-iran-and-syria-close-airspace-after-us-israeli-strikes-disrupt-middle-east-flights/articleshow/137242312.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T07:36:53Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Israeli military says Iran fires new missiles at Israel",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/02/israeli-military-says-iran-fires-new-missiles-at-israel",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:28:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    },
+    {
+      "slug": "madhya-pradesh-tiger-deaths-in-2026-30f58f4b",
+      "edition": "2027-01-02-1502",
+      "analysis": {
+        "headline": "Madhya Pradesh Tiger Deaths in 2026",
+        "split": "The Hindu puts the human angle first; Hindustan Times puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Madhya is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Pradesh is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T09:32:45Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Madhya Pradesh records highest number of tiger deaths in 2026 at 65; Maharashtra, Tamil Nadu follow",
+          "url": "https://www.thehindu.com/news/national/madhya-pradesh-records-highest-number-of-tiger-deaths-in-2026-at-65-maharashtra-tamil-nadu-follow/article71875600.ece",
+          "excerpt": "The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.",
+          "published_at": "2027-01-02T07:19:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Madhya Pradesh recorded 65 tiger deaths in 2026",
+          "url": "https://www.hindustantimes.com/india-news/madhya-pradesh-recorded-65-tiger-deaths-in-2026-101798856926058.html",
+          "excerpt": "Experts linked the toll partly to the state’s growing tiger population of 785, while citing disease, territorial fights and poaching among the causes.",
+          "published_at": "2027-01-02T02:30:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T09:32:45Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 17,
+    "sources_failed": [],
+    "articles_fetched": 364,
+    "articles_fresh": 345,
+    "clusters_found": 26,
+    "stories_published": 20,
+    "deterministic_stories": 17,
+    "cached_stories": 3,
+    "theme_slot": "evening",
+    "theme_angle": "general",
+    "stories_cap": 20,
+    "version": "splitline-deterministic-v1",
+    "warnings": []
+  }
+}
