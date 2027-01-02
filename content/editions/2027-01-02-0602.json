@@ -1,0 +1,999 @@
+{
+  "id": "2027-01-02-0602",
+  "generated_at": "2027-01-02T00:32:21Z",
+  "generated_at_ist": "2027-01-02T06:02+05:30",
+  "stories": [
+    {
+      "slug": "gst-collections-rise-december-b153866f",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "Times of India highlights the economic angle. The Hindu BusinessLine leads with the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "GST collections rise 24% in December, 3rd straight month of over 20% growth",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "GST collections rise 24% in December, 3rd straight month of over 20% growth",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gst-collections-rise-24-in-december-3rd-straight-month-of-over-20-growth/articleshow/137233810.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T21:03:30Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+          "url": "https://www.thehindubusinessline.com/economy/gross-gst-collection-rises-24-to-over-216-lakh-crore/article71879363.ece",
+          "excerpt": "Net collections up 20% to ₹1.74 lakh crore as festive and wedding demand boosts revenue; experts expect buoyancy to continue into January 2027",
+          "published_at": "2027-01-01T16:28:47Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+          "url": "https://www.livemint.com/news/gst-collections-december-gst-revenue-april-december-collections-import-revenue-domestic-gst-finance-ministry-11798787947291.html",
+          "excerpt": "Gross GST collections reached ₹19.1 trillion in April-December, with December revenue rising 24% to ₹2.16 trillion on strong import-related receipts.",
+          "published_at": "2027-01-01T08:10:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "trump-israel-iran-44383466",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Trump Israel Iran",
+        "split": "The Hindu BusinessLine puts the political angle first; NDTV puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Israel is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Tehran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "Trump announces major US-Israel strikes on Iran; explosions rock Tehran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "US, Israel, Iran War Live News Updates: Trump Says US, Israel Launched Joint Campaign Against Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Trump announces major US-Israel strikes on Iran; explosions rock Tehran",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-announces-major-us-israel-strikes-on-iran-explosions-rock-tehran/article71882484.ece",
+          "excerpt": "The renewed military campaign raises fears of wider regional escalation, with Tehran reporting explosions and Israel preparing for possible missile attacks",
+          "published_at": "2027-01-02T00:19:20Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US, Israel, Iran War Live News Updates: Trump Says US, Israel Launched Joint Campaign Against Iran",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168",
+          "excerpt": "US, Israel, Iran War Live News Updates: Iranian state media also reported explosions across the country, including in the capital, Tehran, amid heightened tensions between Iran and the US",
+          "published_at": "2027-01-02T00:03:30Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "prison-violence-in-madurai-7f2162f7",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Prison Violence in Madurai",
+        "split": "Where The New Indian Express sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Madurai is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "All states must heed lesson from prison violence in Madurai",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Madurai prison violence: Karti Chidambaram seeks answers from CM, DGP",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "All states must heed lesson from prison violence in Madurai",
+          "url": "https://www.newindianexpress.com/editorial/2027/Jan/01/all-states-must-heed-lesson-from-prison-violence-in-madurai",
+          "excerpt": "",
+          "published_at": "2027-01-01T22:03:26Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Madurai prison violence: Karti Chidambaram seeks answers from CM, DGP",
+          "url": "https://www.deccanherald.com/india/tamil-nadu/madurai-prison-violence-karti-chidambaram-seeks-answers-from-cm-dgp-4274857",
+          "excerpt": "",
+          "published_at": "2027-01-01T17:34:51Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "1988-case-against-rajasthan-bjp-president-58aa74ea",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "1988 Case against Rajasthan BJP President",
+        "split": "The Hindu leads with the political angle; Hindustan Times foregrounds the legal angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bjp is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Court is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "High is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Pali is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+          "url": "https://www.thehindu.com/news/national/rajasthan/high-court-revives-1988-case-against-rajasthan-bjp-president-28-others/article71880735.ece",
+          "excerpt": "The 38-year-old case pertained to an alleged incident of forcible entry into a woman’s house in Pali, her assault, damage to the household belongings and setting her scooter on fire",
+          "published_at": "2027-01-01T20:48:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+          "url": "https://www.hindustantimes.com/india-news/change-of-govt-can-t-end-trial-rajasthan-hc-reopens-1988-case-against-bjp-state-president-ex-mla-101798822977667.html",
+          "excerpt": "The Rajasthan High Court set aside a 2004 order that let the government withdraw a 1988 Pali case against 28 accused, including Madan Rathore.",
+          "published_at": "2027-01-01T17:36:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "zero-balance-after-salary-credit-9e71ee60",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Zero Balance after Salary Credit",
+        "split": "Deccan Herald puts the economic angle first; The Economic Times puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on balance.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on credit.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on salary.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on zero.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Economic Angle",
+            "gist": "Deccan Herald foregrounds the economic impact.",
+            "quote": "Zero-balance scare hits Mantralaya staff after salary credit amid Bank of Maharashtra fraud probe",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "Govt emp wake up to zero balance after salary credit",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Zero-balance scare hits Mantralaya staff after salary credit amid Bank of Maharashtra fraud probe",
+          "url": "https://www.deccanherald.com/india/maharashtra/zero-balance-scare-hits-mantralaya-staff-after-salary-credit-amid-bank-of-maharashtra-fraud-probe-4274811",
+          "excerpt": "Salary strife: BoM cyber fraud anxiety reaches Mantralaya",
+          "published_at": "2027-01-01T20:43:18Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Govt emp wake up to zero balance after salary credit",
+          "url": "https://economictimes.indiatimes.com/news/india/bank-balance-shows-zero-despite-salary-credits-mumbai-government-employees-wake-up-to-a-new-year-shock-suspect-cyberthreat-technical-glitch-maharashtra/articleshow/137219658.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T08:30:19Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "pm-modi-and-tarique-rahman-reset-0e5f84f7",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "PM Modi and Tarique Rahman Reset",
+        "split": "Times of India reads it as the story. Hindustan Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
+          "url": "https://timesofindia.indiatimes.com/india/amid-hasina-row-pm-modi-and-tarique-rahman-hit-reset/articleshow/137233750.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T20:40:19Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace'",
+          "url": "https://www.hindustantimes.com/india-news/look-forward-to-advancing-shared-aspirations-for-peace-modi-on-bangladesh-pm-s-new-year-wish-101798809161579.html",
+          "excerpt": "The Bangladesh PM on Friday called for a reset of relations with India in a New Year’s message to Modi, against the backdrop of fresh strains in ties.",
+          "published_at": "2027-01-01T13:18:32Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "assam-cm-rare-earth-minerals-hub-9f053632",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Assam CM Rare Earth Minerals Hub",
+        "split": "The Hindu leads with the political angle; Hindustan Times foregrounds the political angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Anglong is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Assam is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Biswa is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Himanta is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+          "url": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+          "excerpt": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+          "published_at": "2027-01-01T20:23:28Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+          "url": "https://www.hindustantimes.com/india-news/assam-could-become-rare-earth-minerals-hub-in-5-10-years-says-cm-himanta-biswa-sarma-101798806274717.html",
+          "excerpt": "Assam chief minister Himanta Biswa Sarma said GSI surveys are under way at 16 locations, with the Joshora site in West Karbi Anglong nearing auction.",
+          "published_at": "2027-01-01T12:24:34Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "muizzu-delhi-maldives-72ba817c",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Muizzu Delhi Maldives",
+        "split": "Times of India reads it as the political angle. Hindustan Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Maldives is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Muizzu'S is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Committed to Maldives ties': New Delhi plays down Muizzu's remarks after aide refused entry into India",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+          "url": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
+          "excerpt": "India said immigration procedures were followed in denying entry to Maldivian official Mohamed Latheef at Chennai airport, amid tensions over President Mohamed Muizzu's allegations of undue Indian influence. Government sources cited Latheef's alleged anti-India activities and association with the 'India Out' campaign. The MEA reiterated India's commitment to friendly and longstanding ties with Maldives under its Neighbourhood First policy.",
+          "published_at": "2027-01-01T19:08:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "'Committed to Maldives ties': New Delhi plays down Muizzu's remarks after aide refused entry into India",
+          "url": "https://www.hindustantimes.com/india-news/india-plays-down-mohamed-muizzu-remarks-says-committed-to-maldives-ties-101798810232203.html",
+          "excerpt": "Muizzu’s comments came soon after one of his aides was denied entry to India by immigration authorities.",
+          "published_at": "2027-01-01T13:37:39Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "ayodhya-consecration-kerala-calendar-probe-row-b4317b60",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Ayodhya Consecration Kerala Calendar Probe Row",
+        "split": "NDTV highlights the political angle. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Ayodhya is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Kerala is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Row is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Satheesan is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "'Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+          "url": "https://www.ndtv.com/india-news/ayodhya-consecration-day-marked-on-kerala-calendar-probe-ordered-after-row-12539898",
+          "excerpt": "Chief Minister VD Satheesan ordering a detailed inquiry.",
+          "published_at": "2027-01-01T18:32:32Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+          "url": "https://www.deccanherald.com/india/keralam/row-over-ayodhya-consecration-day-in-keralas-2027-calendar-cm-satheesan-orders-probe-4274836",
+          "excerpt": "",
+          "published_at": "2027-01-01T17:32:03Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "absolute-lie-iran-cuba-e27a4d82",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Absolute Lie Iran Cuba",
+        "split": "Where NDTV sees the human angle, Times of India sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Absolute is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Cuba is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Havana is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Iran is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Absolute lie’: Iran denies supplying Cuba with attack drones after US strike on Havana",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "'Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+          "url": "https://www.ndtv.com/world-news/absolute-lie-iran-rejects-us-claim-that-it-gave-military-aid-to-cuba-12539886",
+          "excerpt": "On Monday the US carried out an airstrike on a naval shipyard in Havana",
+          "published_at": "2027-01-01T18:25:12Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "'Absolute lie’: Iran denies supplying Cuba with attack drones after US strike on Havana",
+          "url": "https://timesofindia.indiatimes.com/world/middle-east/absolute-lie-iran-denies-supplying-cuba-with-attack-drones-after-us-strike-on-havana/articleshow/137229086.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T16:20:08Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "rbi-cyber-threats-4284ff3e",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "RBI Cyber Threats",
+        "split": "The Hindu BusinessLine reads it as the economic angle. The Economic Times reads it as the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "Rbi is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "RBI backs banks' resilience amid rising cyber threats",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+          "url": "https://www.thehindubusinessline.com/money-and-banking/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/article71881108.ece",
+          "excerpt": "All the positions will be based in Mumbai. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector",
+          "published_at": "2027-01-01T16:09:37Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "RBI backs banks' resilience amid rising cyber threats",
+          "url": "https://economictimes.indiatimes.com/news/india/rbi-governor-sanjay-malhotra-says-cyber-safeguards-in-place-as-bank-outages-raise-concerns/articleshow/137224264.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T12:14:57Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    },
+    {
+      "slug": "delhi-howrah-amrit-bharat-c3f4505e",
+      "edition": "2027-01-02-0602",
+      "analysis": {
+        "headline": "Delhi Howrah Amrit Bharat",
+        "split": "Deccan Herald highlights the story. The Economic Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Bharat is covered by deccan-herald, economic-times.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "New Amrit Bharat trains to link Delhi and Howrah from January 1: Ashwini Vaishnaw",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Delhi-Howrah Amrit Bharat: 19.5-hr journey, low fare",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-01T17:38:49Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "New Amrit Bharat trains to link Delhi and Howrah from January 1: Ashwini Vaishnaw",
+          "url": "https://www.deccanherald.com/india/new-amrit-bharat-trains-to-link-delhi-and-howrah-from-january-1-ashwini-vaishnaw-4274777",
+          "excerpt": "",
+          "published_at": "2027-01-01T16:01:30Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Delhi-Howrah Amrit Bharat: 19.5-hr journey, low fare",
+          "url": "https://economictimes.indiatimes.com/industry/transportation/railways/delhi-howrah-amrit-bharat-express-daily-train-to-cover-journey-in-19-5-hours-at-one-third-rajdhani-fare-check-timings-route-and-details/articleshow/137219925.cms",
+          "excerpt": "",
+          "published_at": "2027-01-01T08:47:27Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T00:32:21Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 13,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      },
+      {
+        "id": "the-news-minute",
+        "name": "The News Minute",
+        "error": "ValueError: No entries found in feed"
+      },
+      {
+        "id": "thequint",
+        "name": "The Quint",
+        "error": "ValueError: No entries found in feed"
+      },
+      {
+        "id": "newslaundry",
+        "name": "Newslaundry",
+        "error": "ValueError: No entries found in feed"
+      }
+    ],
+    "articles_fetched": 293,
+    "articles_fresh": 276,
+    "clusters_found": 15,
+    "stories_published": 12,
+    "deterministic_stories": 10,
+    "cached_stories": 2,
+    "theme_slot": "morning",
+    "theme_angle": "general",
+    "stories_cap": 12,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403",
+      "The News Minute: ValueError: No entries found in feed",
+      "The Quint: ValueError: No entries found in feed",
+      "Newslaundry: ValueError: No entries found in feed"
+    ]
+  }
+}

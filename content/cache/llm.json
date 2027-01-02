@@ -1,6 +1,536 @@
 {
   "version": 1,
   "entries": {
+    "08faf751294a350afacb1ab4": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "GST Collections Rise December",
+        "split": "Times of India highlights the economic angle. The Hindu BusinessLine leads with the economic angle.",
+        "shared_facts": [
+          {
+            "fact": "December is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gst is covered by businessline, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Gross is covered by businessline, mint.",
+            "sources": [
+              "businessline",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Economic Angle",
+            "gist": "Times of India foregrounds the economic impact.",
+            "quote": "GST collections rise 24% in December, 3rd straight month of over 20% growth",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Economic Angle",
+            "gist": "The Hindu BusinessLine foregrounds the economic impact.",
+            "quote": "Gross GST collections rise 24% to over ₹2.16 lakh crore in December",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Economic Angle",
+            "gist": "Mint foregrounds the economic impact.",
+            "quote": "GST collections rise 15.8% in April-December, December mop-up jumps 24%",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "2e4b370adb2e828e808ad975": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Trump Israel Iran",
+        "split": "The Hindu BusinessLine puts the political angle first; NDTV puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Israel is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Tehran is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Trump is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Political Angle",
+            "gist": "The Hindu BusinessLine foregrounds the political dimensions.",
+            "quote": "Trump announces major US-Israel strikes on Iran; explosions rock Tehran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "US, Israel, Iran War Live News Updates: Trump Says US, Israel Launched Joint Campaign Against Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "2d128fb83a8f4d98e4cf9dfd": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Prison Violence in Madurai",
+        "split": "Where The New Indian Express sees the story, Deccan Herald sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Madurai is covered by deccan-herald, new-indian-express.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "All states must heed lesson from prison violence in Madurai",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Madurai prison violence: Karti Chidambaram seeks answers from CM, DGP",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "91eaaa25c86ded0da6369edc": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "1988 Case against Rajasthan BJP President",
+        "split": "The Hindu leads with the political angle; Hindustan Times foregrounds the legal angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bjp is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Court is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "High is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Pali is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "High Court revives 1988 case against Rajasthan BJP president, 28 others",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Legal Angle",
+            "gist": "Hindustan Times foregrounds the legal and procedural angles.",
+            "quote": "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "95345772f19945aac8b8afbe": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Zero Balance after Salary Credit",
+        "split": "Deccan Herald puts the economic angle first; The Economic Times puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Multiple outlets report on balance.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on credit.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on salary.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          },
+          {
+            "fact": "Multiple outlets report on zero.",
+            "sources": [
+              "deccan-herald",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Economic Angle",
+            "gist": "Deccan Herald foregrounds the economic impact.",
+            "quote": "Zero-balance scare hits Mantralaya staff after salary credit amid Bank of Maharashtra fraud probe",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Economic Angle",
+            "gist": "The Economic Times foregrounds the economic impact.",
+            "quote": "Govt emp wake up to zero balance after salary credit",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "0af42cc3f4fc3278cbd888f5": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "PM Modi and Tarique Rahman Reset",
+        "split": "Times of India reads it as the story. Hindustan Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Modi is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Tarique is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "PM Modi replies to Tarique Rahman's call for reset in ties: 'Shared aspirations for peace",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "4434ff65a2e90fd56d41e820": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Assam CM Rare Earth Minerals Hub",
+        "split": "The Hindu leads with the political angle; Hindustan Times foregrounds the political angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Anglong is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Assam is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Biswa is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Himanta is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Political Angle",
+            "gist": "Hindustan Times foregrounds the political dimensions.",
+            "quote": "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "4ee73bbc589be1ce4e18323a": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Muizzu Delhi Maldives",
+        "split": "Times of India reads it as the political angle. Hindustan Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Delhi is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Maldives is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Muizzu'S is covered by hindustan-times, times-of-india.",
+            "sources": [
+              "hindustan-times",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "times-of-india",
+            "label": "The Political Angle",
+            "gist": "Times of India foregrounds the political dimensions.",
+            "quote": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Committed to Maldives ties': New Delhi plays down Muizzu's remarks after aide refused entry into India",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "e365820ce9e7a8abf822e6c9": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Ayodhya Consecration Kerala Calendar Probe Row",
+        "split": "NDTV highlights the political angle. Deccan Herald leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Ayodhya is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Kerala is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Row is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Satheesan is covered by deccan-herald, ndtv.",
+            "sources": [
+              "deccan-herald",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
+    "2785ea82f8e5b8682805400d": {
+      "created_at": "2027-01-02T00:32:21Z",
+      "analysis": {
+        "headline": "Absolute Lie Iran Cuba",
+        "split": "Where NDTV sees the human angle, Times of India sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Absolute is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Cuba is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Havana is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Iran is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Absolute Lie': Iran Rejects US Claim That It Gave Military Aid To Cuba",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Absolute lie’: Iran denies supplying Cuba with attack drones after US strike on Havana",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T00:32:21Z"
+      }
+    },
     "8cbff298eab62ce6b7f485bf": {
       "created_at": "2027-01-01T17:38:49Z",
       "analysis": {
