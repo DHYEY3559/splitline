@@ -1,0 +1,1783 @@
+{
+  "id": "2027-01-02-1224",
+  "generated_at": "2027-01-02T06:54:57Z",
+  "generated_at_ist": "2027-01-02T12:24+05:30",
+  "stories": [
+    {
+      "slug": "jammu-kashmir-avalanche-army-rescue-operations-hit-gurez-e4ef4519",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Jammu Kashmir Avalanche Army Rescue Operations Hit Gurez",
+        "split": "NDTV puts the human angle first; The Hindu puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Gurez is covered by deccan-herald, ndtv, scroll, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "ndtv",
+              "scroll",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Army is covered by ndtv, the-hindu.",
+            "sources": [
+              "ndtv",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Jammu is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Kashmir is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Human Angle",
+            "gist": "The Hindu foregrounds the human impact.",
+            "quote": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Human Angle",
+            "gist": "Deccan Herald foregrounds the human impact.",
+            "quote": "Indian Army's rescue teams focus on tracing 10 missing people amid ongoing operations in avalanche-hit Gurez",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Jammu & Kashmir Avalanche Updates: Army Intensifies Rescue Operations In Avalanche-Hit Gurez Valley",
+          "url": "https://www.ndtv.com/india-news/jammu-kashmir-avalanche-live-updates-gurez-bandipora-gund-gul-sheikh-village-loc-heavy-snowfall-rescue-operations-for-people-buried-under-snow-weather-12534076",
+          "excerpt": "Jammu & Kashmir Avalanche Updates",
+          "published_at": "2027-01-02T06:39:51Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Army intensifies rescue operations in avalanche-hit Gurez Valley in J&K",
+          "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece",
+          "excerpt": "Search and rescue operations are being scaled up at three locations where 10 people remain missing: GG Sheikh (8), Abdullun (1) and Kuthrinthal (1). Inducting the NDRF team into GG Sheikh remains a key priority, the release noted",
+          "published_at": "2027-01-02T06:29:34Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Indian Army's rescue teams focus on tracing 10 missing people amid ongoing operations in avalanche-hit Gurez",
+          "url": "https://www.deccanherald.com/india/jammu-and-kashmir/indian-armys-rescue-teams-focus-on-tracing-10-missing-people-amid-ongoing-operations-in-avalanche-hit-gurez-4275135",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:10:58Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Another avalanche in Jammu & Kashmir’s Gurez, 13 killed",
+          "url": "https://scroll.in/latest/1098131/another-avalanche-in-jammu-kashmirs-gurez-13-killed",
+          "excerpt": "While contact with the Abdulahan had been cut off since December 25, it remains unclear when the avalanche struck the village.",
+          "published_at": "2027-01-01T13:09:21Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "mother-bombs-non-nuclear-used-on-iran-283261d7",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Mother Bombs Non Nuclear Used on Iran",
+        "split": "The Hindu BusinessLine highlights the story. Mint leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times, mint, times-of-india.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Bombs is covered by economic-times, mint, times-of-india.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Mother is covered by economic-times, mint, times-of-india.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Moab is covered by mint, times-of-india.",
+            "sources": [
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "What is ‘mother of all bombs’, the deadliest non-nuclear bomb US used on Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "What's 'Mother of All Bombs', US used against Iran?",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "What is ‘mother of all bombs’, the deadliest non-nuclear bomb US used on Iran?",
+          "url": "https://www.thehindubusinessline.com/news/world/what-is-mother-of-all-bombs-the-deadliest-non-nuclear-bomb-us-used-on-iran/article71882687.ece",
+          "excerpt": "The 21,000-pound munition is considered to be the most powerful non-nuclear bomb in the US military arsenal",
+          "published_at": "2027-01-02T05:40:18Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "What is ‘Mother of All Bombs’? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+          "url": "https://www.livemint.com/news/world/what-is-mother-of-all-bombs-all-about-the-powerful-non-nuclear-weapon-reportedly-used-by-us-against-iran-11798866735350.html",
+          "excerpt": "The United States has reportedly used its Massive Ordnance Air Blast (MOAB), also known as the Mother of All Bombs, in renewed strikes against Iran.",
+          "published_at": "2027-01-02T05:27:58Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "What's 'Mother of All Bombs', US used against Iran?",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/us-drops-mother-of-all-bombs-on-iran-whats-moab-is-it-a-nuclear-bomb-its-destruction-power-and-how-it-differs-from-father-of-all-bombs/articleshow/137239008.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:34:50Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "US deploys ‘Mother of All Bombs’ against Iran: What is the MOAB?",
+          "url": "https://timesofindia.indiatimes.com/defence/international/us-deploys-mother-of-all-bombs-against-iran-what-is-the-moab/articleshow/137238599.cms",
+          "excerpt": "The United States used a MOAB against an IRGC target on an island in Hormuz. CENTCOM said renewed Operation Epic Fury opened with strikes on facilities threatening commercial shipping routes. The bomb creates an above-ground blast, damaging exposed structures, but cannot penetrate deeply buried facilities. Officials said a C-130 delivered it, while reports identified an MC-130, suggesting US flight-route control.",
+          "published_at": "2027-01-02T03:47:29Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "iran-nuclear-negotiator-saeed-jalili-killed-israel-strikes-63e43f62",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Iran Nuclear Negotiator Saeed Jalili Killed Israel Strikes",
+        "split": "NDTV puts the human angle first; The New Indian Express puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Jalili is covered by economic-times, mint, ndtv, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "ndtv",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Us-Israel is covered by economic-times, mint, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "mint",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Iran is covered by economic-times, new-indian-express.",
+            "sources": [
+              "economic-times",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Iran'S is covered by mint, ndtv.",
+            "sources": [
+              "mint",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Iran's Former Nuclear Negotiator Saeed Jalili Killed In US-Israeli Airstrikes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Human Angle",
+            "gist": "The New Indian Express foregrounds the human impact.",
+            "quote": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Political Angle",
+            "gist": "Mint foregrounds the political dimensions.",
+            "quote": "Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "Senior Iran leader Jalili killed in US-Israel strike",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Iran's Former Nuclear Negotiator Saeed Jalili Killed In US-Israeli Airstrikes",
+          "url": "https://www.ndtv.com/world-news/us-iran-israel-war-irans-former-nuclear-negotiator-saeed-jalili-killed-in-us-israeli-airstrikes-12540802",
+          "excerpt": "Saeed Jalili was a nuclear negotiator from 2007 to 2013",
+          "published_at": "2027-01-02T05:33:42Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Iran says ex-nuclear negotiator Saeed Jalili killed in US-Israel strikes",
+          "url": "https://www.newindianexpress.com/world/2027/Jan/02/iran-says-ex-nuclear-negotiator-saeed-jalili-killed-in-us-israel-strikes",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:18:42Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Who was Saeed Jalili? Iran's hardliner and former chief nuclear negotiator killed in US-Israel joint strikes in Tehran",
+          "url": "https://www.livemint.com/news/world/who-was-saeed-jalili-irans-hardliner-and-former-chief-nuclear-negotiator-killed-in-us-israel-joint-strikes-in-tehran-11798861737243.html",
+          "excerpt": "Former nuclear negotiator Saeed Jalili was killed alongside his wife and son in US-Israeli strikes, Iranian media reported. A prominent hardliner and former presidential candidate, Jalili played a key role in Tehran's nuclear diplomacy and security establishment.",
+          "published_at": "2027-01-02T03:58:02Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Senior Iran leader Jalili killed in US-Israel strike",
+          "url": "https://economictimes.indiatimes.com/news/defence/senior-iranian-leader-saeed-jalili-killed-in-us-israel-strike-idf-assessing-status-of-mojtaba-khamenei/articleshow/137238144.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T03:16:21Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "party-remain-aligned-with-congress-ideology-rohit-pawar-888cf791",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Party Remain Aligned with Congress Ideology Rohit Pawar",
+        "split": "Deccan Herald puts the political angle first; The Hindu puts the political angle first.",
+        "shared_facts": [
+          {
+            "fact": "Pawar is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Rohit is covered by deccan-herald, new-indian-express, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Congress is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Political Angle",
+            "gist": "Deccan Herald foregrounds the political dimensions.",
+            "quote": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Political Angle",
+            "gist": "The New Indian Express foregrounds the political dimensions.",
+            "quote": "No third front or new party, NCP (SP) leaders who quit posts will remain aligned with Cong ideology: Rohit Pawar",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+          "url": "https://www.deccanherald.com/india/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar-4275174",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:40:38Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "No third front or new party; will remain aligned with Congress ideology: Rohit Pawar",
+          "url": "https://www.thehindu.com/news/national/maharashtra/no-third-front-or-new-party-will-remain-aligned-with-congress-ideology-rohit-pawar/article71882797.ece",
+          "excerpt": "Rohit Pawar criticised the BJP-led governments at the Centre and in Maharashtra over their handling of farmers' distress, drought, women's microfinance debt and problems faced by shepherds, fishermen, students and youth",
+          "published_at": "2027-01-02T06:39:05Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "No third front or new party, NCP (SP) leaders who quit posts will remain aligned with Cong ideology: Rohit Pawar",
+          "url": "https://www.newindianexpress.com/states/maharashtra/2027/Jan/02/no-third-front-or-new-party-ncp-sp-leaders-who-quit-posts-will-remain-aligned-with-cong-ideology-rohit-pawar",
+          "excerpt": "",
+          "published_at": "2027-01-02T06:30:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "killed-in-dubai-by-missile-debris-as-iran-retaliates-israel-6971882d",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Killed in Dubai by Missile Debris as Iran Retaliates Israel",
+        "split": "Where Scroll.in sees the human angle, NDTV sees the human angle.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by ndtv, scroll, thequint.",
+            "sources": [
+              "ndtv",
+              "scroll",
+              "thequint"
+            ]
+          },
+          {
+            "fact": "Dubai is covered by ndtv, scroll.",
+            "sources": [
+              "ndtv",
+              "scroll"
+            ]
+          },
+          {
+            "fact": "Us-Israel is covered by scroll, thequint.",
+            "sources": [
+              "scroll",
+              "thequint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "scroll",
+            "label": "The Human Angle",
+            "gist": "Scroll.in foregrounds the human impact.",
+            "quote": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Indian Killed In Dubai As Debris From Intercepted Iran Missile Falls On Him",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "thequint",
+            "label": "The Story",
+            "gist": "The Quint covers the event from its own angle.",
+            "quote": "US-Israel Launch Strikes On Iran, Iran Retaliates Regionally",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "scroll",
+          "source_name": "Scroll.in",
+          "title": "Updates: Indian killed in Dubai by missile debris as Iran retaliates against US-Israel attack",
+          "url": "https://scroll.in/latest/1098134/updates-us-israel-resume-strikes-on-iran",
+          "excerpt": "Tehran targeted Washington’s allies in West Asia, including the UAE, Saudi Arabia, Qatar and Kuwait.",
+          "published_at": "2027-01-02T06:38:40Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Indian Killed In Dubai As Debris From Intercepted Iran Missile Falls On Him",
+          "url": "https://www.ndtv.com/world-news/us-iran-war-us-israel-iran-indian-national-killed-in-dubai-due-to-interceptor-debris-as-us-iran-trade-strikes-12540787",
+          "excerpt": "Residents received an alert on their phones warning of a \"missile threat\" (File Photo)",
+          "published_at": "2027-01-02T05:55:36Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "thequint",
+          "source_name": "The Quint",
+          "title": "US-Israel Launch Strikes On Iran, Iran Retaliates Regionally",
+          "url": "https://www.thequint.com/news/breaking-news/us-israel-strikes-iran-iran-retaliates-regionally",
+          "excerpt": "US and Israel launch major strikes on Iran; Iran retaliates with missile attacks across Middle East.",
+          "published_at": "2027-01-02T04:26:30Z",
+          "category": "Digital",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "air-ai-express-indigo-international-flights-face-9d035ad2",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Air AI Express Indigo International Flights Face Disruptions West",
+        "split": "The Hindu leads with the story; The New Indian Express foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Asia is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "West is covered by mint, new-indian-express, the-hindu.",
+            "sources": [
+              "mint",
+              "new-indian-express",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+          "url": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
+          "excerpt": "Air India Express, which has significant operations to Gulf countries, said in a post on X that some of its flights to and from the region may be delayed, rerouted or cancelled",
+          "published_at": "2027-01-02T06:27:45Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
+          "url": "https://www.newindianexpress.com/india/2027/Jan/02/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:23:15Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+          "url": "https://www.livemint.com/news/india/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions-international-flights-may-face-delays-cancellations-11798860025180.html",
+          "excerpt": "Amid rising tensions in West Asia, Air India issued a travel advisory warning of possible disruptions to international flights. The airline advised passengers to check its website for updates.",
+          "published_at": "2027-01-02T03:23:36Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "drops-mother-bombs-on-iran-2cce7fc1",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Drops Mother Bombs on Iran",
+        "split": "NDTV highlights the story. The Hindu BusinessLine leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Iran is covered by businessline, economic-times, ndtv.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Mother is covered by businessline, economic-times, ndtv.",
+            "sources": [
+              "businessline",
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "America drops 'Mother of all bombs' on Iran",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US Drops 'Mother Of All Bombs' On Iran, Trump Says Mojtaba May Be Dead",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-iran-vows-to-bring-us-israel-to-their-knees-after-new-strikes-12540294",
+          "excerpt": "The fresh US, Israel strikes on Iran has escalated the Middle East war, which began last year (File)",
+          "published_at": "2027-01-02T05:47:04Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "US drops ‘Mother of all Bombs’ amid fresh strikes over Iran: Report",
+          "url": "https://www.thehindubusinessline.com/news/world/us-drops-mother-of-all-bombs-amid-fresh-strikes-over-iran-report/article71882571.ece",
+          "excerpt": "The MOAB, which is the largest non-nuclear bomb in the US arsenal, has not been used in 10 years since operations in Afghanistan",
+          "published_at": "2027-01-02T03:41:39Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "America drops 'Mother of all bombs' on Iran",
+          "url": "https://economictimes.indiatimes.com/news/defence/us-and-israel-launch-missile-and-drone-strikes-in-iran-trump-says/articleshow/137236729.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T00:42:19Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "issues-advisory-israel-iran-avoid-travel-86859638",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Issues Advisory Israel Iran Avoid Travel",
+        "split": "Where The Economic Times sees the story, NDTV sees the story.",
+        "shared_facts": [
+          {
+            "fact": "Israel is covered by economic-times, hindustan-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "hindustan-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Indians is covered by economic-times, hindustan-times.",
+            "sources": [
+              "economic-times",
+              "hindustan-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "India issues travel advisory for Indians in Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "US, Israel-Iran War Live Updates: \"Avoid Travel, Airspace Closed\", India Issues Advisory For Citizens In Israel",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "India issues advisory for nationals in Israel, Iran: ‘Remain indoors, avoid unnecessary travel’",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "US, Israel-Iran War Live Updates: \"Avoid Travel, Airspace Closed\", India Issues Advisory For Citizens In Israel",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-live-updates-trump-confirms-fresh-strikes-on-iran-explosions-reported-across-iran-mojtaba-khamenei-12540168",
+          "excerpt": "US, Israel-Iran War Live Updates: Rocket trails seen over Israeli city of Netanya",
+          "published_at": "2027-01-02T05:44:23Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "India issues travel advisory for Indians in Israel",
+          "url": "https://economictimes.indiatimes.com/nri/latest-updates/us-iran-war-india-issues-advisory-for-indians-in-israel-urges-caution-and-warns-against-non-essential-travel/articleshow/137239169.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:38:43Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "India issues advisory for nationals in Israel, Iran, UAE: ‘Remain indoors, avoid unnecessary travel’",
+          "url": "https://www.hindustantimes.com/india-news/india-issues-advisory-for-nationals-in-israel-stay-near-shelters-do-not-proceed-to-ben-gurion-airport-101798862133980.html",
+          "excerpt": "The embassy of India in Israel issued a travel advisory for Indians travelling to Israel on January 2",
+          "published_at": "2027-01-02T04:08:13Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "bengal-blast-dewatering-exercise-underway-feared-trapped-08ca46ed",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Bengal Blast Dewatering Exercise Underway Feared Trapped",
+        "split": "The New Indian Express leads with the story; Deccan Herald foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Bengal is covered by businessline, deccan-herald, new-indian-express.",
+            "sources": [
+              "businessline",
+              "deccan-herald",
+              "new-indian-express"
+            ]
+          },
+          {
+            "fact": "Dewatering is covered by businessline, new-indian-express.",
+            "sources": [
+              "businessline",
+              "new-indian-express"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "new-indian-express",
+            "label": "The Story",
+            "gist": "The New Indian Express covers the event from its own angle.",
+            "quote": "Dewatering exercise underway at blast-hit Bengal mine; 19 still feared trapped",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Bengal mine blast: 19 feared trapped as dewatering continues",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Human Angle",
+            "gist": "The Hindu BusinessLine foregrounds the human impact.",
+            "quote": "Bengal mine blast: Dewatering exercise underway, 19 still feared trapped",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "new-indian-express",
+          "source_name": "The New Indian Express",
+          "title": "Dewatering exercise underway at blast-hit Bengal mine; 19 still feared trapped",
+          "url": "https://www.newindianexpress.com/states/west-bengal/2027/Jan/02/dewatering-exercise-underway-at-blast-hit-bengal-mine-19-still-feared-trapped",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:14:30Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Bengal mine blast: 19 feared trapped as dewatering continues",
+          "url": "https://www.deccanherald.com/india/bengal-mine-blast-19-feared-trapped-as-dewatering-continues-4275137",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:03:06Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Bengal mine blast: Dewatering exercise underway, 19 still feared trapped",
+          "url": "https://www.thehindubusinessline.com/news/bengal-mine-blast-dewatering-exercise-underway-19-still-feared-trapped/article71882593.ece",
+          "excerpt": "Three mine rescue teams are currently deployed underground, while two others remain on standby, according to the latest bulletin issued by Eastern Coalfields Ltd (ECL)",
+          "published_at": "2027-01-02T03:57:16Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "keralam-calendar-ayodhya-consecration-cm-orders-probe-b4317b60",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Keralam Calendar Ayodhya Consecration CM Orders Probe",
+        "split": "The Hindu leads with the political angle; The News Minute foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Ayodhya is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Satheesan is covered by deccan-herald, the-hindu, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Kerala is covered by deccan-herald, the-news-minute.",
+            "sources": [
+              "deccan-herald",
+              "the-news-minute"
+            ]
+          },
+          {
+            "fact": "Keralam is covered by the-hindu, the-news-minute.",
+            "sources": [
+              "the-hindu",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Political Angle",
+            "gist": "The Hindu foregrounds the political dimensions.",
+            "quote": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Keralam govt calendar lists Ayodhya consecration day, RSS leader’s birth anniversary; CM orders probe",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
+          "url": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
+          "excerpt": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar",
+          "published_at": "2027-01-02T05:13:31Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Keralam govt calendar lists Ayodhya consecration day, RSS leader’s birth anniversary; CM orders probe",
+          "url": "https://www.thenewsminute.com/kerala/keralam-govt-calendar-lists-ayodhya-consecration-day-rss-leaders-birth-anniversary-cm-orders-probe",
+          "excerpt": "The Kerala government calendar and VD Satheesan during the release",
+          "published_at": "2027-01-02T03:51:47Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Row over ‘Ayodhya consecration day’ in Kerala’s 2027 calendar; CM Satheesan orders probe",
+          "url": "https://www.deccanherald.com/india/keralam/row-over-ayodhya-consecration-day-in-keralas-2027-calendar-cm-satheesan-orders-probe-4274836",
+          "excerpt": "",
+          "published_at": "2027-01-01T17:32:03Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "issues-advisories-for-citizens-in-israel-iran-helpline-15324d12",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Issues Advisories for Citizens in Israel Iran Helpline",
+        "split": "Mint puts the story first; Times of India puts the policy angle first.",
+        "shared_facts": [
+          {
+            "fact": "Israel is covered by mint, times-of-india.",
+            "sources": [
+              "mint",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Story",
+            "gist": "Mint covers the event from its own angle.",
+            "quote": "US-Iran crisis: India issues advisories for citizens in Israel, UAE, Qatar and Oman; check emergency helplines",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Policy Angle",
+            "gist": "Times of India foregrounds the policy implications.",
+            "quote": "India issues advisories for citizens in Israel, Iran; shares helpline numbers",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "US-Iran crisis: India issues advisories for citizens in Israel, UAE, Qatar and Oman; check emergency helplines",
+          "url": "https://www.livemint.com/news/world/usiran-crisis-india-issues-advisories-for-citizens-in-israel-uae-qatar-and-oman-check-emergency-helplines-11798871481042.html",
+          "excerpt": "Indian missions across West Asia have urged citizens to stay alert and follow local safety instructions amid escalating regional tensions.",
+          "published_at": "2027-01-02T06:41:08Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "India issues advisories for citizens in Israel, Iran; shares helpline numbers",
+          "url": "https://timesofindia.indiatimes.com/india/india-issues-advisories-for-citizens-in-israel-iran-as-tensions-escalate-shares-helpline-numbers/articleshow/137239226.cms",
+          "excerpt": "With renewed strikes intensifying regional tensions, Indian embassies in Iran and Israel issued safety advisories. Iran’s mission told nationals to remain indoors, follow news, await further instructions, and keep emergency contacts handy. Israel’s embassy urged people to shelter, obey official directions, and avoid travel while its airspace stayed closed. US and Israeli attacks on Iran, followed by Iranian missiles toward Israel, triggered explosions and sirens.",
+          "published_at": "2027-01-02T04:57:15Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "air-indigo-middle-east-0c43de44",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Air Indigo Middle East",
+        "split": "NDTV highlights the story. Times of India leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Air is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "East is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Indigo is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          },
+          {
+            "fact": "Iran is covered by ndtv, times-of-india.",
+            "sources": [
+              "ndtv",
+              "times-of-india"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "times-of-india",
+            "label": "The Story",
+            "gist": "Times of India covers the event from its own angle.",
+            "quote": "Air India, IndiGo issues travel advisory amid fresh escalations in Middle East",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+          "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746",
+          "excerpt": "Flightradar24 data showed no civilian air traffic over Iran, Iraq and Syria",
+          "published_at": "2027-01-02T06:04:48Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "times-of-india",
+          "source_name": "Times of India",
+          "title": "Air India, IndiGo issues travel advisory amid fresh escalations in Middle East",
+          "url": "https://timesofindia.indiatimes.com/india/air-india-issues-travel-advisory-amid-fresh-escalations-in-middle-east-warns-of-delays-cancellations/articleshow/137237473.cms",
+          "excerpt": "Air India and IndiGo warned passengers that Middle East airspace restrictions could delay, reroute or cancel some international flights. Both airlines said they were monitoring developments and revising schedules. Air India urged travellers to check flight status, while IndiGo recommended checking online before leaving. The advisories followed reported US and Israeli strikes on Iran and Iran's retaliatory ballistic missile launches toward Israel, amid warnings of further responses.",
+          "published_at": "2027-01-02T02:30:27Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "arunachal-ed-attaches-nearly-assets-in-fisheries-department-d2597f9d",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Arunachal ED Attaches Nearly Assets in Fisheries Department Fund Scam",
+        "split": "The Hindu highlights the legal angle. Hindustan Times leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Arunachal is covered by hindustan-times, the-hindu.",
+            "sources": [
+              "hindustan-times",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-hindu",
+            "label": "The Legal Angle",
+            "gist": "The Hindu foregrounds the legal and procedural angles.",
+            "quote": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Arunachal: ED attaches nearly ₹37-cr assets in fisheries department fund scam",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Arunachal Pradesh: ED attaches nearly ₹37-crore assets in fisheries department fund scam",
+          "url": "https://www.thehindu.com/news/national/arunachal-pradesh/arunachal-pradesh-ed-attaches-nearly-37-crore-assets-in-fisheries-department-fund-scam/article71882727.ece",
+          "excerpt": "The attachment has been made by the ED’s Itanagar sub-zonal office under the Prevention of Money Laundering Act (PMLA), 2002",
+          "published_at": "2027-01-02T06:04:07Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Arunachal: ED attaches nearly ₹37-cr assets in fisheries department fund scam",
+          "url": "https://www.hindustantimes.com/india-news/arunachal-ed-attaches-nearly-rs-37-cr-assets-in-fisheries-department-fund-scam-101798863184910.html",
+          "excerpt": "Arunachal: ED attaches nearly ₹37-cr assets in fisheries department fund scam",
+          "published_at": "2027-01-02T04:13:04Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "national-debris-dubai-30bbb400",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "National Debris Dubai",
+        "split": "Mint puts the human angle first; Hindustan Times puts the story first.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by hindustan-times, mint.",
+            "sources": [
+              "hindustan-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Nad is covered by hindustan-times, mint.",
+            "sources": [
+              "hindustan-times",
+              "mint"
+            ]
+          },
+          {
+            "fact": "Sheba is covered by hindustan-times, mint.",
+            "sources": [
+              "hindustan-times",
+              "mint"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "mint",
+            "label": "The Human Angle",
+            "gist": "Mint foregrounds the human impact.",
+            "quote": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Story",
+            "gist": "Hindustan Times covers the event from its own angle.",
+            "quote": "Indian national dies after air defence interception debris hits building in Dubai",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "mint",
+          "source_name": "Mint",
+          "title": "Indian national killed in Dubai in Nad Al Sheba area in US-Iran war as debris falls - who was he? Still not known",
+          "url": "https://www.livemint.com/news/world/indian-national-killed-in-dubai-in-nad-al-sheba-area-in-us-iran-war-as-debris-falls-who-was-he-still-not-known-11798869420608.html",
+          "excerpt": "An Indian national was killed and two others injured in Dubai after debris from an air defence interception struck a building in the Nad Al Sheba area, according to the Dubai Media Office. The incident occurred amid escalating regional tensions following Iranian retaliatory strikes.",
+          "published_at": "2027-01-02T06:02:33Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Indian national dies after air defence interception debris hits building in Dubai",
+          "url": "https://www.hindustantimes.com/india-news/indian-national-killed-by-air-defence-interception-debris-in-dubai-report-101798866085685.html",
+          "excerpt": "Authorities in Dubai responded to an incident caused by debris from an air defence interception, which fell on a building in the Nad Al Sheba area.",
+          "published_at": "2027-01-02T05:05:42Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "karnataka-caps-surge-pricing-revises-minimum-fares-e2de3ee8",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Karnataka Caps Surge Pricing Revises Minimum Fares",
+        "split": "The News Minute puts the story first; The Hindu puts the economic angle first.",
+        "shared_facts": [
+          {
+            "fact": "Karnataka is covered by the-hindu, the-news-minute.",
+            "sources": [
+              "the-hindu",
+              "the-news-minute"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "the-news-minute",
+            "label": "The Story",
+            "gist": "The News Minute covers the event from its own angle.",
+            "quote": "Karnataka caps taxi surge pricing at 20%, revises minimum fares",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Economic Angle",
+            "gist": "The Hindu foregrounds the economic impact.",
+            "quote": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "the-news-minute",
+          "source_name": "The News Minute",
+          "title": "Karnataka caps taxi surge pricing at 20%, revises minimum fares",
+          "url": "https://www.thenewsminute.com/karnataka/karnataka-caps-taxi-surge-pricing-at-20-revises-minimum-fares",
+          "excerpt": "",
+          "published_at": "2027-01-02T05:47:30Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
+          "excerpt": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce revised provisions for cab services across the State.",
+          "published_at": "2027-01-02T04:15:40Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "trump-lists-trade-deal-achievements-in-2026-f19a0e74",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Trump Lists Trade Deal Achievements in 2026",
+        "split": "NDTV highlights the story. The Hindu BusinessLine leads with the story.",
+        "shared_facts": [
+          {
+            "fact": "Trump is covered by businessline, ndtv.",
+            "sources": [
+              "businessline",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Story",
+            "gist": "NDTV covers the event from its own angle.",
+            "quote": "Trump Lists India Trade Deal As Top 2026 Achievement In New Year Message",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Trump lists India-US trade deal among achievements in 2026",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T06:54:57Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Trump Lists India Trade Deal As Top 2026 Achievement In New Year Message",
+          "url": "https://www.ndtv.com/world-news/us-india-trade-deal-trump-lists-india-trade-deal-as-top-2026-achievement-in-new-year-message-12540863",
+          "excerpt": "PM Narendra Modi, Donald Trump announced conclusion of interim bilateral trade deal negotiations",
+          "published_at": "2027-01-02T05:32:53Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Trump lists India-US trade deal among achievements in 2026",
+          "url": "https://www.thehindubusinessline.com/news/trump-lists-india-us-trade-deal-among-achievements-in-2026/article71882587.ece",
+          "excerpt": "“We secured new trade deals with India, Vietnam, Colombia and many other countries,” Trump said in a video message on New Year’s Day",
+          "published_at": "2027-01-02T04:03:20Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "chance-khamenei-killed-trump-6c1a6348",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Chance Khamenei Killed Trump",
+        "split": "NDTV puts the political angle first; The Economic Times puts the human angle first.",
+        "shared_facts": [
+          {
+            "fact": "Khamenei is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          },
+          {
+            "fact": "Trump is covered by economic-times, ndtv.",
+            "sources": [
+              "economic-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Political Angle",
+            "gist": "NDTV foregrounds the political dimensions.",
+            "quote": "50-50 Or 70-30 Chance Mojtaba Khamenei, IRGC Chief Killed In Attack': Trump",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Human Angle",
+            "gist": "The Economic Times foregrounds the human impact.",
+            "quote": "70-30 chance that Khamenei has been killed: Trump",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "'70% Chance He's Killed In Attack': Trump Confirms Strike On Mojtaba Khamenei",
+          "url": "https://www.ndtv.com/world-news/50-50-trump-on-chances-of-mojtaba-khamenei-irgc-chief-ahmad-vahidi-being-killed-in-strike-12540523",
+          "excerpt": "Israel's Channel 12 also reported that Khamenei and Vahidi were targeted in the latest strikes.",
+          "published_at": "2027-01-02T05:08:39Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "70-30 chance that Khamenei has been killed: Trump",
+          "url": "https://economictimes.indiatimes.com/news/international/world-news/70-30-chance-that-iranian-leader-mojtaba-khamenei-has-been-killed-in-us-israel-strikes-claims-trump/articleshow/137238912.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:13:56Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "dubai-airport-flights-1b99b104",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Dubai Airport Flights",
+        "split": "The Hindu BusinessLine reads it as the story. The Economic Times reads it as the story.",
+        "shared_facts": [
+          {
+            "fact": "Dubai is covered by businessline, economic-times.",
+            "sources": [
+              "businessline",
+              "economic-times"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "businessline",
+            "label": "The Story",
+            "gist": "The Hindu BusinessLine covers the event from its own angle.",
+            "quote": "Dubai airport says some flights are delayed or cancelled",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "economic-times",
+            "label": "The Story",
+            "gist": "The Economic Times covers the event from its own angle.",
+            "quote": "Dubai Airport closed? What's the status of flights?",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "businessline",
+          "source_name": "The Hindu BusinessLine",
+          "title": "Dubai airport says some flights are delayed or cancelled",
+          "url": "https://www.thehindubusinessline.com/news/world/dubai-airport-says-some-flights-are-delayed-or-cancelled/article71882655.ece",
+          "excerpt": "The US and Israel launched airstrikes on Iran ‌on Friday, marking a major ‌resumption ⁠of military hostilities in the 10-month-old ⁠war after months of deadlocked talks",
+          "published_at": "2027-01-02T05:06:33Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        },
+        {
+          "source_id": "economic-times",
+          "source_name": "The Economic Times",
+          "title": "Dubai Airport closed? What's the status of flights?",
+          "url": "https://economictimes.indiatimes.com/news/new-updates/dubai-airport-closed-whats-the-status-of-emirates-flights-heres-what-we-know-so-far/articleshow/137238740.cms",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:06:25Z",
+          "category": "Business",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 2
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "meghalaya-coal-blast-rescue-called-3fe16aa9",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Meghalaya Coal Blast Rescue Called",
+        "split": "NDTV leads with the human angle; Hindustan Times foregrounds the human angle. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Meghalaya is covered by hindustan-times, ndtv.",
+            "sources": [
+              "hindustan-times",
+              "ndtv"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "ndtv",
+            "label": "The Human Angle",
+            "gist": "NDTV foregrounds the human impact.",
+            "quote": "Meghalaya Coal Mine Blast Rescue Ops Called Off After Over A Week",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "hindustan-times",
+            "label": "The Human Angle",
+            "gist": "Hindustan Times foregrounds the human impact.",
+            "quote": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "ndtv",
+          "source_name": "NDTV",
+          "title": "Meghalaya Coal Mine Blast Rescue Ops Called Off After Over A Week",
+          "url": "https://www.ndtv.com/india-news/meghalaya-coal-mine-blast-rescue-ops-called-off-after-over-a-week-12540772",
+          "excerpt": "Even as the rescue operation has ended, the police investigation into the blast continues.",
+          "published_at": "2027-01-02T04:57:16Z",
+          "category": "Broadcast",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 4
+        },
+        {
+          "source_id": "hindustan-times",
+          "source_name": "Hindustan Times",
+          "title": "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested",
+          "url": "https://www.hindustantimes.com/india-news/rescue-called-off-at-illegal-meghalaya-coal-mine-days-after-blast-killed-13-five-arrested-101798817701862.html",
+          "excerpt": "Ten of the 13 victims came from Assam, and two belonged to Meghalaya; one is yet to be identified. The last three bodies were recovered on December 31.",
+          "published_at": "2027-01-01T16:12:17Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 3
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    },
+    {
+      "slug": "sabarimala-pilgrim-from-andhra-dies-of-cardiac-arrest-48396884",
+      "edition": "2027-01-02-1224",
+      "analysis": {
+        "headline": "Sabarimala Pilgrim from Andhra Dies of Cardiac Arrest",
+        "split": "Deccan Herald leads with the story; The Hindu foregrounds the story. One story, two emphases.",
+        "shared_facts": [
+          {
+            "fact": "Andhra is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          },
+          {
+            "fact": "Sabarimala is covered by deccan-herald, the-hindu.",
+            "sources": [
+              "deccan-herald",
+              "the-hindu"
+            ]
+          }
+        ],
+        "panels": [
+          {
+            "source_id": "deccan-herald",
+            "label": "The Story",
+            "gist": "Deccan Herald covers the event from its own angle.",
+            "quote": "Sabarimala: Pilgrim from Andhra dies of cardiac arrest",
+            "quote_from": "headline"
+          },
+          {
+            "source_id": "the-hindu",
+            "label": "The Story",
+            "gist": "The Hindu covers the event from its own angle.",
+            "quote": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+            "quote_from": "headline"
+          }
+        ],
+        "method": "deterministic",
+        "model": "",
+        "prompt_version": "splitline-deterministic-v1",
+        "generated_at": "2027-01-02T05:32:24Z"
+      },
+      "articles": [
+        {
+          "source_id": "deccan-herald",
+          "source_name": "Deccan Herald",
+          "title": "Sabarimala: Pilgrim from Andhra dies of cardiac arrest",
+          "url": "https://www.deccanherald.com/india/keralam/kl-sabarimala-death-4275106",
+          "excerpt": "",
+          "published_at": "2027-01-02T04:42:37Z",
+          "category": "Regional",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 5
+        },
+        {
+          "source_id": "the-hindu",
+          "source_name": "The Hindu",
+          "title": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
+          "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-from-andhra-pradesh-dies-of-cardiac-arrest-at-pampa/article71882596.ece",
+          "excerpt": "The deceased was identified as Polisetti Giri Babu of Krishna district",
+          "published_at": "2027-01-02T04:13:54Z",
+          "category": "National",
+          "language": "en",
+          "wire_copy": false,
+          "tone": 0
+        }
+      ],
+      "created_at": "2027-01-02T06:54:57Z"
+    }
+  ],
+  "run": {
+    "sources_total": 17,
+    "sources_ok": 16,
+    "sources_failed": [
+      {
+        "id": "indian-express",
+        "name": "Indian Express",
+        "error": "HTTP 403"
+      }
+    ],
+    "articles_fetched": 331,
+    "articles_fresh": 314,
+    "clusters_found": 24,
+    "stories_published": 20,
+    "deterministic_stories": 13,
+    "cached_stories": 7,
+    "theme_slot": "evening",
+    "theme_angle": "general",
+    "stories_cap": 20,
+    "version": "splitline-deterministic-v1",
+    "warnings": [
+      "Indian Express: HTTP 403"
+    ]
+  }
+}
